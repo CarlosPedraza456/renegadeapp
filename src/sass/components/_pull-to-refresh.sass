@@ -1,0 +1,33 @@
+@use "/src/assets/fonts/icons/icomoon" as icomoon
+@use "/src/sass/abstracts/mixins" as mixins
+@use "/src/sass/abstracts/variables" as variables
+
+.ptr
+
+  &--ptr
+    box-shadow: none !important
+
+  &--text, &--icon
+    color: #8B94A3 !important
+
+  &--text
+    display: none !important
+
+  &--icon
+    box-sizing: border-box
+    font-family: icomoon !important
+    transform: rotate(-180deg)
+    font-size: 24px !important
+    transition: color 0.25s ease-in-out, transform 0.25s ease-in-out !important
+
+    &:before
+      content: icomoon.$icon-spinner
+
+  &--release
+    & .ptr--icon
+      transform: rotate(0deg) !important
+
+  &--refresh
+    & .ptr--icon
+      color: variables.$white-less-white !important
+      animation: spin 0.75s infinite ease-in-out

@@ -1,0 +1,65 @@
+@use "./abstracts/mixins" as mixins
+@use "./abstracts/variables" as variables
+
+.otp-input-container
+  display: flex
+  flex-direction: row
+  justify-content: space-between
+
+  @media (min-width: 355px) and (max-width: 400px)
+    gap: 5px !important
+
+  @media (max-width: 373px)
+    gap: 14px
+
+.otp-input
+<<<<<<< HEAD
+  @include mixins.h6
+  @include mixins.extra-bold
+=======
+>>>>>>> develop
+  border: 1px solid #66526E
+  padding: 16px
+  width: 47px
+  height: 52px
+  border-radius: 8px
+  color: variables.$white
+  caret-color: variables.$purple-2
+  background: variables.$background
+  text-align: center
+  @include mixins.h6
+  @include mixins.extra-bold
+
+  @media (max-width: 355px)
+    font-size: 12px
+    width: 32px
+    height: 36px
+    padding: 10px
+
+  &:focus, &:focus-visible, &:active, &:not(:placeholder-shown)
+    outline: none
+    border: 1px solid transparent
+    background: linear-gradient(180deg, #151927 0%, #151927 100%) padding-box, linear-gradient(0deg, #610582 0%, rgba(243, 172, 255, 0.9) 90%) border-box
+
+  &:disabled
+    background: rgba(217, 217, 217, 0.08)
+    border: 1px solid  #50405A
+    pointer-events: none
+
+  &.is-complete
+    background-color: #e4e4e4
+
+  &::-webkit-inner-spin-button,
+  &::-webkit-outer-spin-button
+    -webkit-appearance: none
+    margin: 0
+
+  &::placeholder
+    font-size: 15px
+    text-align: center
+    font-weight: 600
+
+@include mixins.medium-huge
+  .otp-input
+    width: 60.5px
+    height: 70px

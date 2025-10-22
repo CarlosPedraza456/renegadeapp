@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 80 74" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,-0.0204338,-3.25757)">
+        <g>
+            <g transform="matrix(2.00746,0,0,2.00746,-40.2953,-40.2632)">
+                <path d="M36.666,43.333L40,43.333L35.833,47.5L31.666,43.333L35,43.333L35,33.333L36.666,33.333L36.666,43.333ZM48.333,36.667L45.001,36.667L45,46.667L43.333,46.667L43.333,36.667L40,36.667L44.166,32.5L48.333,36.667Z" style="fill:white;fill-rule:nonzero;"/>
+            </g>
+            <g transform="matrix(2.00746,0,0,2.00746,-40.2953,-40.2632)">
+                <path d="M58.845,44L52.887,54.32C51.458,56.796 48.817,58.321 45.958,58.321L34.042,58.321C31.183,58.321 28.542,56.796 27.113,54.321L21.155,44C19.726,41.525 19.726,38.475 21.155,36L27.113,25.68C28.542,23.204 31.183,21.68 34.041,21.68L45.959,21.68C48.817,21.68 51.458,23.204 52.887,25.679L58.845,36C60.274,38.475 60.274,41.525 58.845,44ZM57.979,43.5C59.23,41.334 59.23,38.666 57.979,36.5L52.021,26.179C50.77,24.014 48.459,22.68 45.958,22.68L34.042,22.68C31.541,22.68 29.23,24.014 27.979,26.179L22.021,36.5C20.77,38.666 20.77,41.334 22.021,43.5L27.979,53.821C29.23,55.986 31.541,57.321 34.041,57.321L45.959,57.321C48.459,57.321 50.77,55.986 52.021,53.821L57.979,43.5Z" style="fill:url(#_Linear1);"/>
+            </g>
+        </g>
+    </g>
+    <defs>
+        <linearGradient id="_Linear1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-109.192,1.33721e-14,-1.33721e-14,-109.192,90.9616,39.946)"><stop offset="0" style="stop-color:rgb(176,48,255);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(43,0,98);stop-opacity:1"/></linearGradient>
+    </defs>
+</svg>

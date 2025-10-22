@@ -1,0 +1,7 @@
+{
+	"name": "rng-webapp",
+	"integrations": {
+		"capacitor": {}
+	},
+	"type": "vue-vite"
+}

@@ -1,0 +1,4288 @@
+{
+  "cardHolderForm": {
+    "adressInfo": {
+      "adress": "Línea de dirección",
+      "city": "Ciudad",
+      "country": "País *",
+      "header": "Ingresa los datos de tu dirección",
+      "state": "Estado",
+      "zip": "Código postal"
+    },
+    "basicInfo": {
+      "date": "Fecha de nacimiento",
+      "firtsName": "Nombre",
+      "gender": "Género",
+      "header": "Ingresa tus datos básicos",
+      "lastName": "Apellido"
+    }
+  },
+  "apiErrors": {
+    "FORBIDDEN_STRIGA_FOR_CURRENT_COUNTRY": "Los servicios de Striga no están disponibles en su país. Pedimos disculpas.",
+    "PHONE_WAS_EXIST": "Este número de teléfono ya está en uso",
+    "PASSWORD_NOT_MATCH": "Passwords do not match",
+    "ADMIN_NOT_EXIST": "Admin does not exist",
+    "DO_NOT_USE_OLD_PASSWORD": "Please use a different password than your previous one",
+    "ONLY_EEA_REGION": "This service is only available in the EEA region",
+    "ADMIN_DOES_NOT_HAVE_ACCESS": "Admin does not have access",
+    "USER_NOT_EXIST": "User does not exist",
+    "BENEFIT_SIGNATURE_NOT_EXIST": "Benefit signature does not exist",
+    "FORBIDDEN_DELETE_USED_BENEFIT_SIGNATURE": "Cannot delete a benefit signature that is in use",
+    "PAYMENT_METHOD_NOT_EXIST": "Payment method does not exist",
+    "QUOTE_NOT_EXIST": "Quote does not exist",
+    "CURRENCY_NOT_EXIST": "Currency does not exist",
+    "PAYMENT_METHOD_TYPE_DOES_NOT_SUPPORT_ONRAMP": "This payment method type does not support onramp",
+    "PAYMENT_METHOD_TYPE_DOES_NOT_SUPPORT_OFFRAMP": "This payment method type does not support offramp",
+    "FIAT_ACCOUNT_NOT_EXIST": "Fiat account does not exist",
+    "PAYMENT_METHOD_NOT_SUPPORTED": "Payment method is not supported",
+    "PARTNER_NOT_EXIST": "Partner does not exist",
+    "INCORRECT_WAITING_STATUS": "Incorrect waiting status",
+    "ALREADY_HAVE_ACCESS": "You already have access",
+    "INCORRECT_PASSCODE": "Incorrect passcode",
+    "USER_IS_NOT_REGISTERED_IN_PROVIDER": "User is not registered with the provider",
+    "USER_BLOCKED": "User is blocked",
+    "WRONG_PASSWORD": "Wrong password",
+    "USE_SUBSCRIPTION_LINK_FROM_EMAIL": "Please use the subscription link sent to your email",
+    "WRONG_PIN": "Wrong PIN code",
+    "REFRESH_TOKEN_NOT_EXIST": "Refresh token does not exist",
+    "INCORRECT_REFRESH_TOKEN": "Incorrect refresh token",
+    "AUTH_NOT_EXIST": "Authentication does not exist",
+    "TWO_FA_NOT_EXIST": "Two-factor authentication does not exist",
+    "CATEGORY_NOT_EXIST": "Category does not exist",
+    "BENEFIT_NOT_EXIST": "Benefit does not exist",
+    "PROVIDER_ALREADY_SELECTED_BY_MONTH": "Provider is already selected for this month",
+    "SELECTED_PROVIDER_NOT_EXIST": "Selected provider does not exist",
+    "CHANGES_ARE_NOT_ALLOWED_IN_THE_CURRENT_OR_PAST_MONTH": "Changes are not allowed in the current or past month",
+    "CHANGES_ARE_NOT_ALLOWED_IN_PAST_MONTH": "Changes are not allowed in past months",
+    "SELECTED_PROVIDER_HAVE_TRANSACTIONS": "Selected provider has transactions",
+    "ALL_SLOTS_USED_FOR_THE_SELECTED_MONTH": "All slots are used for the selected month",
+    "SLOT_LIMIT_EXCEEDED": "Slot limit exceeded",
+    "BENEFITS_CANNOT_BE_SET_FOR_PAST_DATES": "Benefits cannot be set for past dates",
+    "ISSUE_WITH_EMAIL_PROVIDER": "Issue with email provider",
+    "ISSUE_WITH_SMS_PROVIDER": "Issue with SMS provider",
+    "USER_ALREADY_EXIST": "User already exists",
+    "PARTNER_ALREADY_EXIST": "Partner already exists",
+    "ALREADY_REGISTER_IN_ZYPTO": "Already registered in Zypto",
+    "USER_ALREADY_REGISTERED_IN_PROVIDER": "User is already registered with the provider",
+    "FORBIDDEN_CHANGE_PHONE_TO_OTHER_COUNTRY": "Changing phone number to a different country is not allowed",
+    "FORBIDDEN_SELF_TRANSACTION": "Self transactions are not allowed",
+    "IBAN_MUST_BE_FROM_SEPA_REGION": "IBAN must be from SEPA region",
+    "INVALID_IBAN": "Invalid IBAN",
+    "WRONG_OTP": "Wrong one-time password",
+    "EMAIL_NOT_EXIST": "Email does not exist",
+    "TRANSACTION_NOT_EXIST": "Transaction does not exist",
+    "TRANSACTIONS_NOT_EXIST": "Transactions do not exist",
+    "EMAIL_OTP_NOT_PASSED": "Email OTP verification failed",
+    "SMS_OTP_NOT_PASSED": "SMS OTP verification failed",
+    "PHONE_NOT_EXIST": "Phone number does not exist",
+    "UNKNOWN_EVENT_NAME": "Unknown event name",
+    "ACCOUNT_NOT_EXIST": "Account does not exist",
+    "CARD_HOLDER_NOT_EXIST": "Card holder does not exist",
+    "ZYPTO_KYC_DOCUMENT_ID_NOT_EXIST": "Zypto KYC document ID does not exist",
+    "ZYPTO_KYC_PROOF_OF_ADDRESS_NOT_EXIST": "Zypto KYC proof of address does not exist",
+    "NOT_FOUND_INFO_ABOUT_CARD": "Information about card not found",
+    "NOTIFICATION_NOT_EXIST": "Notification does not exist",
+    "INTERGIRO_IBAN_NOT_EXIST": "Intergiro IBAN does not exist",
+    "ONLY_VERIFIED_ACCOUNT": "Only verified accounts can perform this action",
+    "ONLY_JOINED_USER": "Only joined users can perform this action",
+    "FORBIDDEN_CHANGE_EMAIL_WHEN_USING_TWO_FA": "Cannot change email when two-factor authentication is enabled",
+    "UNKNOWN_CONSENT_SCOPE": "Unknown consent scope",
+    "BANK_ACCOUNT_ID_ALREADY_EXIST": "Bank account ID already exists",
+    "NOTIFICATION_TOKEN_ALREADY_EXIST": "Notification token already exists",
+    "INNER_BENEFICIARY_ALREADY_EXIST": "Inner beneficiary already exists",
+    "INNER_BENEFICIARY_NOT_EXIST": "Inner beneficiary does not exist",
+    "EXTERNAL_BENEFICIARY_ALREADY_EXIST": "External beneficiary already exists",
+    "EXTERNAL_BENEFICIARY_NOT_EXIST": "External beneficiary does not exist",
+    "BANK_ACCOUNT_ID_NOT_EXIST": "Bank account ID does not exist",
+    "ONLY_ONE_VIRTUAL_ACTIVE_CARD_IS_POSSIBLE": "Only one active virtual card is allowed",
+    "ONLY_ONE_PHYSIC_CARD_IS_POSSIBLE": "Only one physical card is allowed",
+    "ONLY_ACTIVE_CARD": "Only active cards can perform this action",
+    "INCORRECT_PASS": "Incorrect password",
+    "CONSENTS_NOT_APPROVED": "Consents not approved",
+    "THIS_EMAIL_WAS_PASSED": "This email has already been verified",
+    "THIS_OTP_WAS_PASSED": "This OTP has already been used",
+    "THIS_OTP_IS_EXPIRED": "This OTP has expired",
+    "THIS_PHONE_WAS_PASSED": "This phone number has already been verified",
+    "EMAIL_WAS_EXIST": "This email was previously used",
+    "PHONE_NOT_VALID": "Phone number is not valid",
+    "STATUS_MUST_BE_VALUE_FROM_ENUM": "Status must be a valid value",
+    "COUNTRY_NOT_EXIST": "Country does not exist",
+    "NEW_PASS_MUST_BE_DIFFERENT": "New password must be different from current password",
+    "ID_MUST_BE_UUID": "ID must be in UUID format",
+    "ID_MUST_BE_NUMBER": "ID must be a number",
+    "MISMATCH_ACCOUNT_ID": "Account ID mismatch",
+    "MISMATCH_CARD_NUMBER_FOR_CARD_HOLDER": "Card number does not match card holder",
+    "MISMATCH_INDIVIDUAL_ID": "Individual ID mismatch",
+    "INCORRECT_KYC_STATUS": "Incorrect KYC status",
+    "INCORRECT_STATUS_CARD_FOR_OPERATION": "Card status not suitable for this operation",
+    "INCORRECT_WAITING_STATUS_USER": "Incorrect waiting status for user",
+    "CARD_IS_SECURITY_BLOCK_CAN_SET_ONLY_BLOCKED_OR_FRAUD": "Security blocked card can only be set to blocked or fraud status",
+    "ONLY_ACTIVE_USER": "Only active users can perform this action",
+    "ONLY_DELETED_USER": "Only deleted users can perform this action",
+    "CONSENT_WAS_NOT_CREATED": "Consent was not created",
+    "SAME_BANK_ACCOUNT": "Cannot transfer to the same bank account",
+    "CONSENT_NOT_FOUND": "Consent not found",
+    "ISSUE_WITH_FIAT_PROVIDER": "Issue with fiat provider",
+    "ISSUE_WITH_ZYPTO_PROVIDER": "Issue with Zypto provider",
+    "ISSUE_WITH_STRIGA_PROVIDER": "Issue with Striga provider",
+    "ISSUE_WITH_UNLIMIT_PROVIDER": "Issue with Unlimit provider",
+    "USER_MUST_BE_18_YEARS_OLD": "User must be at least 18 years old",
+    "MAX_MB_IMG": "Image exceeds maximum file size",
+    "USER_MUST_BE_FROM_EEA": "User must be from EEA region",
+    "MORE_THAN_ONE_ACCOUNT_FROM_INTERGIRO": "User has more than one account from Intergiro",
+    "USER_MUST_BE_JOINED": "User must be joined to perform this action",
+    "USER_ALREADY_ACTIVE": "User is already active",
+    "TIME_PASSED": "Time has expired",
+    "RESET_OTP_NOT_PASSED": "Reset OTP verification failed",
+    "TOO_MANY_ATTEMPTS_TO_SEND_OTP": "Too many attempts to send OTP",
+    "MANY_CHECKS_TRY_AGAIN": "Too many verification attempts, please try again later",
+    "INVALID_TWO_FA_OTP": "Invalid two-factor authentication OTP",
+    "TWO_FA_SECRET_NOT_EXIST": "Two-factor authentication secret does not exist",
+    "TWO_FA_ENABLED": "Two-factor authentication is already enabled",
+    "INVALID_ATTEMPTS_TWO_FA_OTP": "Too many invalid attempts for two-factor authentication",
+    "VERSION_NOT_EXIST": "Version does not exist",
+    "ONLY_ONE_OBJECT_FIELD_SHOULD_BE_USED": "Only one object field should be used",
+    "ADMIN_SYSTEM_NOT_EXIST": "Admin system does not exist",
+    "NOT_ENOUGH_FUNDS": "Not enough funds",
+    "EXTERNAL_ACCOUNT_ALREADY_EXIST": "External account already exists",
+    "EMAIL_IS_INVALID": "Email is invalid",
+    "RESOURCES_IS_INVALID": "Resources are invalid",
+    "NOT_FOUND_CONTENT_PAGE": "Content page not found",
+    "TOO_MANY_LOGIN_ATTEMPTS": "Too many login attempts",
+    "TOO_MANY_PIN_ATTEMPTS": "Too many PIN attempts",
+    "WALLET_ALREADY_EXIST": "Wallet already exists",
+    "MCC_ALREADY_EXIST": "MCC already exists",
+    "WALLET_NOT_EXIST": "Wallet does not exist",
+    "ALREADY_SPECIFIED_WAITING_STATUS": "Waiting status already specified",
+    "PAYMENT_METHODS_LIMIT": "Payment methods limit reached",
+    "PENDING_ACTION_HAS_EXPIRED": "Pending action has expired",
+    "MCC_PERIOD_WITH_TIMELINE_ALREADY_EXIST": "MCC period with timeline already exists",
+    "TRANSACTION_HASH_ALREADY_EXIST": "Transaction hash already exists",
+    "MCC_PERIOD_TIMELINE_FROM_DATE_MUST_BE_LESS_TO_DATE": "MCC period timeline 'from date' must be less than 'to date'",
+    "MCC_PERIOD_TIMELINE_DATE_MUST_BE_GREATER_THAN_NOW": "MCC period timeline date must be in the future",
+    "MCC_NOT_EXIST": "MCC does not exist",
+    "MCC_PERIOD_NOT_EXIST": "MCC period does not exist",
+    "EDIT_IF_INTERGIRO_ACCOUNT_EXIST": "Edit only if Intergiro account exists",
+    "EDIT_IF_STRIGA_ACCOUNT_EXIST": "Edit only if Striga account exists",
+    "MCC_IS_ALREADY_PROCESS": "MCC is already in process",
+    "FAILED_CONNECT_TO_COINGECKO": "Failed to connect to Coingecko",
+    "INCORRECT_PARAMS_TO_COINGECKO": "Incorrect parameters for Coingecko",
+    "CRYPTO_ACCOUNT_ALREADY_EXIST": "Crypto account already exists",
+    "CRYPTO_ACCOUNT_NOT_EXIST": "Crypto account does not exist",
+    "CRYPTO_SESSION_NOT_EXIST": "Crypto session does not exist",
+    "ACTION_REQUEST_BODY_NOT_EXIST": "Action request body does not exist",
+    "PERMISSION_ID_NOT_EXIST": "Permission ID does not exist",
+    "COIN_HISTORY_NOT_EXIST": "Coin history does not exist",
+    "DFNS_CLIENT_NOT_INITIALIZED": "DFNS client not initialized",
+    "CRYPTO_STRIGA_ALREADY_EXIST": "Crypto Striga already exists",
+    "CRYPTO_STRIGA_NOT_EXIST": "Crypto Striga does not exist",
+    "ZYPTO_NOT_EXIST": "Zypto does not exist",
+    "CONFIRMATION_NOT_EXIST": "Confirmation does not exist",
+    "CRYPTO_STRIGA_NO_DATA_TO_UPDATE": "No data to update for Crypto Striga",
+    "CRYPTO_STRIGA_FORBIDDEN_EDIT_DATA_AFTER_PROVIDE_INFO_TO_KYC": "Cannot edit Crypto Striga data after providing info for KYC",
+    "CRYPTO_STRIGA_EMAIL_ALREADY_VERIFIED": "Crypto Striga email is already verified",
+    "CRYPTO_STRIGA_MOBILE_ALREADY_VERIFIED": "Crypto Striga mobile is already verified",
+    "CRYPTO_STRIGA_KYC_ALREADY_PROCESSED": "Crypto Striga KYC is already processed",
+    "CRYPTO_STRIGA_BEFORE_KYC_NEED_VERIFY_MOBILE": "Need to verify mobile before Crypto Striga KYC",
+    "CRYPTO_STRIGA_BEFORE_KYC_NEED_VERIFY_EMAIL": "Need to verify email before Crypto Striga KYC",
+    "FINISH_UPLOADING_DOCUMENTS_ON_INTERGIRO_SIDE": "Please finish uploading documents on Intergiro side",
+    "UNAUTHORIZED_EMAIL_MODIFICATION": "Unauthorized email modification",
+    "ZYPTO_ORDER_ID_NOT_FOUND": "Zypto order ID not found",
+    "ZYPTO_ORDER_NOT_FOUND": "Zypto order not found",
+    "ZYPTO_ORDER_HAS_ALREADY_BEEN_USED": "Zypto order has already been used",
+    "ZYPTO_ORDER_HAS_NOT_BEEN_PAID": "Zypto order has not been paid",
+    "ZYPTO_EXTERNAL_ORDER_NOT_FOUND": "Zypto external order not found",
+    "WHITELISTED_NOT_FOUND": "Whitelisted item not found",
+    "ZYPTO_ONE_OF_PARAMETERS_IS_REQUIRED": "One of the Zypto parameters is required",
+    "ONE_OF_PARAMETERS_IS_REQUIRED": "One of the parameters is required",
+    "RECAPTCHA_TOKEN_IS_REQUIRED": "ReCAPTCHA token is required",
+    "INVALID_DATE": "Invalid date",
+    "TIER0_IS_NOT_APPROVED": "Tier 0 is not approved",
+    "DESTINATION_ACCOUNT_NOT_EXIST": "Destination account does not exist",
+    "SOURCE_ACCOUNT_NOT_EXIST": "Source account does not exist",
+    "USE_EMAIL_TO_SEND_FUNDS": "You need to enter the email address that belongs to the user you want to send funds",
+    "INTEREST_REWARDS_WITH_TIMELINE_ALREADY_EXIST": "Interest rewards with timeline already exist",
+    "INTEREST_REWARDS_TIMELINE_FROM_DATE_MUST_BE_LESS_TO_DATE": "Interest rewards timeline 'from date' must be less than 'to date'",
+    "INTEREST_REWARDS_TIMELINE_DATE_MUST_BE_GREATER_THAN_NOW": "Interest rewards timeline date must be in the future",
+    "INTEREST_REWARDS_NOT_EXIST": "Interest rewards do not exist",
+    "SUBSCRIPTION_PRICE_NOT_EXIST": "Subscription price does not exist",
+    "OPERATION_SHOULD_EITHER_UPGRADE_OR_DOWNGRADE_THE_SUBSCRIPTION_LEVEL": "Operation should either upgrade or downgrade the subscription level",
+    "FORBIDDEN_APP_LAUNCH_PACKAGE": "Forbidden app launch package",
+    "ONLY_SUB_STATUS_STAKING_NFT": "Only subscription status staking NFT",
+    "CAN_ONLY_RENEW_SUBSCRIPTION_WITHIN_ONE_MONTH_BEFORE_IT_EXPIRES": "Can only renew subscription within one month before it expires",
+    "USER_MUST_COMPLETE_THE_PREVIOUS_SUBSCRIPTION_PERIOD": "User must complete the previous subscription period",
+    "SUBSCRIPTION_ID_NOW_FOUND": "Subscription ID not found",
+    "UNLIMIT_COUNTRY_NOT_SUPPORTED": "Unlimit does not support this country",
+    "UNLIMIT_PLEASE_COMPLETE_KYC_LEVEL": "Please complete KYC level 1",
+    "UNLIMIT_EXCEEDING_COUNT_TRANSACTION_LIMIT": "Exceeding Unlimit count transaction limit",
+    "UNLIMIT_EXCEEDING_AMOUNT_TRANSACTION_LIMIT": "Exceeding Unlimit amount transaction limit"
+  },
+  "validation": {
+    "emailExists": "Este correo electrónico ya está registrado",
+    "phoneExists": "Este número de teléfono ya está registrado"
+  },
+  "outJurisdictionStriga": {
+    "title": "Restricciones a las transacciones por cambio de ubicación",
+    "description": "Tu dirección IP está fuera de la UE. Aunque las transacciones de compra y venta no están disponibles, todas las demás funciones de la aplicación siguen siendo accesibles. Utiliza una VPN o espera a volver a la UE para realizar transacciones.",
+    "button": "Explorar otras funciones",
+    "understood": "Entendido"
+  },
+  "transferMoneyModal": {
+    "title": "Transferir dinero",
+    "external": {
+      "label": "Otro beneficiario externo",
+      "description": "Transfiere fondos entre cuentas en diferentes bancos"
+    },
+    "within": {
+      "label": "Dentro de Renegade",
+      "description": "Transfiere fondos entre cuentas dentro de Renegade"
+    }
+  },
+  "auth": {
+    "pincode": {
+      "create": "Escoje un código PIN",
+      "error": "Los códigos PIN deben de coincidir",
+      "repeat": "Confirma tu código PIN",
+      "success": "Hemos terminado de configurar tu código PIN",
+      "welcomeBack": "Bienvenido de nuevo",
+      "backButtonTitle": "Security",
+      "current": "Introduzca su PIN actual"
+    }
+  },
+  "upgradeSquad": {
+    "squadTypes": {
+      "pioneer": {
+        "price": "€9,99",
+        "name": "Pioneer",
+        "period": "al mes",
+        "description": "or 4,99 paid in RNG",
+        "details": {
+          "benefit1": {
+            "title": "2 Beneficios",
+            "description": "Cada beneficio es una recompensa RNG de 10€ y canjeable."
+          },
+          "benefit2": {
+            "title": "3% de Recompensas en RNG",
+            "description": "Dashboard personalizado para ganar puntos Renegade"
+          },
+          "benefit3": {
+            "title": "Límite de recompensas mensual de 300€",
+            "description": "Gane recompensas RNG con las transacciones diarias."
+          }
+        }
+      },
+      "voyager": {
+        "price": "€19,99",
+        "name": "Voyager",
+        "period": "al mes",
+        "description": "o 9,99 pagados en RNG",
+        "chip": "La mejor relación calidad-precio",
+        "details": {
+          "benefit1": {
+            "title": "3 Beneficios",
+            "description": "Cada beneficio es una recompensa RNG de 10€ y canjeable."
+          },
+          "benefit2": {
+            "title": "3% de Recompensas en RNG",
+            "description": "Dashboard personalizado para ganar puntos Renegade"
+          },
+          "benefit3": {
+            "title": "2.500€ de límite mensual de recompensa",
+            "description": "Gane recompensas RNG con las transacciones diarias."
+          }
+        }
+      },
+      "vanguard": {
+        "price": "€29,99",
+        "name": "Vanguard",
+        "period": "al mes",
+        "description": "o 19,99 pagados en RNG",
+        "details": {
+          "benefit1": {
+            "title": "5 Beneficios",
+            "description": "Cada beneficio es una recompensa RNG de 10€ y canjeable."
+          },
+          "benefit2": {
+            "title": "3% de Recompensas en RNG",
+            "description": "Dashboard personalizado para ganar puntos Renegade"
+          },
+          "benefit3": {
+            "title": "€ 20,000 monthly reward cap",
+            "description": "Gane recompensas RNG con las transacciones diarias."
+          }
+        }
+      }
+    },
+    "title": "¡Suba de categoría a uno de nuestros Squads!",
+    "subtitle": "Más ventajas, más diversión",
+    "closePopup": "Cerrar pop-up",
+    "become": "Conviértete en un {tipo}",
+    "currentTier": "Current tier"
+  },
+  "cardStatus": {
+    "ACTIVE": "Activa",
+    "BLOCKED": "Bloqueada",
+    "DELETED": "Eliminada",
+    "FRAUD": "Fraude",
+    "FROZEN": "Congelada",
+    "INACTIVE": "Inactiva",
+    "BLOCK": "Block"
+  },
+  "biometrics": {
+    "enable": "Activar {biometricType}",
+    "faceId": "Face ID",
+    "fingerprint": "Huella dactilar",
+    "description": "Podrás acceder a la app autenticándote con {biometricType} "
+  },
+  "cards": {
+    "confirmOrder": {
+      "CardType": "Tipo de tarjeta",
+      "button": "Realizar pedido por {price}",
+      "editAddress": "Editar dirección de entrega",
+      "name": "Nombre completo",
+      "price": "Precio",
+      "shippingAddress": "Dirección de envío",
+      "warning": "Aviso: Usaremos la dirección anterior para la entrega, puedes cambiarla a continuación."
+    },
+    "details": "Detalles de la tarjeta",
+    "onTheyWay": {
+      "button": "Activar tarjeta física",
+      "content": "Tu tarjeta de débito física llegará dentro de 7 a 10 días hábiles. Una vez que la tengas en tus manos, solo haz clic en el botón \"Activar tarjeta\" a continuación, aquí en la aplicación, para comenzar a usarla.",
+      "tittle": "¡Tu tarjeta física está en camino! 🚚"
+    },
+    "orderPhysical": {
+      "button": "Configura tu tarjeta",
+      "features": {
+        "anywhere": "Tarjeta exclusiva de metal",
+        "limit": "Límite de gasto mensual de $175k",
+        "paid": "$149 anuales (después del primer año)",
+        "topup": "Recarga con cripto, gasta globalmente"
+      },
+      "header": "Pide tu tarjeta",
+      "pricing": "$349",
+      "pricingDescription": "En el primer año y pagado con criptomonedas",
+      "cardDetails": {
+        "METAL": {
+          "price": "$349",
+          "title": "En el primer año y pagado con cryptos",
+          "details": {
+            "exclusiveCard": {
+              "title": "Tarjeta metálica exclusiva",
+              "description": "Diseño de primera calidad, hecho para ofrecer durabilidad y estilo."
+            },
+            "topUpWithCrypto": {
+              "title": "Recarga con cryptos, gasta por todo el mundo",
+              "description": "Cargue sin problemas su tarjeta con cryptos y utilícela en todo el mundo"
+            },
+            "spendingLimit": {
+              "title": "Límite de gasto de 15k en una transacción",
+              "description": "Realice compras de alto valor con un límite de transacción única de 150.000€."
+            },
+            "annualCharge": {
+              "title": "149$ anuales",
+              "description": "Cargo anual después del primer año."
+            }
+          },
+          "metal": "Metal"
+        },
+        "PLASTIC": {
+          "price": "$129",
+          "title": "En el primer año y pagado con cryptos",
+          "details": {
+            "exclusiveCard": {
+              "title": "Tarjeta de plástico exclusiva",
+              "description": "Diseño de primera calidad, fabricado para ofrecer durabilidad y estilo."
+            },
+            "topUpWithCrypto": {
+              "title": "Recarga con cryptos, gasta por todo el mundo",
+              "description": "Cargue sin problemas su tarjeta con cryptos y utilícela en todo el mundo"
+            },
+            "spendingLimit": {
+              "title": "Límite de gasto de 150k en una transacción",
+              "description": "Realice compras de alto valor con un límite de transacción de 150.000€."
+            },
+            "annualCharge": {
+              "title": "$149 annually",
+              "description": "Annual charge after the first year."
+            }
+          }
+        }
+      },
+      "startButton": "Start card setup"
+    },
+    "pin": "Cambiar PIN",
+    "pinPage": {
+      "change": {
+        "confirm": {
+          "content": "Configura un código PIN de 4 dígitos para asegurar tu tarjeta. \nEvita secuencias fáciles como “1234”. Mantén tu PIN confidencial.",
+          "title": "Confirmar nuevo PIN de tarjeta"
+        },
+        "create": {
+          "content": "Por favor ingresa tu PIN actual para verificar tu identidad y proceder a establecer un nuevo PIN para tu tarjeta.",
+          "title": "Crear nuevo PIN de tarjeta"
+        },
+        "current": {
+          "content": "Por favor ingresa tu PIN actual para verificar tu identidad y proceder a establecer un nuevo PIN para tu tarjeta.",
+          "title": "Ingresa el PIN actual de la tarjeta"
+        }
+      }
+    },
+    "seePin": {
+      "button": "Ver PIN",
+      "title": "El código PIN de tu tarjeta de débito Renegade “************{lastNumbers}” es:",
+      "warning": "Recuerda que tu PIN es personal, memorízalo y no lo compartas. Siempre cúbrelo con tu otra mano al escribirlo.",
+      "header": "Tu código PIN",
+      "is": " is:"
+    },
+    "seePinPage": "Ver PIN",
+    "settings": "Ajustes",
+    "pinDescription": "Cambiar el código PIN actual de su tarjeta de débito.",
+    "managePin": "Gestionar PIN",
+    "seePinPageDescription": "Ver el código PIN actual de su tarjeta de débito.",
+    "topUp": "Recarga",
+    "type": {
+      "metal": "Tarjeta metálica",
+      "plastic": "Tarjeta de plástico"
+    },
+    "popup": {
+      "settings": "You can now link your visa card to pay with euros or crypto coins by tapping here and linking your card"
+    },
+    "cardsDetails": {
+      "timerInfo": {
+        "part1": "You will see this information for",
+        "part2": "seconds",
+        "part3": "If you run out of time, sign again"
+      },
+      "cardHolderForm": {
+        "basicInfo": {
+          "name": "Cardholder Name",
+          "cardNumber": "Card Number",
+          "expires": "Expires",
+          "limitation": "Card ATM limitation",
+          "day": "a day",
+          "cvv": "CVV"
+        }
+      }
+    },
+    "see3DS": {
+      "title": "See 3DS password",
+      "button": "See 3DS",
+      "subtitle": "3DS Password for online purchases",
+      "warning": "Remember that your 3DS password is personal, memorize it and do not share it. Always cover it with your other hand when typing."
+    },
+    "myPins": "My PINs",
+    "striga": {
+      "orderCard": "Order card",
+      "orderPhysicalButton": "Place order for €9,99",
+      "orderVirtualButton": "Place order for €0,00",
+      "orderWarningMessage": "Just a heads-up: When you order your debit card, the fee will be automatically deducted from your IBAN account.",
+      "orderPhysicalCardOptions": {
+        "option1": "IBAN connected to Crypto environment",
+        "option1Description": "Instantly create a European IBAN account, giving you full access to seamless international banking and transfers.",
+        "option2": "Earn rewards in RNG",
+        "option2Description": "Depending on the squad you choose you can have up to 5 benefits, 3% rewards in RNG and up to €35,000 monthly reward cap.",
+        "option3": "Physical VISA Card",
+        "option3Description": "Get a physical VISA card for fast, secure online payments and easy access to your funds anywhere, anytime."
+      },
+      "orderVirtualCardOptions": {
+        "option1": "IBAN connected to Crypto environment",
+        "option1Description": "Instantly create a European IBAN account, giving you full access to seamless international banking and transfers.",
+        "option2": "Earn rewards in RNG",
+        "option2Description": "Depending on the squad you choose you can have up to 5 benefits, 3% rewards in RNG and up to €35,000 monthly reward cap.",
+        "option3": "Virtual VISA Card",
+        "option3Description": "Get a virtual VISA card for fast, secure online payments and easy access to your funds anywhere, anytime."
+      },
+      "orderVirtualCardButton": "Order virtual card",
+      "orderPhysicalCardButton": "Order physical card",
+      "comingSoonButton": "Coming soon...",
+      "popular": "(Popular)",
+      "subtitleVirtual": "Free of charge",
+      "subtitlePhysical": "One Time Payment",
+      "insufficientModal": {
+        "title1": "Insufficient IBAN account balance",
+        "title2": "Deposit required",
+        "note": "Note : Please check your IBAN account balance first, as the card fee will be deducted directly from there.",
+        "depositButton": "Deposit",
+        "notNowButton": "Not now"
+      },
+      "orderPhysicalForm": {
+        "header": "Delivery address",
+        "title": "Add delivery address",
+        "country": "Country",
+        "city": "City",
+        "addressLine1": "Address Line 1",
+        "addressLine2": "Address Line 2",
+        "postalCode": "Postal code",
+        "dispatchMethod": "Dispatch method",
+        "button": "Review details",
+        "dispatchOptions": {
+          "option1": {
+            "title": "Express",
+            "description": "Fasted delivery option"
+          },
+          "option2": {
+            "title": "Tracked",
+            "description": "Provided a tracking number"
+          },
+          "option3": {
+            "title": "Post",
+            "description": "Sent via untracked mail"
+          }
+        }
+      },
+      "cardsMFA": "Striga Cards MFA"
+    },
+    "blockCard": "Bloquear Tarjeta",
+    "blockCardLower": "Bloquear tarjeta",
+    "cardDetails": "Detalles de la Tarjeta"
+  },
+  "benefits": {
+    "actions": {
+      "next": "Next",
+      "continue": "Continue",
+      "understood": "Understood",
+      "cancel": "Cancel"
+    },
+    "errors": {
+      "notHaveEnoughSlots": "You dont have enough slots to add more benefits",
+      "select": "You need to select a benefit",
+      "calculatingGasFee": "Error calculating the gas fee. {shortMessage}",
+      "needToSelectBenefit": "You need to select a benefit"
+    },
+    "header": "Benefit Hub",
+    "helpCentre": {
+      "backButton": "Help centre",
+      "title": "Contact us!",
+      "subTitle": "Any question or remarks? Just write us a message!",
+      "form": {
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "emailAddress": "Email Address",
+        "selectSubject": "Select Subject",
+        "selectSubjectOptions": {
+          "option1": "General Inquiry",
+          "option2": "My benefit didn’t apply to my transaction",
+          "option3": "My last transaction didn’t use my benefit",
+          "option4": "I can’t use my benefit"
+        },
+        "bodyMessage": "Hello, I need help with...",
+        "selectSubjectPlaceholder": "Choose what fits more your case",
+        "button": "Send Message"
+      }
+    },
+    "benefitsLeft": "Beneficios restantes",
+    "benefitsHubActions": "Acciones del Centro de Beneficios",
+    "benefitsHubHelp": "Ayuda del Centro de Beneficios",
+    "claimYourBenefits": "Reclamar tus beneficios",
+    "pendingClaims": "Reclamaciones Pendientes",
+    "readyToClaim": "Listo para reclamar",
+    "claimRNG": "Reclamar RNG",
+    "connectWallet": "Conectar wallet",
+    "errorClaimingRNG": "Error al Reclamar RNG",
+    "reClaimRNG": "Re-reclamar RNG",
+    "ourMostChosenBenefits": "Nuestros beneficios más elegidos",
+    "next": "Siguiente",
+    "gasFeeToClaimRNG": "Tarifa de Gas para reclamar RNG",
+    "gasFeeDescription": "Para reclamar tu RNG, ten en cuenta que se aplicará una tarifa de gas. Asegúrate de estar al tanto de esto antes de continuar.",
+    "tiles": {
+      "selectBenefit": {
+        "title": "Select Benefit",
+        "description": "All our options here"
+      },
+      "history": {
+        "title": "Benefit History",
+        "description": "Active and future"
+      },
+      "helpCentre": {
+        "title": "Help Centre",
+        "description": "Customer support"
+      },
+      "FAQ": {
+        "title": "FAQ"
+      }
+    },
+    "main": {
+      "1benefitEurRng": "1 Benefit = 10 EUR in RNG",
+      "errorSignature": {
+        "title": "Error Claiming RNG",
+        "subtitle": "Ready to claim {totalUnUsedClaimable} RNG"
+      }
+    },
+    "gasCost": "Gas Cost",
+    "gasSufficientETH": "You have sufficient ETH to proceed with the claiming",
+    "gasWillBeDeducted": "You will be deducted: {gasFee} ETH on Ethereum",
+    "gasInsufficientFee": "Insufficient gas fee",
+    "gasYouNeedToAddAtLeast": "You need to add at least: {missingGas} ETH on Ethereum",
+    "successfullyClaimed": "Your benefit has been successfully claimed and added to your Vault wallet.",
+    "transactionHash": "Transaction Hash: {transactionHash}"
+  },
+  "initPage": {
+    "title": "¡Estás en la lista de espera, Felicitaciones!",
+    "subtitle": "Te notificaremos por correo electrónico cuando tengas acceso completo a la aplicación Renegade",
+    "or": "O",
+    "orderWeb3": "Pedir tarjeta Web3",
+    "getNFT": "Obtén un NFT y acceso instantáneo"
+  },
+  "popUpManageCard": {
+    "header": "Gestionar PIN"
+  },
+  "coinSelector": {
+    "header": "Seleccionar moneda",
+    "searchPlaceholder": "Buscar moneda..."
+  },
+  "commons": {
+    "cancel": "Cancelar",
+    "close": "Cerrar",
+    "connectWallet": "Conectar billetera",
+    "continue": "Continuar",
+    "copyLink": "Copiar enlace",
+    "hideBalance": "Ocultar saldo",
+    "next": "Siguiente",
+    "seeAll": "Ver todo",
+    "showBalance": "Mostrar saldo",
+    "signTransaction": "Firmar transacción en tu billetera",
+    "signUp": "Registrarse",
+    "time": {
+      "minutes": "Minutos",
+      "seconds": "Segundos"
+    },
+    "topUp": "+ Recargar",
+    "tryAgain": "Intentar de nuevo",
+    "cardBalance": "Balance de la tarjeta",
+    "copiedToClipboard": "Copiado al portapapeles",
+    "renegadeWeb3card": "Renegade Web3Card",
+    "seeMore": "Ver más",
+    "history": "Historia",
+    "language": "Idioma",
+    "activateCard": "Activar tarjeta",
+    "beneficiaries": "Beneficiarios",
+    "searchLabel": "Etiqueta de búsqueda.",
+    "fetchingNewData": "Fetching new data...",
+    "understandAndContinue": "Understand and continue",
+    "faq": "FAQ",
+    "seeDetails": "see details",
+    "done": "Done",
+    "showAll": "Show all",
+    "via": "via",
+    "swap": "swap",
+    "bridge": "bridge",
+    "on": "on",
+    "renegade": "Renegade",
+    "search": "Search...",
+    "proceedCardOrdering": "Proceed to card ordering",
+    "actionNeeded": "Action needed"
+  },
+  "errorMessages": {
+    "code": {
+      "INSUFFICIENT_FUNDS": {
+        "message": "No tienes suficientes fondos para realizar esta transacción. \n Por favor, agrega más fondos e inténtalo de nuevo.",
+        "title": "Fondos insuficientes"
+      },
+      "default": {
+        "message": "Ha ocurrido un error, por favor inténtalo de nuevo más tarde",
+        "title": "Ha ocurrido un error"
+      }
+    },
+    "forms": {
+      "alphaNumericPlusSymbols": "Este campo solo debe contener caracteres alfanuméricos y símbolos de un solo byte.",
+      "birthdate": "Debes tener al menos 18 años.",
+      "onyAlphabeticWithHyphensAndSpaces": "Por favor, usa solo letras simples no acentuadas del alfabeto inglés, espacios o guiones"
+    },
+    "wrongOTP": {
+      "message": "El OTP que ingresaste es incorrecto. Por favor, inténtalo de nuevo.",
+      "title": "OTP inválido"
+    }
+  },
+  "home": {
+    "header": "Hola, ",
+    "tiles": {
+      "topUp": {
+        "title": "Recargar",
+        "description": "Añadir fondos a su tarjeta"
+      },
+      "transactions": {
+        "title": "Transacciones",
+        "description": "Movimientos recientes"
+      },
+      "accountDetails": {
+        "title": "Info de la cuenta",
+        "description": "Detalles de tu cuenta"
+      },
+      "mySquad": {
+        "description": "Recompensas por transacción",
+        "title": "Mi Squad"
+      },
+      "wallet": {
+        "title": "Wallet conectada",
+        "description": "Conectar wallet"
+      },
+      "insights": {
+        "title": "Insights",
+        "description": "Financial dashboard"
+      },
+      "assetReports": {
+        "title": "Asset Reports",
+        "description": "Crypto insights"
+      }
+    },
+    "benefitsHub": "Centro de Beneficios",
+    "myStakes": "Mis Stakes",
+    "upTo21APY": "Hasta 21% APY",
+    "strigaCards": "Tarjetas Striga",
+    "yourStrigaCards": "Tus tarjetas Striga"
+  },
+  "changelenguage": {
+    "header": "Por favor, selecciona tu nuevo idioma y actualízalo como el nuevo idioma",
+    "modalheader": "¿Estás seguro de que quieres actualizar el idioma?",
+    "title": "Cambiar idioma"
+  },
+  "kyc": {
+    "docType": {
+      "0": {
+        "content": "Pasaportes de todo el mundo incluidos.",
+        "title": "Pasaporte"
+      },
+      "1": {
+        "content": "Documento oficial.",
+        "title": "Licencia de conducir"
+      },
+      "2": {
+        "content": "Aceptamos tarjetas de identificación y tarjetas de permiso de residencia.",
+        "title": "Tarjeta de identidad"
+      },
+      "content": "Por favor elige el documento con el que deseas verificar tu identidad.",
+      "title": "Tipo de documento",
+      "warning": "Asegúrate de que tu prueba de identificación sea válida y no expire en los próximos 7 meses. Solo aceptamos documentación en inglés o español. Si es necesario, usa DeepL para traducir tus documentos."
+    },
+    "idCard": {
+      "content": "Por favor proporciona la siguiente información para continuar con el proceso KYC.",
+      "document": {
+        "backPlaceholder": "Adjuntar lado posterior",
+        "frontPlaceholder": "Adjuntar lado frontal",
+        "genericPlaceholder": "Adjuntar aquí",
+        "titleBothSides": "Lado frontal y posterior de la identificación",
+        "titleSingleSide": "Lado frontal del pasaporte"
+      },
+      "expedition": {
+        "placeholder": "Ejemplo: 25/02/2015",
+        "title": "Fecha de expedición del documento de identidad"
+      },
+      "expiration": {
+        "placeholder": "Ejemplo: 25/02/2025",
+        "title": "Fecha de emisión de la identificación"
+      },
+      "idNumber": {
+        "placeholder": "Ejemplo: 70292003R",
+        "title": "Número de identificación"
+      },
+      "issuedBy": {
+        "placeholder": "Selecciona el país emisor",
+        "title": "Emitido por"
+      },
+      "language": {
+        "placeholder": "Ejemplo: Inglés",
+        "title": "Idioma del documento de identificación"
+      },
+      "title": "Tarjeta de identidad"
+    },
+    "proofOfAddress": {
+      "content": "Por favor elige el documento con el que deseas verificar tu dirección.",
+      "docselectorwarning": "Asegúrate de que tu prueba de dirección sea válida y no expire en los próximos 7 meses. Solo aceptamos documentación en inglés o español. Si es necesario, usa DeepL para traducir tus documentos.",
+      "document": {
+        "backPlaceholder": "Adjuntar lado posterior",
+        "frontPlaceholder": "Adjuntar lado frontal",
+        "genericPlaceholder": "Adjuntar aquí",
+        "titleBothSides": "Lado frontal y posterior de la dirección"
+      },
+      "issuedBy": {
+        "placeholder": "Selecciona el país emisor",
+        "title": "Documento emitido por"
+      },
+      "issuedDate": {
+        "title": "Fecha de emisión de la dirección"
+      },
+      "language": {
+        "placeholder": "Ejemplo: Inglés",
+        "title": "Idioma del documento"
+      },
+      "method": {
+        "bankLetter": {
+          "content": "Carta oficial de tu banco confirmando tu dirección con fecha y firma.",
+          "title": "Carta del banco"
+        },
+        "bankStatement": {
+          "content": "Documento reciente (dentro de los últimos 3 meses) que enumera transacciones y tu dirección.",
+          "title": "Estado de cuenta bancaria"
+        },
+        "creditCard": {
+          "content": "Estado de cuenta reciente de una tarjeta de crédito o débito que muestre transacciones y tu dirección.",
+          "title": "Estado de cuenta de tarjeta"
+        },
+        "utilityBill": {
+          "content": "Factura de servicio reciente (dentro de los últimos 3 meses) con tu nombre y dirección.",
+          "title": "Factura de servicios"
+        }
+      },
+      "title": "Prueba de dirección",
+      "warning": "Requisito de prueba de dirección: envía una prueba de dirección actual (no mayor a 75 días) que coincida con los detalles del formulario."
+    },
+    "status": {
+      "pending": {
+        "description": "\"Nota\": tu perfil está en verificación.\n Usualmente toma 24 horas verificar.\n Gracias por tu paciencia.",
+        "title": "Pendiente"
+      },
+      "rejected": {
+        "description": {
+          "both": {
+            "generic": "Tu perfil ha sido rechazado debido a información incorrecta en tu KYC. Por favor, vuelve a intentarlo después de rectificarlo.",
+            "needs-translation": "Tu documento no pudo ser aceptado. Asegúrate de que cumpla con estos criterios:-En inglés o español (usa DeepL para traducción gratuita si es necesario).-Aceptado: estado de cuenta bancaria, factura de servicios o documento oficial.-Debe ser un escaneo o documento digital; no se aceptan fotografías. Por favor revisa y vuelve a subirlo."
+          },
+          "wrong-address": {
+            "generic": "Tu perfil ha sido rechazado debido a información incorrecta en tu prueba de dirección. Por favor, vuelve a intentarlo después de rectificarlo.",
+            "needs-translation": "Tu documento no pudo ser aceptado. Asegúrate de que cumpla con estos criterios:-En inglés o español (usa DeepL para traducción gratuita si es necesario).-Aceptado: estado de cuenta bancaria, factura de servicios o documento oficial.-Debe ser un escaneo o documento digital; no se aceptan fotografías. Por favor revisa y vuelve a subirlo."
+          },
+          "wrong-documentId": {
+            "generic": "Tu perfil ha sido rechazado debido a información incorrecta en tu prueba de identidad. Por favor, vuelve a intentarlo después de rectificarlo.",
+            "needs-translation": "Tu documento no pudo ser aceptado. Asegúrate de que cumpla con estos criterios:-En inglés o español (usa DeepL para traducción gratuita si es necesario).-Aceptado: estado de cuenta bancaria, factura de servicios o documento oficial.-Debe ser un escaneo o documento digital; no se aceptan fotografías. Por favor revisa y vuelve a subirlo."
+          }
+        },
+        "title": "Se requiere acción"
+      },
+      "title": "Estado KYC",
+      "verified": {
+        "description": "¡Felicidades! Tu perfil ha sido aprobado por KYC y ahora puedes solicitar oficialmente tu tarjeta VISA.",
+        "title": "Verificado"
+      }
+    }
+  },
+  "daysOfWeek": {
+    "friday": "Viernes",
+    "monday": "Lunes",
+    "saturday": "Sábado",
+    "sunday": "Domingo",
+    "thursday": "Jueves",
+    "today": "Hoy",
+    "tuesday": "Martes",
+    "wednesday": "Miércoles"
+  },
+  "subscriptionOneTime": {
+    "header": "Confirmar pago",
+    "title": "Complete su suscripción",
+    "details": "Haga clic en el botón de abajo para finalizar su suscripción de pago único.",
+    "buttonText": "Abrir enlace de pago"
+  },
+  "forgotPassword": {
+    "error": {
+      "EMAIL_NOT_EXIST": "El correo electrónico no existe",
+      "MANY_CHECKS_TRY_AGAIN": "Demasiados intentos, inténtalo de nuevo",
+      "OTHER": "Algo salió mal",
+      "USER_BLOCKED": "El usuario está bloqueado",
+      "USER_NOT_EXIST": "El usuario no existe",
+      "WRONG_OTP": "OTP incorrecto",
+      "NEW_PASS_MUST_BE_DIFFERENT": "La nueva contraseña debe ser diferente",
+      "PHONE_WAS_EXIST": "Este número de teléfono ya está en uso",
+      "USER_ALREADY_EXIST": "Este usuario ya existe",
+      "TOO_MANY_LOGIN_ATTEMPTS": "Too many login attempts. Please come back later!"
+    },
+    "header": "Olvidé mi contraseña",
+    "inputEmail": {
+      "action": {
+        "confirm": "Siguiente",
+        "back": "Atrás"
+      },
+      "title": "Ingresa tu correo electrónico registrado para recibir un OTP y restablecer la contraseña."
+    },
+    "inputNewPassword": {
+      "action": {
+        "confirm": "Confirmar"
+      },
+      "createPass": "Crear nueva contraseña",
+      "reEnterPass": "Reingresar contraseña",
+      "rule": "Debe tener al menos 12 caracteres con una combinación de letras mayúsculas, minúsculas, números y símbolos !{'@'}{'#'}.",
+      "password": "Password"
+    },
+    "inputOTP": {
+      "checkSpam": "(¡No olvides revisar la carpeta de spam!)",
+      "subtitle": "Por favor, ingresa el código de 6 dígitos enviado a tu dirección de correo electrónico “{email}” para restablecer tu contraseña.",
+      "title": "Revisa tu bandeja de entrada",
+      "codeExpire": "El código caduca en"
+    },
+    "modal": {
+      "successChangePass": {
+        "action": {
+          "logIn": "Iniciar sesión"
+        },
+        "header": "Éxito",
+        "text": "Tu nueva contraseña ha sido guardada y \nestá lista para ser usada."
+      }
+    }
+  },
+  "lang": {
+    "Arabic": "Árabe",
+    "Chinese": "Chino",
+    "English": "Inglés",
+    "French": "Francés",
+    "German": "Alemán",
+    "Hindi": "Hindi",
+    "Italian": "Italiano",
+    "Japanese": "Japonés",
+    "Other": "Otro",
+    "Portuguese": "Portugués",
+    "Russian": "Ruso",
+    "Spanish": "Español"
+  },
+  "getStarted": {
+    "title": "Comencemos",
+    "action": "Creando nueva cuenta vIBAN",
+    "description": "Tu residencia se encuentra dentro del área SEPA. Por favor comienza creando una cuenta vIBAN."
+  },
+  "getWeb3Auth": {
+    "action": "Obtener una tarjeta Web3",
+    "subtitle": "Puedes recargar tu tarjeta con criptomonedas y \n gastarlas en transacciones y pagos diarios.",
+    "title": "Solicita tu tarjeta Web3"
+  },
+  "networkSelector": {
+    "header": "Seleccionar red",
+    "searchPlaceholder": "Buscar red...",
+    "selected": "Red seleccionada",
+    "network": "Redes",
+    "assets": "Activos",
+    "seeAll": "Ver todo"
+  },
+  "noAssets": "No has comprado ninguna moneda",
+  "noTransactions": "No has realizado ninguna transacción",
+  "otp": {
+    "content": "Se ha enviado un OTP a \"{mail}\". Por favor ingrésalo aquí para continuar viendo tu código PIN. El OTP es válido por 10 minutos.",
+    "title": "Por favor revisa tu correo electrónico",
+    "content2": "Please enter it here to continue viewing your card PIN code. The OTP is valid for 10 minutes.",
+    "content1": "Please enter it here to continue viewing your 3DS Password. The OTP is valid for 10 minutes.",
+    "content3": "Please enter it here to continue viewing your card details. The OTP is valid for 10 minutes.",
+    "description": "Didn’t receive the code?",
+    "link": "Click to resend",
+    "titleCardDetails": "See card details"
+  },
+  "popUpStatus": {
+    "buttons": {
+      "active": "Activar",
+      "block": "Bloqueado"
+    },
+    "confirmStatus": {
+      "buttonBlock": "Bloquear tarjeta",
+      "title": "¿Estás seguro de que deseas cambiar el estado de la tarjeta a bloqueada permanentemente?"
+    },
+    "content": "Elige el estado de tu tarjeta",
+    "header": "Actualizar estado de la tarjeta",
+    "label": "Estado de la tarjeta"
+  },
+  "receive": {
+    "depositAddress": "Dirección de depósito",
+    "expectedArrival": "Tiempo estimado de llegada",
+    "goBack": "Regresar",
+    "headerTitle": "Depositar Criptomonedas",
+    "shareAddress": "Compartir dirección",
+    "infoblockchain": "Información de la red: Enviar sólo a la red {blockchain} a esta dirección. El envío de otros activos puede provocar una pérdida permanente."
+  },
+  "successMessages": {
+    "content": {
+      "message": "Tu recarga de cuenta ha sido iniciada con éxito. Por favor, espera unos minutos para que la transacción se procese completamente y gracias por tu paciencia.",
+      "title": "¡Recarga exitosa!"
+    }
+  },
+  "tabs": {
+    "cards": "Tarjetas",
+    "crypto": "Crypto",
+    "home": "Inicio",
+    "transfer": "Transferir",
+    "vault": "Bóveda",
+    "rewards": "Recompensas"
+  },
+  "topUp": {
+    "button": "Recargar",
+    "ethSurcharge": "La red de Ethereum tiene un recargo de 10$.",
+    "from": "De: ",
+    "genericError": {
+      "content": "Parece que algo salió mal durante el proceso, por favor inténtalo de nuevo en un rato.",
+      "title": "¡Ups! Algo salió mal"
+    },
+    "genericMinimum": "Hay un monto mínimo de recarga de {amount}$",
+    "header": "Ingresar monto",
+    "notEnoughFundsError": {
+      "content": "Pareces no tener suficientes fondos para pagar la transferencia, necesitarías un total de {amount} para proceder con la transacción.",
+      "title": "¡Ups! Parece que no tienes suficientes fondos"
+    }
+  },
+  "transactions": {
+    "header": {
+      "title": "Transacciones de la tarjeta"
+    },
+    "history": {
+      "title": "Historial de transacciones"
+    },
+    "info": {
+      "cardNumber": {
+        "title": "Número de tarjeta"
+      },
+      "date": {
+        "title": "Fecha"
+      },
+      "reference": {
+        "title": "Referencia"
+      },
+      "status": {
+        "title": "Estado"
+      },
+      "title": "Detalles de la transacción",
+      "transactionId": {
+        "title": "ID de transacción"
+      },
+      "category": {
+        "title": "Category"
+      },
+      "subState": {
+        "title": "Sub state"
+      },
+      "amountIn": {
+        "title": "Amount in {currency}"
+      },
+      "exchangeFee": {
+        "title": "Exchange Fee"
+      },
+      "flatFee": {
+        "title": "Flat Fee"
+      }
+    },
+    "status": {
+      "RECEIVED": "Recibido",
+      "SENT": "Enviado",
+      "paid": "Pagado",
+      "DECLINE": "Declined",
+      "PENDING": "Pending",
+      "PAID": "Pagado",
+      "refunded": "Refunded",
+      "completed": "Completed",
+      "rejected": "Rejected",
+      "pending": "Pending",
+      "REFUND": "Refunded",
+      "PURCHASED": "Purchased",
+      "SOLD": "Sold"
+    },
+    "noRecentTransactions": "Ninguna transacción reciente",
+    "filterDateTransactions": {
+      "title": "Filter transactions",
+      "dateRange": "Date Range",
+      "today": "Today",
+      "yesterday": "Yesterday",
+      "thisMonth": "This Month",
+      "pastMonths": "Past 3 Months",
+      "applyFilter": "Apply filter",
+      "clearFilter": "Clear filter",
+      "toastFilterSuccess": "Filter applied successfully",
+      "toastFilterError": "No transaction found in that date range"
+    },
+    "shareAsPicture": "Compartir como imagen"
+  },
+  "subscriptionMail": {
+    "header": "Complete su suscripción",
+    "title": "Complete su suscripción",
+    "details": "Compruebe su correo para finalizar su suscripción, simplemente haga clic en el enlace de arriba para completar su pago",
+    "buttonText": "Open email app",
+    "checkSpam": "¿No has recibido el enlace de pago? Compruebe su carpeta de correo no deseado (spam)."
+  },
+  "wallet": {
+    "actions": {
+      "receive": "RECIBIR",
+      "send": "ENVIAR",
+      "swap": "SWAP"
+    },
+    "asset": {
+      "24hChange": "Últimas 24H",
+      "date": "Fecha",
+      "price": "Precio",
+      "time": "Hora",
+      "balance": "Balance",
+      "tokenBalance": "Balance {symbol}",
+      "value": "Valor",
+      "noData": "No data available"
+    },
+    "assets": {
+      "title": "Mis assets",
+      "header": "Enviar asset",
+      "selectHeader": "Seleccionar asset"
+    },
+    "network": "Red",
+    "send": {
+      "amount": "Cantidad",
+      "address": "Dirección",
+      "amountDescription": "Balance actual: ",
+      "currentBalance": "Balance actual:",
+      "from": "Enviar desde",
+      "header": "Enviar {symbol}",
+      "network": "Red",
+      "networkFee": "Comisión de red",
+      "netWorkFee": "Tasa de red",
+      "placeholders": {
+        "address": "Mantén pulsado para pegar",
+        "amount": "Escribe la cantidad deseada",
+        "transactionFee": "Tasa de transacción"
+      },
+      "review": {
+        "coin": "Moneda",
+        "description": "Asegúrese de que la dirección es correcta. Las transacciones son irreversibles y podrían provocar pérdidas permanentes si no se envían a la dirección correcta.",
+        "errorModal": {
+          "title": "Algo ha ido mal en la transacción."
+        },
+        "loadingModal": {
+          "subTitle": "Estamos procesando su pedido.",
+          "title": "¡Ya casi has terminado!"
+        },
+        "sourceUsed": "Fuente utilizada",
+        "subTitle": "Usted enviará",
+        "successModal": {
+          "button": "Ir a la bóveda",
+          "subTitle": "Recibirás un correo electrónico cuando se haya completado la transacción.",
+          "title": "Su pedido ha sido confirmado."
+        },
+        "title": "Revisar detalles"
+      },
+      "sendFromValue": "Renegade wallet",
+      "withdraw": "Retirar",
+      "userreceiv": "El usuario recibirá",
+      "insuficientGasFee": "Insufficient funds, your balance is insufficient to pay the gas fee for the transaction."
+    },
+    "transactions": {
+      "assetDetaill": "Historial de la red",
+      "details": {
+        "Recipientaddress": "Dirección del destinatario",
+        "Senderaddress": "Dirección del remitente",
+        "Transactionfee": "Tasa de transacción",
+        "amountReceived": "Importe recibido",
+        "currency": "Moneda",
+        "hash": "Hash de la transacción",
+        "status": "Completado",
+        "title": "Detalles de la transacción"
+      },
+      "seeAll": "Ver todos",
+      "title": "Mis transacciones"
+    },
+    "cryptosMissingModal": {
+      "title": "Cryptos missing",
+      "description": "Oops! It looks like you don't have enough cryptos. Please add funds and try again later."
+    }
+  },
+  "kycTier2": {
+    "description": {
+      "approved": "Buenas noticias! Tus documentos han sido aprobados. Ahora puede disfrutar de un limite de transacciones mas alto. Muchas gracias por proporcionar la documentación y disfruta del nuevo limite de gasto.",
+      "initiated": "Hemos notado un aumento en tu volumen de transacciones. Para que podamos ofrecerte un servicio continuo,deberá realizar una verificación adicional dentro de ${verificationExpiryDate.value} para continuar con la transacción.",
+      "initiatedLeftLessThan10Days": "Hemos notado un aumento en su volumen de transacciones. Para que podamos ofrecerte un servicio continuo ,debe completar una verificación adicional dentro del {verificationExpiryDate} para continuar con la transacción. De lo contrario su cuenta será bloqueada.",
+      "pending": "Gracias por enviar tus documentos. Tu procedimiento KYC se ha iniciado y actualmente está pendiente de aprobación. Te mantendremos informado tan pronto como el estado de tu KYC se actualice. Muchas gracias por su pacienca.",
+      "rejected": "Hubo un problema con los documentos enviados. Vuelva a cargar documentos claros y precisos.,para que nuestro especialista pueda revisar su procedimiento nuevamente.",
+      "rejectedFinal": "Lamentamos informarle que su documentación ha sido rechazada definitivamente por inconsistencias. Tu cuenta no puede ser aprobada."
+    },
+    "link": {
+      "approved": "Entendido",
+      "proceed": "Haga clic aquí para continuar.",
+      "rejectedFinal": "Contacta con nuestro servicio de atención al cliente para más información sobre tu estado."
+    },
+    "modal": {
+      "ensureContinued": "Para que podamos ofrecerle un servicio continuo, debe en el plazo de",
+      "notNow": "Ahora no",
+      "noticed": "Hemos notado un aumento en el volumen de transacciones..",
+      "proceed": "someterse a una verificación adicional. Haga clic a continuación para continuar.",
+      "title": "Acción necesaria",
+      "uploadDocuments": "Cargar documento"
+    },
+    "title": {
+      "approved": "KYC aprobado",
+      "initiated": "Información sobre tu cuenta",
+      "initiatedLeftLessThan10Days": "Acción necesaria",
+      "pending": "KYC iniciado",
+      "rejected": "KYC rechazado"
+    },
+    "verificationExpiryDate": {
+      "days": "Días",
+      "hours": "Horas",
+      "minutes": "Minutos"
+    },
+    "error": {
+      "DEPOSIT_THRESHOLD_NOT_MET": "A minimum deposit of {amount} EUR is required to proceed with Tier 2 KYC"
+    }
+  },
+  "walletconnect": {
+    "qr": {
+      "qrFooter": "Escanea el código QR con cualquier dispositivo móvil",
+      "title": "Escanea el QR o copia la dirección para conectar",
+      "warning": "Puedes agregar este enlace en la página de inicio en la parte superior"
+    },
+    "selector": {
+      "content": {
+        "content1": "Conexión inmediata",
+        "content2": "Escanea el QR o copia la dirección para conectar",
+        "title1": "Renegade Wallet",
+        "title2": "WalletConnect"
+      },
+      "header": "Elige una billetera para conectar"
+    },
+    "header": "WalletConnect"
+  },
+  "web3switch": {
+    "tour": {
+      "description": "Cambia entre nuestros dos entornos, descubre nuestras tarjetas Web3 y cuentas FIAT."
+    }
+  },
+  "zyptoSignUp": {
+    "cardHolder": "Crear cuenta de titular de tarjeta",
+    "header": "Verifica tu identidad",
+    "kyc": "Proceso de KYC",
+    "order": "Ordena tu tarjeta VISA"
+  },
+  "logIn": {
+    "action": {
+      "logIn": "Iniciar sesión"
+    },
+    "email": "Correo electrónico",
+    "modal": {
+      "error": {
+        "action": {
+          "tryAgain": "Intentar de nuevo",
+          "understood": "Entendido"
+        },
+        "subTitle": "Parece que el correo electrónico o la contraseña que ingresaste son incorrectos. Por favor, inténtalo de nuevo.",
+        "title": "Vaya..."
+      },
+      "twoAuth": {
+        "action": {
+          "logIn": "Enviar"
+        },
+        "describe": "Ingresa el código de 6 dígitos de Google Authenticator",
+        "subTitle": "Código de autenticación de 2 factores",
+        "title": "Verificación de seguridad"
+      }
+    },
+    "password": "Contraseña",
+    "pincode": {
+      "error": "PIN incorrecto, por favor, inténtelo de nuevo"
+    },
+    "subTitle": "¡Hola! Por favor, ingresa tu correo electrónico registrado o regístrate",
+    "title": "Iniciar sesión en Renegade",
+    "placeholder": {
+      "email": "Introducir correo electrónico",
+      "password": "Introduzca la contraseña"
+    },
+    "unavailable": {
+      "title": "Inicio de sesión no disponible",
+      "subtitleStep": "Demasiados intentos fallidos, inténtalo de nuevo:",
+      "blocked": "Ponte en contacto con el servicio de atención al cliente para resolver el problema.",
+      "minutes": "{minutos} minutos",
+      "hour": "{hora} hora",
+      "subtitle": "Póngase en contacto con el servicio de asistencia para obtener ayuda, si es necesario, en:"
+    },
+    "tooManyRequest": "Too many login attempts. Please come back later!"
+  },
+  "months": {
+    "april": "Abril",
+    "august": "Agosto",
+    "december": "Diciembre",
+    "february": "Febrero",
+    "january": "Enero",
+    "july": "Julio",
+    "june": "Junio",
+    "march": "Marzo",
+    "may": "Mayo",
+    "november": "Noviembre",
+    "october": "Octubre",
+    "september": "Septiembre"
+  },
+  "outsideSEPA": {
+    "changeLocation": "Cambiar ubicación",
+    "subtitle": "Su ubicación está fuera del área SEPA",
+    "title": "No autorizado para crear una cuenta vIBAN"
+  },
+  "rewards": {
+    "popup": {
+      "monthly": "Alternar para mostrar: Use las flechas para cambiar entre la cantidad mensual o el total de monedas."
+    },
+    "footer": {
+      "checkout": "Mira nuestros otros niveles.",
+      "upgrade": "Mejora tu suscripción"
+    },
+    "header": {
+      "title": "Resumen de RNG"
+    },
+    "transactions": {
+      "title": "Transacciones recientes de recompensas"
+    },
+    "buttonRedeemRNG": "Redeem RNG",
+    "redeemModal": {
+      "title": "Enter wallet address to receive your RNG",
+      "gasFee": "Gas fee",
+      "youReceive": "You receive",
+      "placeholder": "Paste QR link here",
+      "buttonCheckGasFee": "Check gas fee",
+      "errorModal": {
+        "title": "Oops...",
+        "description": "There was an error depositing your {amount} RNG, please try again or contact support",
+        "button": "Go back home"
+      },
+      "successModal": {
+        "title": "Success!",
+        "description": "Your {amount} RNG has been deposited successfully!",
+        "button": "Go back home"
+      },
+      "loadingModal": {
+        "title": "Depositing your RNG",
+        "description": "We are currently in the process of depositing your {amount} RNG in your wallet, please be patient."
+      }
+    },
+    "claimRewardsWithSignature": {
+      "title": "Claim your rewards",
+      "blockTitle": "Pending Claims",
+      "blockSubtitle": "ready to claim",
+      "claimButton": "Claim rewards"
+    }
+  },
+  "setUpLater": "Configurar mas tarde",
+  "strigaAccountDetails": {
+    "BIC": "BIC",
+    "accountId": "ID de la cuenta",
+    "close": "Cerrar ventana emergente ({seconds}s)",
+    "title": "Detalles de la cuenta",
+    "type": "Tipo"
+  },
+  "strigaEditUser": {
+    "country": "País",
+    "dob": "Fecha de nacimiento",
+    "fieldName": {
+      "country": "País",
+      "dob": "Fecha de nacimiento",
+      "firstName": "Nombre",
+      "lastName": "Apellido",
+      "phone": "Número de teléfono",
+      "phoneNumber": "Número de teléfono móvil"
+    },
+    "firstName": "Nombre",
+    "lastName": "Apellido",
+    "phone": "Número de teléfono",
+    "phoneNumber": "Número de teléfono móvil",
+    "saveChanges": "Guardar cambios"
+  },
+  "strigaHome": {
+    "tabs": {
+      "accountDetails": {
+        "subtitle": "BIC {'|'} ID de la cuenta",
+        "title": "Detalles de la cuenta"
+      },
+      "transactions": {
+        "subtitle": "Últimas transacciones",
+        "title": "Transacciones"
+      }
+    }
+  },
+  "strigaOnboard": {
+    "actions": {
+      "agreeAndContinue": "Estoy de acuerdo y continúo",
+      "resend": "Reenviar"
+    },
+    "kycDetailsStriga": {
+      "APPLICANT_INTERRUPTED_INTERVIEW": "Entrevista interrumpida a un candidato",
+      "CHECK_UNAVAILABLE": "Comprobación No disponible",
+      "COMPANY_NOT_DEFINED_REPRESENTATIVES": "Representantes de la empresa no definidos",
+      "ADDITIONAL_DOCUMENT_REQUIRED": "Documento adicional requerido",
+      "ADVERSE_MEDIA": "Cobertura mediática negativa",
+      "COMPANY_NOT_VALIDATED_REPRESENTATIVES": "Representantes de la empresa No validados",
+      "AGE_REQUIREMENT_MISMATCH": "No coinciden los requisitos de edad",
+      "BACK_SIDE_MISSING": "Falta la parte trasera",
+      "CONNECTION_INTERRUPTED": "Conexión interrumpida",
+      "BAD_AVATAR": "Baja calidad de Avatar",
+      "BAD_FACE_MATCHING": "Coincidendia de cara incorrecta",
+      "BAD_PROOF_OF_ADDRESS": "Prueba de dirección incorrecta",
+      "BAD_PROOF_OF_IDENTITY": "Mala prueba de identidad",
+      "DOCUMENT_MISSING": "Falta documento",
+      "BAD_PROOF_OF_PAYMENT": "Comprobante de pago incorrecto",
+      "BAD_SELFIE": "Selfie de baja calidad",
+      "BAD_VIDEO_SELFIE": " Video-Selfie de baja calidad",
+      "BLACK_AND_WHITE": "Blanco y Negro",
+      "COMPANY_NOT_DEFINED_BENEFICIARIES": "Beneficiarios de la empresa no definidos",
+      "COMPANY_NOT_DEFINED_STRUCTURE": "Estructura de la empresa no definida",
+      "COMPANY_NOT_VALIDATED_BENEFICIARIES": "Beneficiarios de la empresa no validados",
+      "COMPROMISED_PERSONS": "Personas comprometidas",
+      "CRIMINAL": "Antecedentes penales",
+      "DOCUMENT_DAMAGED": "Documento dañado ",
+      "DOCUMENT_DEPRIVED": "Retiro de documento",
+      "DOCUMENT_PAGE_MISSING": "Falta la página del documento",
+      "DOCUMENT_TEMPLATE": "Plantilla de documento",
+      "DUPLICATE": "Duplicado",
+      "EXPERIENCE_REQUIREMENT_MISMATCH": "No coinciden los requisitos de experiencia",
+      "EXPIRATION_DATE": "Fecha de vencimiento",
+      "INCORRECT_SOCIAL_NUMBER": "Número social incorrecto",
+      "FOREIGNER": "Extranjero",
+      "FORGERY": "Falsificación",
+      "FRAUDULENT_LIVENESS": "Vivacidad fraudulenta",
+      "FRAUDULENT_PATTERNS": "Patrones fraudulentos",
+      "OK": "OK",
+      "FRONT_SIDE_MISSING": "Falta la parte delantera",
+      "GRAPHIC_EDITOR": "Editor gráfico",
+      "ID_INVALID": "ID no válido",
+      "INCOMPATIBLE_LANGUAGE": "Idioma incompatible",
+      "INCOMPLETE_DOCUMENT": "Documento incompleto",
+      "INCONSISTENT_PROFILE": "Perfil inconsistente",
+      "LOW_QUALITY": "Baja Calidad",
+      "NOT_ALL_CHECKS_COMPLETED": "No se completaron todas las comprobaciones",
+      "NOT_DOCUMENT": "No hay documento",
+      "SPAM": "Spam",
+      "THIRD_PARTY_INVOLVED": "Third Party Involved",
+      "OTHER": "Otros",
+      "PEP": "Persona Poíticamente expuesta",
+      "PROBLEMATIC_APPLICANT_DATA": "Datos del solicitante erróneos",
+      "REGULATIONS_VIOLATIONS": "Violanciones de las normas",
+      "UNSUITABLE_ENV": "Unsuitable Environment",
+      "REQUESTED_DATA_MISMATCH": "Datos solicitados no coinciden",
+      "UNSUPPORTED_LANGUAGE": "Unsupported Language",
+      "SANCTIONS": "Sanciones",
+      "SCREENSHOTS": "Capturas de pantalla",
+      "SELFIE_MISMATCH": "Selfie no coincide",
+      "SELFIE_WITH_PAPER": "Selfie con papel",
+      "UNFILLED_ID": "ID no completado",
+      "UNSATISFACTORY_PHOTOS": "Fotos insuficientes",
+      "WRONG_ADDRESS": "Dirección errónea",
+      "WRONG_USER_REGION": "Región de usuario incorrecta"
+    },
+    "basicDetails": {
+      "addressLine1": "Línea de dirección",
+      "addressLine2": "Línea de dirección 2",
+      "city": "Ciudad",
+      "country": "País",
+      "email": "Correo electrónico",
+      "firstName": "Nombre",
+      "lastName": "Apellido",
+      "phoneNumber": "Número de teléfono móvil",
+      "postalCode": "Código postal"
+    },
+    "countdownTimer": {
+      "expired": "Caducado",
+      "notExpired": "El código caduca en {time}"
+    },
+    "description": {
+      "verifyEmail": "Ingrese el código de 6 dígitos enviado a su dirección de correo electrónico \"{email}\". Recuerda revisar tu carpeta de spam.",
+      "verifyPhone": "Ingrese el código SMS de 6 dígitos enviado a su número de teléfono \"{phone}\". Puedes solicitar el código nuevamente si no lo has recibido.",
+      "errorInputOTP": "Invalid code. Double-check and enter the correct one."
+    },
+    "header": "Proceso de verificación",
+    "kycSumsub": {
+      "actions": {
+        "kycProcess": "Proceso KYC",
+        "retryKycProcess": "Repetir proceso KYC"
+      },
+      "couldntVerify": "No hemos podido verificar tu cuenta porque hubo un problema con ",
+      "couldntVerifyFinally": "No hemos podido verificar tu cuenta",
+      "notification": {
+        "orderToHaveFullAccess": "Nota: Para obtener acceso completo a nuestro entorno criptográfico, tienes que pasar por el proceso KYC con nuestro socio Striga. No te preocupes, es rápido.",
+        "underVerification": "Nota: Su perfil está siendo verificado. La verificación suele tardar hasta 24 horas. Gracias por tu paciencia."
+      },
+      "rejected": {
+        "finally": "¿Listo para un reinicio rápido? Su KYC fue rechazado. Pulse en \"Reintentar el proceso KYC\" para agregar sus nuevos documentos e intentarlo nuevamente.",
+        "secondAttempt": {
+          "title": "¿Listo para un reinicio rápido? Su KYC fue rechazado debido a",
+          "tryAgain": "Pulse \"Reintentar el proceso KYC\" para agregar sus nuevos documentos e inténtelo nuevamente."
+        }
+      },
+      "status": {
+        "inProgress": "Proceso de KYC",
+        "lastStepRequired": "Un último paso requerido",
+        "pending": "Pendiente",
+        "rejected": "Rechazado"
+      },
+      "support": {
+        "contact": "Por favor contacte nuestro soporte en"
+      }
+    },
+    "termsAndConditions": {
+      "download": "Ver términos y condiciones"
+    },
+    "title": {
+      "basicDetails": "Tus datos básicos",
+      "termsAndConditions": "Términos y condiciones",
+      "verifyEmail": "Verifica tu bandeja de entrada de correo electrónico",
+      "verifyPhone": "Verifica tu SMS",
+      "verifiedPhone": "Mobile OTP confirmed",
+      "verifiedEmail": "Email OTP confirmed"
+    }
+  },
+  "transaction": {
+    "title": "Transaction detail",
+    "report": {
+      "successMessage": "File downloaded successfully",
+      "errorMessage": "Something went wrong..."
+    },
+    "rngEarned": "RNG Earned",
+    "action": {
+      "shareDetails": "Share details",
+      "saveReceipt": "Save receipt"
+    },
+    "operation": {
+      "SEND": "Transaction sent",
+      "RECEIVED": "Transaction received",
+      "REFUND": "Refund payment",
+      "DECLINED": "Declined card payment transaction",
+      "PENDING": "Pending Transaction",
+      "ATM": "ATM withdrawal from debit card",
+      "SWAP": "You swapped",
+      "BUY_CRYPTO": "You purchased",
+      "SOLD_CRYPTO": "You sold",
+      "TOP_UP_ZYPTO": "Transaction Received <br/> Topped up card",
+      "TOP_UP_PAID": "Card payment to "
+    },
+    "description": {
+      "SEND": "Transfer payment details",
+      "RECEIVED": "Transfer payment details",
+      "REFUND": "Refund payment details",
+      "DECLINED": "Declined payment details",
+      "PENDING": "Pending payment details",
+      "ATM": "ATM payment details",
+      "SWAP": "Transaction details",
+      "BUY_CRYPTO": "Transaction details",
+      "SOLD_CRYPTO": "Transaction details",
+      "TOP_UP_ZYPTO": "Card payment details"
+    },
+    "benefit": {
+      "title": "This transaction is linked to a benefit. €{benefitAmount} was covered by your benefit. The remaining €{rewardAmount} was earned as an RNG payout through rewards. ",
+      "link": "Check out benefits hub"
+    }
+  },
+  "modalCardStatus": {
+    "subtitleLinked": "Card Linked to",
+    "subtitleStatus": "Card Status",
+    "description": "Choose the status of your card",
+    "stolen": "Stolen card? Click",
+    "stolenLink": "here"
+  },
+  "onBoard": {
+    "custodia": {
+      "welcome": {
+        "title": "Welcome to your Custodial Wallet!",
+        "subtitle": "You can now manage, store and transact your crypto with ease and security."
+      },
+      "myAsset": {
+        "title": "Your crypto assets balance and price",
+        "subtitle": "Access your assets below your main actions to check out a specific balance and fluctuation on your crypto."
+      },
+      "assetsBalance": {
+        "title": "Main actions and balance on the top",
+        "subtitle": "Access key actions like buy, sell, send and receive, with your balance displayed at the top for tracking."
+      },
+      "previewChart": {
+        "title": "Click inside one of your assets",
+        "subtitle": "Check more in depth insights on a specific asset in order to understand the markets price."
+      }
+    },
+    "nonCustodia": {
+      "welcome": {
+        "title": "Welcome to your Non-Custodial Wallet!",
+        "subtitle": "Take full control of your crypto with secure, self-managed access."
+      },
+      "assetsBalance": {
+        "title": "Network, balance and main actions",
+        "subtitle": "Easily switch networks at the top, view your balance, and access key actions like send, receive, swap, stake and manage tour assets below."
+      }
+    }
+  },
+  "strigaSettings": {
+    "header": "Configuración",
+    "title": {
+      "changeLanguage": "Cambiar idioma",
+      "customerSupport": "Atención al cliente",
+      "deleteAccount": "Borrar cuenta",
+      "documents": "Documentos",
+      "kycExtensions": "Extensiones de KYC",
+      "logOut": "Cerrar sesión",
+      "notification": "Notificaciones",
+      "security": "Seguridad y pagos",
+      "recoveryKey": "Recuperar llaves",
+      "viewprofile": "Ver perfil",
+      "changeCurrency": "Change currency",
+      "web3CardFees": "Web3 Card Fees"
+    },
+    "nativeDeviceVersion": "version"
+  },
+  "strigaSingleTransaction": {
+    "header": "Detalles de las transacciones",
+    "item": {
+      "accountId": "ID de la Cuenta",
+      "currency": "Moneda",
+      "date": "Fecha",
+      "exchangeRate": "Tipo de cambio",
+      "senderBIC": "BIC del remitente",
+      "senderName": "Nombre del remitente",
+      "transactionId": "ID de transacción",
+      "senderIBAN": "vIBAN del remitente",
+      "fee": "Fee",
+      "benefitApplied": "Benefit applied",
+      "claimInBenefitsHub": "claim in benefits hub",
+      "category": "Category"
+    },
+    "status": {
+      "decline": "Rechazado",
+      "paid": "Pagado",
+      "pending": "Pendiente",
+      "received": "Recibido",
+      "refund": "Reembolsado",
+      "send": "Enviado"
+    }
+  },
+  "strigaSwitchTier": {
+    "actions": {
+      "startTier2": "Actualizar a nivel 2",
+      "tryAgainTier2": "Nuevo intento a nivel 2"
+    },
+    "approved1": {
+      "description": "Con el nivel 1 tu límite es de 15.000 EUR/mes. El nivel 2 lo aumenta a 25.000 EUR/mes.",
+      "level": "Actual: Nivel 1",
+      "title": "KYC aprobado"
+    },
+    "approved2": {
+      "description": "Con el nivel 2 tu límite es 25.000 EUR/mes.",
+      "level": "Actual: Nivel 2"
+    },
+    "header": "Extensiones de KYC",
+    "title": "Suscripciones activas"
+  },
+  "strigaTransactionsHistory": {
+    "header": "Historial de transacciones",
+    "emptyTransactions": "No recent transaction history"
+  },
+  "strigaTransferInner": {
+    "actions": {
+      "confirm": "Confirmar",
+      "continue": "Continuar"
+    },
+    "header": "Transferecia",
+    "otp": {
+      "actions": {
+        "backHome": "Regresar",
+        "done": "Listo",
+        "resend": "Reenviar código",
+        "tryAgain": "Intentar de nuevo",
+        "tryLater": "Intentar más tarde"
+      },
+      "description": "Por favor, introduce el código de 6 dígitos que fue enviado a tu número de teléfono „{hiddenPhone}“ para completar la transacción.",
+      "failed": "Pago a {firstName} {lastName} fallido",
+      "successfully": "Pago exitoso a {firstName} {lastName}",
+      "title": "Verificación de código SMS",
+      "tryLater": "Intentar más tarde"
+    },
+    "recipientInfo": {
+      "fields": {
+        "label": {
+          "destinationAccountId": "ID de cuenta de destino"
+        },
+        "names": {
+          "destinationAccountId": "ID de cuenta de destino"
+        }
+      }
+    },
+    "reference": {
+      "fields": {
+        "label": {
+          "reference": "Referencia"
+        },
+        "name": {
+          "reference": "Referencia"
+        }
+      }
+    },
+    "form": {
+      "labels": {
+        "firstName": "First name",
+        "lastName": "Last name",
+        "accountId": "Account Id"
+      },
+      "fieldNames": {
+        "firstName": "firstName",
+        "lastName": "lastName",
+        "accountId": "accountId"
+      },
+      "placeholders": {
+        "firstName": "example: John",
+        "lastName": "example: Doe",
+        "accountId": "example: 1045643"
+      }
+    }
+  },
+  "strigaTransferSEPA": {
+    "actions": {
+      "confirm": "Confirmar",
+      "continue": "Continuar"
+    },
+    "common": {
+      "balance": "Saldo: {balance}"
+    },
+    "header": "Transferencia",
+    "otp": {
+      "actions": {
+        "backHome": "Regresar",
+        "done": "Listo",
+        "resend": "Reenviar código",
+        "tryAgain": "Intentar de nuevo",
+        "tryLater": "Intentar más tarde",
+        "downloadReceipt": "Download Receipt"
+      },
+      "description": "Por favor, introduce el código de 6 dígitos que fue enviado a tu número de teléfono „{hiddenPhone}“ para completar la transacción.",
+      "failed": "Pago a {firstName} {lastName} fallido",
+      "successfully": "Pago exitoso a {firstName} {lastName}",
+      "title": "Verificación de código SMS",
+      "tryLater": "Intentar más tarde"
+    },
+    "recipientInfo": {
+      "fields": {
+        "names": {
+          "bic": "BIC",
+          "iban": "vIBAN"
+        },
+        "label": {
+          "bic": "BIC del destinatario",
+          "iban": "vIBAN del destinatario"
+        }
+      },
+      "warning": "Importante: Actualmente las transacciones solo pueden realizarse a otras cuentas bancarias a tu nombre."
+    },
+    "reference": {
+      "fields": {
+        "label": {
+          "reference": "Referencia"
+        },
+        "names": {
+          "reference": "Referencia"
+        }
+      }
+    }
+  },
+  "strigaWallet": {
+    "home": {
+      "balance": "Mi balance",
+      "buy": "COMPRAR",
+      "sell": "VENDER"
+    }
+  },
+  "times": {
+    "today": "Hoy",
+    "yesterday": "Ayer"
+  },
+  "wrapperSellAndBuyCrypto": {
+    "enterAmountSwap": {
+      "account": "cuenta",
+      "buyWith": "Con",
+      "buying": "Comprando",
+      "currentBalance": "Saldo actual:",
+      "receiveIn": "Recibir en",
+      "reviewTransaction": "Revisar transacción",
+      "selling": "Vendiendo",
+      "ibanAccount": "Cuenta vIBAN",
+      "payWithIban": "Pagar con cuenta vIBAN"
+    },
+    "headers": {
+      "buy": "Comprar activo",
+      "review": "Revisar orden",
+      "sell": "Vender activo"
+    },
+    "minMaxSwitcher": {
+      "max": "MÁX",
+      "min": "MÍN"
+    },
+    "reviewOrderSwap": {
+      "details": {
+        "amountBuying": "Cantidad comprando",
+        "amountSelling": "Cantidad vendiendo",
+        "cryptocurrencyType": "Tipo de criptomoneda",
+        "destinationAccountId": "ID de cuenta de destino",
+        "estimatedArrivalTime": "Tiempo estimado de llegada",
+        "exchangeRate": "Tasa de cambio",
+        "fees": "Comisiones",
+        "immediateTransaction": "Transacción inmediata"
+      },
+      "modal": {
+        "error": {
+          "action": "Volver",
+          "subtitle": "Si los problemas persisten, por favor contacta al soporte.",
+          "title": "Error del sistema:"
+        },
+        "loading": {
+          "subtitle": "Estamos procesando tu orden",
+          "title": "¡Ya casi terminas!"
+        },
+        "success": {
+          "action": "Ir a tus activos",
+          "title": "¡Tu orden ha sido confirmada!"
+        }
+      },
+      "receiveIn": "Recibir en",
+      "receiving": "Recibiendo",
+      "selling": "Vendiendo",
+      "spending": "Gastando",
+      "totalAmount": "Monto total (recibido)"
+    },
+    "switcher": {
+      "buy": "Comprar",
+      "sell": "Vender"
+    },
+    "warning": {
+      "insufficientFunds": "Fondos insuficientes para continuar",
+      "minOrderBuy": "La cantidad es menor que el MÍNIMO de compra de 20.00 EUR",
+      "minOrderSell": "La cantidad es menor que el MÍNIMO de venta de 20.00 EUR"
+    }
+  },
+  "toasts": {
+    "passwordChangedSuccessfully": "Tu contraseña ha sido cambiada con éxito",
+    "notificationPushSettingsActiveMessage": "Notificaciones Push activadas",
+    "notificationPushSettingsDesactiveMessage": "Las notificaciones Push han sido desactivadas",
+    "notificationEmailSettingsActiveMessage": "Se han activado las notificaciones por correo electrónico",
+    "notificationEmailSettingsDesactiveMessage": "Las notificaciones por correo electrónico se han desactivado",
+    "withdrawalsSettingsActiveMessage": "Retirada de fondos activada",
+    "withdrawalsSettingsDesactiveMessage": "Retiradas ha sido desactivado",
+    "biometricsSettingsActiveMessage": "Biometría activada",
+    "biometricsSettingsDesactiveMessage": "Biometría desactivada",
+    "insufficientAmount": "Importe insuficiente para la transacción",
+    "changesSuccessfullyBeneficiary": "Los cambios se han guardado correctamente",
+    "attemptsRemaining": "Te quedan {value} intentos.",
+    "notEnoughFunds": "Not enough funds",
+    "tryAgainLater": "Please try again later"
+  },
+  "errors": {
+    "genericWhitelist": "No se ha podido añadir el usuario a la lista blanca. Vuelva a intentarlo o póngase en contacto con el servicio de asistencia si el problema persiste.",
+    "wrongOTP": "El OTP es incorrecto, por favor compruébelo de nuevo o reenvíe el código",
+    "striga": {
+      "30003": "Intentos de verificación superados",
+      "31004": "Si no tiene fondos suficientes, asegúrese de tener fondos suficientes para pagar la tasa de gas en el activo nativo"
+    },
+    "generic": "Oops! Algo ha salido mal",
+    "invalidAccessCode": "Código de acceso no válido"
+  },
+  "striga": {
+    "beneficiaries": {
+      "add": {
+        "success": "Se ha añadido el beneficiario correctamente",
+        "button": "Añadir un nuevo beneficiario"
+      },
+      "kyc": "Después de rellenar la información de los beneficiarios, la revisaremos por seguridad. Una vez aprobado, puede añadir este usuario a su lista blanca para futuras transacciones."
+    },
+    "selectbeneficiary": {
+      "title": "Enviar",
+      "subtitle": "Seleccionar de la agenda",
+      "span": "Seleccione de su lista blanca preaprobada para una transferencia rápida y segura.",
+      "addnew": {
+        "title": "Añadir un nuevo destinatario",
+        "span": "Introduzca los datos del nuevo destinatario para su revisión y aprobación antes de utilizarlo."
+      }
+    },
+    "beneficiarylist": {
+      "title": "Beneficiarios añadidos",
+      "span": "Buscar o añadir un beneficiario",
+      "status": {
+        "verified": "Verificado",
+        "pending": "Pendiente",
+        "rejected": "Rechazado"
+      }
+    },
+    "ibanBalance": "Balance vIBAN",
+    "messages": {
+      "cardUnavailable": "This card cannot be used",
+      "newCard": "Order new card",
+      "unfroze": "This card cannot be used until unfroze"
+    },
+    "orderCard": "Order card",
+    "orderPhysicalButton": "Place order for €9,99",
+    "orderVirtualButton": "Place order for €0,00",
+    "orderWarningMessage": "Just a heads-up: When you order your debit card, the fee will be automatically deducted from your IBAN account.",
+    "orderPhysicalCardOptions": {
+      "option1": "Link your card to FIAT or Crypto payment",
+      "option2": "Earn rewards in RNG",
+      "option3": "IBAN connected to Crypto environment"
+    },
+    "orderVirtualCardOptions": {
+      "option1": "Receive instant virtual card",
+      "option2": "Earn rewards in RNG depending on squad",
+      "option3": "Link your card to FIAT or Crypto payment"
+    },
+    "orderVirtualCardButton": "Order virtual card",
+    "orderPhysicalCardButton": "Order physical card",
+    "insufficientModal": {
+      "title1": "Insufficient IBAN account balance",
+      "title2": "Deposit required",
+      "note": "Note : Please check your IBAN account balance first, as the card fee will be deducted directly from there.",
+      "depositButton": "Deposit",
+      "notNowButton": "Not now"
+    },
+    "orderPhysicalForm": {
+      "header": "Delivery address",
+      "title": "Add delivery address",
+      "country": "Country",
+      "city": "City",
+      "addressLine1": "Address Line 1",
+      "addressLine2": "Address Line 2",
+      "postalCode": "Postal code",
+      "dispatchMethod": "Dispatch method",
+      "button": "Review details",
+      "dispatchOptions": {
+        "option1": {
+          "title": "Express",
+          "description": "Fasted delivery option"
+        },
+        "option2": {
+          "title": "Tracked",
+          "description": "Provided a tracking number"
+        },
+        "option3": {
+          "title": "Post",
+          "description": "Sent via untracked mail"
+        }
+      }
+    },
+    "type": {
+      "metal": "Metallic card",
+      "plastic": "Plastic card"
+    }
+  },
+  "walletKit": {
+    "disconnectMessage": "El usuario ha desconectado la sesión desde su cartera.",
+    "connectionPage": {
+      "header": "Conectar dApps",
+      "connectButton": "Conectar",
+      "disconnectSession": "Desconectar dApp",
+      "qrScan": {
+        "label": "Pegue el enlace QR de la cartera",
+        "placeholder": "Pegue aquí el enlace QR",
+        "permissions": {
+          "header": "Permiso denegado",
+          "message": "Por favor, conceda permiso a la cámara para utilizar el escáner de código de barras."
+        }
+      }
+    },
+    "detailsPage": {
+      "header": "Detalles de la aplicación",
+      "wallet": "Wallet",
+      "expires": "Expira en"
+    },
+    "modals": {
+      "reject": "cancelar",
+      "confirm": "confirmar",
+      "disconnect": {
+        "header": "Finalizar sesión",
+        "description": "¿Estás seguro de que quieres finalizar la conexión de la cartera?",
+        "confirmButton": "Fin de la sesión"
+      },
+      "requestTramsaction": {
+        "header": "Firmar transacción",
+        "caution": "Atención: La confirmación de esta acción puede dar lugar a la transferencia de activos."
+      },
+      "requestConnect": {
+        "header": "Solicitud de conexión de su cartera Renegade",
+        "dapp": "DApp",
+        "network": "Red",
+        "wallet": "Wallet",
+        "verify": {
+          "title": "El dominio coincide",
+          "success": "Su cartera está siendo vinculada a un dominio verificado. Todo parece correcto para continuar."
+        }
+      }
+    }
+  },
+  "externalBeneficiary": {
+    "form": {
+      "labels": {
+        "bic": "BIC",
+        "name": "Nombre a mostrar",
+        "iban": "vIBAN",
+        "label": "Label"
+      },
+      "fieldNames": {
+        "name": "name",
+        "iban": "vIBAN",
+        "bic": "BIC"
+      },
+      "placeholders": {
+        "name": "ejemplo: Carmen Alexandra Jimenez",
+        "iban": "ejemplo: ES74 3212 2112 3342 1212",
+        "bic": "ejemplo: 1045643",
+        "label": "example: BBVA"
+      }
+    },
+    "header": {
+      "externalTransaction": "Transacción externa",
+      "editNewBeneficiary": "Editar beneficiario",
+      "addNewBeneficiary": "Agregar nuevo beneficiario"
+    },
+    "popUp": "Puede agregar un nuevo beneficiario para ahorrar tiempo en la próxima transferencia externa",
+    "title": {
+      "regular": "Ingrese los detalles del beneficiario",
+      "add": "Nuevos detalles de contacto"
+    },
+    "button": {
+      "next": "Siguiente",
+      "edit": "Guardar cambios",
+      "add": "Agregar nuevo beneficiario"
+    },
+    "successToastAdded": "{name} has been added"
+  },
+  "chooseExternalBeneficiary": {
+    "title": "Elegir beneficiario agregado",
+    "form": {
+      "title": "Buscar o agregar beneficiario",
+      "placeholder": "Buscar su beneficiario agregado"
+    },
+    "subtitle": "Beneficiarios agregados",
+    "edit": "Editar"
+  },
+  "enterAmountSepa": {
+    "header": "Ingresar cantidad",
+    "button": "Previsualizar transferencia",
+    "from": "De:",
+    "to": "Para:"
+  },
+  "payment": {
+    "header": "Pago",
+    "reference": {
+      "name": "Referencia",
+      "placeholder": "Enviado por Renegade",
+      "description": "Agregar o cambiar la referencia para esta transacción"
+    },
+    "smsOTP": "OTP SMS",
+    "button": "Confirmar transferencia",
+    "buttonOTP": "Confirmar transacción",
+    "successModal": {
+      "subtitle": "Pagado con éxito a",
+      "text": "Recibirá un correo electrónico una vez que se complete la transacción",
+      "button": "Volver a inicio"
+    },
+    "failedModal": {
+      "title": "Fallo en el pago a",
+      "done": "Hecho"
+    }
+  },
+  "modalDeleteAccount": {
+    "header": "Eliminar cuenta",
+    "text": {
+      "content": "Lamentamos que te vayas. Recuerda que eliminar tu cuenta es una acción permanente que no se puede revertir. Si estás seguro, haz clic en \"Chatear con nosotros\" para continuar."
+    },
+    "buttons": {
+      "buttonBack": "Volver",
+      "buttonChat": "Chatea con nosotros"
+    }
+  },
+  "modalCustomerSupport": {
+    "header": "Atención al cliente",
+    "text": {
+      "content": "¿Te has quedado atascado o tienes alguna pregunta? No te preocupes, estamos aquí para ayudarte. Haz clic en el botón \"Chatea con nosotros\" para ponerte en contacto con nuestro equipo de asistencia. También puede comprobar cómo funciona el",
+      "faq": "Faq",
+      "inOur": " en nuestro",
+      "website": "sitio web"
+    },
+    "buttons": {
+      "buttonBack": "Volver",
+      "buttonChat": "Chatea con nosotros"
+    }
+  },
+  "subscriptions": {
+    "header": "Elige un Squad",
+    "explorer": {
+      "info": {
+        "1": {
+          "title": "Cuenta vIBAN",
+          "content": "Cree al instante una cuenta vIBAN europea, que le dará acceso a operaciones bancarias y transferencias internacionales sin problemas."
+        },
+        "2": {
+          "title": "Crypto Wallet",
+          "content": "Almacene, gestione e intercambie sus criptomonedas de forma segura en un único y cómodo lugar con nuestro monedero de criptomonedas integrado."
+        },
+        "3": {
+          "title": "Tarjeta VISA virtual",
+          "content": "Obtenga una tarjeta VISA virtual para realizar pagos en línea rápidos y seguros y acceder fácilmente a sus fondos en cualquier momento y lugar."
+        }
+      },
+      "button": "Conviértete en Explorer"
+    },
+    "pioneer": {
+      "info": {
+        "1": {
+          "title": "2 Ventajas",
+          "content": "Cada beneficio es una recompensa RNG de 10€, canjeable mensualmente por Netflix, Lidl, Spotify, Deutsche Bahn, Amazon, etc."
+        },
+        "2": {
+          "title": "Dashboard de Rewards",
+          "content": "Dashboard personalizado para ganar puntos de Renegade completando misiones y staking RNG, y canjearlos por boosters."
+        },
+        "3": {
+          "title": "Límite de recompensa mensual del 3%",
+          "content": "Gane hasta 2.500€ en recompensas RNG con las transacciones diarias, maximice sus recompensas con cada compra"
+        }
+      },
+      "button": "Conviértete en Pioneer"
+    },
+    "voyager": {
+      "info": {
+        "1": {
+          "title": "3 Beneficios",
+          "content": "Cada beneficio es una recompensa RNG de 10€, cambiable mensualmente por Netflix, Lidl, Spotify, Deutsche Bahn, Amazon, etc."
+        },
+        "2": {
+          "title": "Dashboard de Rewards",
+          "content": "Dashboard personalizado para ganar puntos de Renegade completando misiones y staking RNG, y canjearlos por boosters."
+        },
+        "3": {
+          "title": "Límite de recompensa mensual del 3%",
+          "content": "Gane hasta 25.000€ en recompensas RNG con las transacciones diarias, maximice sus recompensas con cada compra"
+        }
+      },
+      "button": "Conviértete en Voyager"
+    },
+    "vanguard": {
+      "info": {
+        "1": {
+          "title": "5 Beneficios",
+          "content": "Cada beneficio es una recompensa RNG de 10 euros, cambiable mensualmente por Netflix, Lidl, Spotify, Deutsche Bahn, Amazon, etc."
+        },
+        "2": {
+          "title": "Dashboard de Rewards",
+          "content": "Dashboard personalizado para ganar puntos de Renegade completando misiones y staking RNG, y canjearlos por boosters."
+        },
+        "3": {
+          "title": "Límite de recompensa mensual del 3%",
+          "content": "Gane hasta 25.000€ en recompensas RNG con las transacciones diarias, maximice sus recompensas con cada compra"
+        }
+      },
+      "button": "Conviértete en Vanguard"
+    }
+  },
+  "externalTransactions": {
+    "form": {
+      "title": "Send",
+      "currentBalance": "Saldo actual:",
+      "button": "Continuar",
+      "fee": "Total estimated fee"
+    }
+  },
+  "logOut": {
+    "header": "Cerrar sesión",
+    "modalheader": "¿Seguro que quieres cerrar la sesión?"
+  },
+  "noBeneficiarys": "no ha añadido ningún beneficiario",
+  "documents": {
+    "documentsMenu": {
+      "legalRights": "Derechos legales",
+      "privacyPolicy": "Política de privacidad",
+      "termAndConditions": "Condiciones generales"
+    },
+    "legalRightsMenu": {
+      "general": "General",
+      "impersonationPolicy": "Política de suplantación de identidad"
+    },
+    "privacyPolicyMenu": {
+      "renegadePolicy": "Política de privacidad de Renegade",
+      "strigaPolicy": "Política de privacidad de Striga",
+      "zyptoPolicy": "Política de privacidad de Zypto"
+    },
+    "termAndConditionsMenu": {
+      "renegadeTerms": "Condiciones generales",
+      "strigaTerms": "Términos y condiciones de Striga",
+      "zyptoTerms": "Términos y condiciones de Zypto"
+    }
+  },
+  "error": {
+    "EMAIL_NOT_EXIST": "El correo electrónico no existe",
+    "MANY_CHECKS_TRY_AGAIN": "Demasiados intentos, inténtelo de nuevo",
+    "NEW_PASS_MUST_BE_DIFFERENT": "New password must be different",
+    "OTHER": "Algo salió mal",
+    "PHONE_WAS_EXIST": "Este número de teléfono ya está en uso",
+    "USER_ALREADY_EXIST": "Este usuario ya existe",
+    "USER_BLOCKED": "Usuario bloqueado",
+    "USER_NOT_EXIST": "El usuario no existe",
+    "WRONG_OTP": "OTP incorrecto"
+  },
+  "header": "Forgot Password",
+  "inputEmail": {
+    "action": {
+      "confirm": "Siguiente",
+      "back": "Atrás"
+    },
+    "title": "Introduzca su dirección de correo electrónico registrada para recibir OTP para restablecer la contraseña."
+  },
+  "inputNewPassword": {
+    "action": {
+      "confirm": "Confirme"
+    },
+    "createPass": "Crear nueva contraseña",
+    "reEnterPass": "Vuelva a introducir la contraseña",
+    "rule": "Debe tener al menos 12 caracteres con una combinación de mayúsculas, minúsculas, números y símbolos !{'@'}{'#'}"
+  },
+  "inputOTP": {
+    "checkSpam": "(asegúrese de revisar su carpeta de correo no deseado)",
+    "subtitle": "Introduzca el código de 6 dígitos enviado a su dirección de correo electrónico \"{email}\" para restablecer su contraseña.",
+    "title": "Check your inbox"
+  },
+  "modal": {
+    "successChangePass": {
+      "action": {
+        "logIn": "Iniciar sesión"
+      },
+      "header": "Éxito",
+      "text": "Su nueva contraseña se ha guardado y\nestá lista para ser utilizada."
+    }
+  },
+  "securityandpayments": {
+    "securityandpaymentsMenu": {
+      "2fa": "Google Authenticator (2FA)",
+      "biometrics": "Biometría",
+      "changepassword": "Cambiar contraseña",
+      "changepincode": "Cambiar código pin",
+      "withdrawals": "retiradas"
+    }
+  },
+  "notificationsSettingsPage": {
+    "header": "Notificaciones",
+    "options": {
+      "pushNotifications": "Notificaciones Push",
+      "emailNotifications": "Notificaciones por correo electrónico"
+    }
+  },
+  "recoveryKeySettingsPage": {
+    "header": "Clave de recuperación",
+    "title": "Descargar clave",
+    "description": {
+      "title": "Nuestra bóveda",
+      "description": "ofrece soluciones de seguridad sólidas para proteger sus activos digitales y criptomonedas."
+    },
+    "important": {
+      "title": "Importante:",
+      "description": "Almacena de forma segura la clave de recuperación de tu monedero, guardada como PDF en tu dispositivo."
+    },
+    "secretKey": "Secret",
+    "alert": "Perder esta clave es crítico, ya que resulta en la pérdida permanente de acceso a su cartera y todos los activos asociados. Es esencial mantener esta clave segura en todo momento para proteger sus objetos de valor digitales. ¡Manténgala a salvo!",
+    "toast": {
+      "error": "Error generating PDF",
+      "info": "Generating PDF",
+      "notVaultError": "You need to have an Vault account"
+    },
+    "pdfTitle": "Private Key",
+    "pdfSubTitle": "Non-custodial wallet Renegade",
+    "downloadButton": "Download Key Here",
+    "pdfFileName": "Renegade secret key non-custodial wallet"
+  },
+  "withdrawalsSettingsPage": {
+    "header": "Retiradas",
+    "option": "Retiradas"
+  },
+  "biometricsSettingsPage": {
+    "header": "Biometrics",
+    "option": "Biométrica"
+  },
+  "singUp": {
+    "actions": {
+      "goBack": "Volver atrás",
+      "next": "Siguiente",
+      "signUp": "Registratse"
+    },
+    "checkInbox": {
+      "counter": "El código caduca en",
+      "resend": "Reenviar código",
+      "subTitle": "Se ha enviado una OTP a \"{email}\". Introdúcela a continuación para crear tu nueva contraseña.",
+      "title": "Compruebe su bandeja de entrada"
+    },
+    "enterAddressDetails": {
+      "form": {
+        "addressLine1": "Dirección Línea 1",
+        "addressLine2": "Dirección Línea 2",
+        "city": "Ciudad",
+        "country": "País",
+        "postalCode": "Código postal",
+        "region": "Región",
+        "gender": "Gender"
+      },
+      "title": "Introduzca su dirección"
+    },
+    "enterBasicDetails": {
+      "form": {
+        "dateOfBirth": "Fecha de nacimiento",
+        "email": "Email",
+        "firstName": "Nombre",
+        "lastName": "Apellidos",
+        "phoneNumber": "Número de teléfono"
+      },
+      "title": "Introduzca sus datos básicos"
+    },
+    "enterPassword": {
+      "rule": "It should be atleast 12 characters long with a combination of uppercase letters, lowercase letters, numbers, and symbols {'!'}{'@'}{'#'}.",
+      "title": "Introduzca su contraseña"
+    },
+    "header": "Regístrate",
+    "termsConditionsPrivacyPolicy": {
+      "header": "Review and accept terms",
+      "description": "By continuing, you agree to our terms and conditions and privacy policy",
+      "termsAndConditions": "Terms and conditions",
+      "privacyPolicy": "Privacy policy",
+      "button": "Agree and sign up",
+      "closeButton": "Close"
+    }
+  },
+  "strigaTransactionTypes": {
+    "APPLICATION_FEE": "Tasa de solicitud",
+    "CARD_AUTHORIZATION": "Autorización de la tarjeta",
+    "CARD_AUTHORIZATION_ATM": "ATM",
+    "CARD_AUTHORIZATION_ATM_BALANCE_INQUIRY": "CARD_AUTHORIZATION_ATM_BALANCE_INQUIRY",
+    "CARD_AUTHORIZATION_DECLINED": "Rechazado",
+    "CARD_AUTHORIZATION_PENDING_SETTLEMENT": "Pendiente",
+    "CARD_AUTHORIZATION_RELEASE": "Publicado en",
+    "CARD_AUTHORIZATION_REVERSAL": "Revertido",
+    "CARD_AUTHORIZATION_SETTLEMENT_CONFIRMED": "Confirmado",
+    "CARD_TO_CARD_CREDIT": "CARD_TO_CARD_CREDIT",
+    "CARD_TRANSACTION_REFUND_FAILED": "Reembolso fallido",
+    "CARD_TRANSACTION_REFUND_PROCESSED": "Reembolsado",
+    "CARD_TRANSACTION_REFUND_PROCESSING": "Procesando la devolución",
+    "CONTRACT_CALL_CONFIRMED": "Confirmado",
+    "CONTRACT_CALL_FAILED": "Fallido",
+    "CONTRACT_CALL_INITIATED": "Iniciado",
+    "CONTRACT_CALL_NETWORK_FEE": "Tasas de llamada al contrato",
+    "CONTRACT_CALL_PENDING": "Pendiente",
+    "CURRENCY_EXCHANGE": "Cambiado",
+    "EXCHANGE_CREDIT": "Recibido",
+    "EXCHANGE_DEBIT": "Débito cambiario",
+    "FX_PADDING": "FX padding",
+    "INTER_LEDGER_SEND": "Enviado",
+    "INTER_LEDGER_SEND_DENIED": "Denegado",
+    "INTRA_LEDGER_SEND": "Enviado",
+    "INTRA_LEDGER_SEND_DENIED": "Denegado",
+    "LN_INCOMING_CONFIRMED": "Confirmado",
+    "LN_INCOMING_DENIED": "Denegado",
+    "LN_INCOMING_EXPIRED": "Caducado",
+    "LN_INCOMING_PENDING": "Pendiente",
+    "LN_OUTGOING_CONFIRMED": "Confirmado",
+    "LN_OUTGOING_DENIED": "Denegado",
+    "LN_OUTGOING_FAILED": "Fallido",
+    "LN_OUTGOING_INITIATED": "Iniciado",
+    "MANUAL_ADJUSTMENT": "Ajustado",
+    "ON_CHAIN_DEPOSIT_CONFIRMED": "Recibido",
+    "ON_CHAIN_DEPOSIT_DENIED": "Denegado",
+    "ON_CHAIN_DEPOSIT_PENDING": "Pendiente",
+    "ON_CHAIN_WITHDRAWAL_CONFIRMED": "Enviado",
+    "ON_CHAIN_WITHDRAWAL_DENIED": "Denegado",
+    "ON_CHAIN_WITHDRAWAL_FAILED": "Fallido",
+    "ON_CHAIN_WITHDRAWAL_INITIATED": "Iniciado",
+    "ON_CHAIN_WITHDRAWAL_PENDING": "Pendiente",
+    "OTHER": "Otros",
+    "SEPA_PAYIN_COMPLETED": "Completado",
+    "SEPA_PAYIN_DENIED": "Denegado",
+    "SEPA_PAYIN_FAILED": "Fallido",
+    "SEPA_PAYIN_REVERTED": "Revertido",
+    "SEPA_PAYOUT_COMPLETED": "Completado",
+    "SEPA_PAYOUT_DENIED": "Denegado",
+    "SEPA_PAYOUT_FAILED": "Fallido",
+    "SEPA_PAYOUT_INITIATED": "Iniciado",
+    "SEPA_PAYOUT_REVERTED": "Revertido",
+    "FIAT_MOVEMENT_EXCHANGE": "FIAT movement exchange"
+  },
+  "periodicity": {
+    "ONE_TIME": "Pago único",
+    "MONTHLY": "Mensualmente",
+    "ANNUALLY": "Anualmente"
+  },
+  "googleAuthenticatorPage": {
+    "header": "Security & Payments",
+    "toggle": "Google authenticator (2FA)",
+    "modal": {
+      "downloadAndInstallGoogleAuthApp": {
+        "title": "Google Authenticator",
+        "stepOne": "Primer paso:",
+        "step": " Descargue e instale\nla aplicación Google Authenticator",
+        "download": "Descargar",
+        "buttonNext": "Siguiente"
+      },
+      "secretCode": {
+        "stepTwo": "Segundo paso:",
+        "step": "Haz una una copia del código secreto de 16 dígitos escrito a mano y escríbelo a continuación.",
+        "copy": "Copiar",
+        "copied": "Copiado",
+        "buttonNext": "Siguiente",
+        "buttonBack": "Volver"
+      },
+      "disableGoogleAuth": {
+        "title": "Desactivar el Autenticador de dos factores",
+        "text": "Your account is more secure if your password and Google Authenticator are ENABLED."
+      },
+      "enableGoogleAuth": {
+        "stepThree": "Tercer paso:",
+        "step": " Habilitar Google Authenticator",
+        "inputPassword": "Escriba la contraseña actual",
+        "inputOtp": "Código de Google Authenticator",
+        "buttonNext": "Confirmar",
+        "buttonBack": "Volver",
+        "error": "Algo salió mal"
+      },
+      "finish": {
+        "title": "Google Authenticator activado",
+        "buttonHome": "Volver al inicio"
+      },
+      "finishDisabled": {
+        "title": "Google Authenticator desactivado",
+        "buttonSettings": "Volver a ajustes"
+      }
+    }
+  },
+  "web3CardFees": {
+    "title": "Web3 Card Fees",
+    "accountOpening": "Account Opening",
+    "topUp": "Card Top-up",
+    "atm": "ATM Withdrawal",
+    "usdTransaction": "USD Transaction",
+    "transactions": "Non-USD Transactions",
+    "onlineTransaction": "POS / Online Transaction",
+    "button": "Understood and close "
+  },
+  "otpPage": {
+    "pinUpdated": "PIN actualizado",
+    "content": "Su PIN de 4 dígitos ha sido actualizado. Utilice este PIN para todas las transacciones futuras y recuerde mantenerlo seguro y no compartirlo nunca."
+  },
+  "transactionDetails": {
+    "mcc": "MCC",
+    "currency": "divisa",
+    "rngEarned": "RNG obtenido"
+  },
+  "accessCodePage": {
+    "title": "Código de acceso",
+    "unlockYourSpecialOffer": "Desbloquee su oferta especial",
+    "content": "Introduzca su código para desbloquear nuestra oferta única y acceder al entorno de criptomonedas, así como a una cuenta IBAN con tarjeta virtual o física.",
+    "accessSpecialOffer": "Acceder a la oferta especial"
+  },
+  "accessUnavailable": {
+    "logInUnavailable": "Inicio de sesión no disponible",
+    "tooManyFailedAttempts": "Demasiados intentos fallidos, inténtelo de nuevo en 1 hora.",
+    "contactSupport": "Póngase en contacto con el servicio de asistencia para obtener ayuda, si es necesario, en:"
+  },
+  "activateCard": {
+    "addRenegadeCard": "Añadir tarjeta Renegade",
+    "cardkitNumber": "Número de CardKit (kit)"
+  },
+  "addBeneficiary": {
+    "network": "Rede *",
+    "currency": "Divisa *",
+    "addressPlaceholder": "Ejemplo: 138746763frs34533",
+    "address": "Dirección *",
+    "label": "Etiqueta *",
+    "labelPlaceholder": "Ejemplo David Thompson",
+    "addressModal": {
+      "title": "Address info",
+      "description": "Please double-check the crypto address you're entering to ensure it's correct; incorrect addresses could result in the irreversible loss of your assets.",
+      "button": "Close pop-up"
+    }
+  },
+  "headers": {
+    "changeAddress": "Cambiar dirección"
+  },
+  "placeholders": {
+    "houston": "Houston",
+    "texas": "Texas",
+    "123FakeStreet": "Calle Falsa 123",
+    "90210": "90210",
+    "unitedStates": "United States",
+    "john": "John",
+    "doe": "Doe"
+  },
+  "address": {
+    "stateifApplicable": "Staat (falls zutreffend)"
+  },
+  "changePassword": {
+    "description": "Introduzca su contraseña actual y continúe para crear una nueva.",
+    "currentPassword": "Contraseña actual *",
+    "enterNewPassword": "Introducir nueva contraseña *",
+    "reEnterNewPassword": "Vuelva a introducir la nueva contraseña *",
+    "updatePassword": "Actualizar contraseña",
+    "areYouSure": "¿Estás seguro de que quieres actualizar tu contraseña?"
+  },
+  "chooseYourLanguage": {
+    "title": "Elija su idioma",
+    "description": "Puede elegir entre diferentes idiomas",
+    "selectLanguage": "Seleccionar idioma"
+  },
+  "vault": {
+    "myNetworkBalance": "Mi balance de red."
+  },
+  "stake": {
+    "availableChainModal": {
+      "title": "Staking only on",
+      "description": "To use staking, please switch your network to",
+      "firstButton": "Change network",
+      "secondButton": "Understood"
+    },
+    "stakePageHeader": "Staking",
+    "activeStakesPageHeader": "My Active Stakes",
+    "completedStakesPageHeader": "My Completed Stakes",
+    "totalBalance": "Total Balance",
+    "createStakeButton": "Stake",
+    "activeStakes": {
+      "title": "Active Stakes",
+      "seeAllButton": "See all",
+      "datesToStake": "{initDate} Till {endDate}",
+      "dailyClaimAvailable": "Daily claim available"
+    },
+    "switchNetworkMessage": "Current network switched to {network}",
+    "completedStakes": {
+      "title": "Completed Stakes",
+      "seeAllButton": "See all",
+      "stakeClaimAvailable": "Claim stake available",
+      "cycleCompleted": "Cycle completed"
+    },
+    "createStake": {
+      "dailyClaimOf": "Daily claim of {coin}",
+      "lockPeriod": "Choose your lock period",
+      "chooseCoins": "Choose your coin",
+      "amountInputLabel": "Enter amount",
+      "continueButton": "Continue",
+      "ApyReturn": "APY return"
+    },
+    "reviewDetails": {
+      "header": "Review details",
+      "willStake": "You will stake",
+      "amountStaked": "Amount staked",
+      "stakePeriod": "Stake lockup period",
+      "dailyPayout": "Daily payout",
+      "quickReminder": "You won't be able to unlock the staked {coinName} until the staking period has ended but you can withdraw your daily payout.",
+      "confirmButton": "Confirm stake",
+      "successModal": {
+        "title": "Success!",
+        "description1": "Success! Your stake has been placed.",
+        "description2": "Watch your earnings grow!",
+        "reminder": "Friendly reminder:",
+        "canClaim": "You can claim a daily payout ;)",
+        "button": "Go back home"
+      },
+      "errorModal": {
+        "title": "Oops...!",
+        "description1": "Something went wrong with your stake.",
+        "description2": "Please try again later or contact support",
+        "description3": "if the issue persists.",
+        "button": "Go back home"
+      },
+      "loadingModal": {
+        "title": "Processing your transaction",
+        "description1": "Please wait while we complete your transaction.",
+        "description2": "This process may take a few moments.",
+        "description3": "Do not close this window or navigate away."
+      }
+    },
+    "stakedCoinDetails": {
+      "header": "My Staked Coin",
+      "timeleft": "Timeleft before cycle ends",
+      "stakeCycle": "Stake Cycle",
+      "currentGain": "Current gain",
+      "stakeInsights": "Stake insights",
+      "currentStake": "Current Stake",
+      "canClaim": "You can claim",
+      "stakingCycle": "Staking Cycle",
+      "cycleCompleted": "Cycle Completed",
+      "youStaked": "You Staked:",
+      "youGained": "You Gained: +",
+      "buttonClaimDaily": "Claim daily payout",
+      "buttonClaimStake": "Claim stake payout",
+      "buttonStakeAgain": "Stake again",
+      "successModal": {
+        "title": "Success!",
+        "stakeDescription1": "Claim successful! You've received",
+        "stakeDescription2": "as your staking payout.",
+        "dailyDescription1": "Claim successful! You've received",
+        "dailyDescription2": "as your daily staking payout.",
+        "reminder": "Friendly reminder:",
+        "canClaim": "You can claim a daily payout ;)",
+        "button": "Go back home"
+      },
+      "errorModal": {
+        "title": "Oops...!",
+        "stakeDescription1": "Something went wrong with your stake.",
+        "stakeDescription2": "Please try again later or contact support",
+        "stakeDescription3": "if the issue persists.",
+        "dailyDescription1": "Something went wrong while claiming your daily",
+        "dailyDescription2": "payout. Please try again later or contact support",
+        "dailyDescription3": "if the issue persists.",
+        "button": "Go back home"
+      },
+      "loadingModal": {
+        "title": "You're almost Done!",
+        "description": "We're processing your transaction.",
+        "speedUpTransaction": "speed up transaction"
+      }
+    },
+    "days": "Days",
+    "gasFee": "Gas transaction fee:",
+    "insuficientGasFee": "Insufficient {crypto} to pay for transaction gas",
+    "selectTokenPage": {
+      "header": "Select Asset",
+      "title": "Assets",
+      "emptyMessage": "You haven't purchased any asset"
+    }
+  },
+  "staking": {
+    "stakingInfo": "Staking info",
+    "aboutStaking": "About staking",
+    "automaticRenewal": "Automatic renewal",
+    "automaticRenewalDeactivatedMessage": "The automatic renewal of your stake has been deactivated!"
+  },
+  "financialDashboard": {
+    "popUp": "Introducing Insights, you can manage your Financial insights here!",
+    "title": "My Current Balance",
+    "titlePercentage": "than last {period}",
+    "menu": {
+      "day": "Day",
+      "week": "Week",
+      "month": "Month",
+      "year": "Year",
+      "today": "Today"
+    },
+    "transactionModal": {
+      "title": "Renegade Transaction Details",
+      "description": "This transaction is from our previous provider. Currently, we are unable to display detailed information for this transaction. You can still identify it in your transaction list, but no further details are available at this time.",
+      "button": "Close pop-up"
+    },
+    "income": "My Income",
+    "expenses": "My Expenses",
+    "report": {
+      "title": "Report",
+      "income": "Income",
+      "expenses": "Expenses",
+      "successMessage": "File downloaded successfully",
+      "errorMessage": "No transaction found in that date range"
+    },
+    "highExpenseMessage": "High alert: Your expenses this month exceed last month's by ",
+    "reportModal": {
+      "title": "Select Characteristics",
+      "content": {
+        "dateRange": "Date Range",
+        "from": "From",
+        "to": "To",
+        "transactionType": "Transaction Type",
+        "fileFormat": "File Format",
+        "transactionOptions": {
+          "allTransactions": "All transactions",
+          "incomeOnly": "Income Only",
+          "cardTransactions": "Card Transactions",
+          "rewardsTransactions": "Rewards Transactions",
+          "expensesOnly": "Expenses Only",
+          "transfers": "Transfers",
+          "refunds": "Refunds",
+          "topUps": "Top-ups",
+          "AtmWithdrawal": "ATM Withdrawal",
+          "expenses": "Expenses"
+        },
+        "status": {
+          "label": "Status",
+          "completed": "Completed",
+          "pending": "Pending",
+          "cleared": "Cleared",
+          "declined": "Declined"
+        }
+      },
+      "placeholderTextForDate": "Select date range",
+      "button": "Download Report",
+      "noTransactionModal": {
+        "title": "No Transactions Found",
+        "description": "It looks like there are no transactions available for the selected date range. Please try choosing a different date range.",
+        "buttonChoose": "Choose another date",
+        "buttonClose": "Close"
+      },
+      "transactionProcessingModal": {
+        "title": "Transaction {type} processing",
+        "description": "We are generating your transaction {type}, which will take a few minutes. Once ready, it will be sent to your email “{email}”, please check your inbox shortly.",
+        "button": "Understood"
+      },
+      "buttonZypto": "Receive Report via Email",
+      "statusZypto": {
+        "label": "Status",
+        "completed": "Completed",
+        "pending": "Pending"
+      },
+      "successZypto": "Transaction {file} processing successfully",
+      "errorZypto": "No transaction found in that date range"
+    },
+    "chart": {
+      "emptyMassage": "No available data at the moment"
+    },
+    "transactionHighlights": {
+      "title": "Transaction highlights",
+      "seeAll": "See All",
+      "percentage": {
+        "moreThanLast": "than last ",
+        "lessThanLast": "than last ",
+        "sameAsLast": "Same as last ",
+        "moreThan": "more than",
+        "lessThan": "less than",
+        "sameAs": "Same as"
+      },
+      "period": {
+        "day": "day",
+        "week": "week",
+        "month": "month",
+        "year": "year",
+        "yesterday": "yesterday"
+      }
+    },
+    "allTransactionHighlights": {
+      "title": "All Transaction Highlights",
+      "highlights": "Highlights"
+    },
+    "specificTransactionHighlights": {
+      "transactions": "Transactions"
+    },
+    "expensesHistory": {
+      "title": "Expenses History",
+      "period": "Expenses Of",
+      "emptyTransactions": "No recent income transaction history"
+    },
+    "incomeHistory": {
+      "title": "Income History",
+      "period": "Income Received"
+    },
+    "allSpecificTransactionHighlights": {
+      "title": "All {title} transactions"
+    }
+  },
+  "swap": {
+    "swapSuccessful": "Swap successful",
+    "successSumUp": "There are now { amount } { symbol } in { wallet } wallet on the { chainName } network.",
+    "basicErrorMessage": "An error has ocurred during swap, transaction will be reverted.",
+    "swapFailed": "Swap failed",
+    "settings": "Swap settings",
+    "reviewSwap": "Review Swap",
+    "startSwapping": "Start swapping",
+    "noAvailableRoutesInThisMoment": "No available routes in this moment",
+    "selectToken": "Select token",
+    "sendToADifferentWallet": "Send to a different wallet",
+    "from": "From",
+    "to": "To",
+    "selectNetworkAndToken": "Select a network and token",
+    "swap": "Swap",
+    "bridge": "Bridge",
+    "walletAddressOrEnsName": "Wallet address or ENS name",
+    "youGet": "You get",
+    "tryAnotherCombinationOfTokens": "Try another combination of tokens"
+  },
+  "walletConnect": {
+    "chooseAWalletToConnect": "Choose a wallet to connect"
+  },
+  "hostedCards": {
+    "takingYouToTheCardsSection": "Taking You to the Cards Section 🚀",
+    "redirecting": "We're redirecting you to the Cards section to manage your cards and explore their features. This should only take a \t\t\t\t\tmoment.",
+    "takingTooLong": "If it’s taking too long, click on the button below",
+    "redirectToCards": "Redirect to cards",
+    "scanQrOrCopyAddressToConnect": "Scan QR or copy address to connect",
+    "scanTheQrCodeWithAnyMobileDevice": "Scan the QR code with any mobile device",
+    "importantBackupCodes": "Important back-up codes",
+    "toRecoverYourAccountWithoutGoogleAuthenticator": "To recover your account without Google Authenticator, ",
+    "copyTheBackupCodesProvided": "copy the backup codes provided",
+    "TheseAreTheOnlyWayToRegainAccess": " . These are the only way to regain access if you've lost the app. \t\t\t\tMake sure to securely store them.",
+    "googleAuthenticatorCode": "Google Authenticator code",
+    "pleaseEnterTheCodeFromYourAuthenticatorApp": "Please enter the code from your authenticator app",
+    "explain": "Copy the code above and enter it into the Google Authenticator app to enable secure access."
+  },
+  "reviewSwap": "Review Swap",
+  "tokens": {
+    "search": "Search by token name or symbol"
+  },
+  "allCards": {
+    "title": "My Cards",
+    "virtualTab": "Virtual",
+    "physicalTab": "Physical",
+    "web3Tab": "Web3",
+    "modal": {
+      "title": "Card types",
+      "labelDebit": "Debit FIAT Renegade Card (EU)",
+      "descriptionDebit": "Linked to your IBAN Account.",
+      "descriptionDebitComingSoon": "(Coming soon...)",
+      "labelWeb3": "Web3 Renegade Card (Worldwide)",
+      "descriptionWeb3": "Top up with cryptos and spend on daily transactions. ",
+      "limits": {
+        "bothCardsLimit": {
+          "title": "Renegade Card Limit",
+          "button": "Close pop-up"
+        },
+        "web3cardLimit": {
+          "description": "You've reached the maximum 4 limit for Web3Cards. To proceed, remove an existing Web3Card or manage your current cards in the Cards section."
+        },
+        "strigaLimit": {
+          "description": "You've reached the maximum 10 limit for Fiat cards. To add a new one, please remove an existing Fiat card or manage your cards in the Cards section."
+        }
+      }
+    },
+    "cardsBlock": {
+      "virtual": {
+        "title": "Virtual Cards"
+      },
+      "physical": {
+        "title": "Physical Cards"
+      },
+      "web3": {
+        "kycStatus": "KYC",
+        "title": "Web3",
+        "approved": "approved",
+        "pending": "pending",
+        "rejected": "rejected"
+      },
+      "status": "Status: ",
+      "typePlastic": "Type: Plastic",
+      "typeMetal": "Type: Metal",
+      "statusActive": " Active",
+      "statusDeleted": " Deleted",
+      "linkedTo": "Linked to: ",
+      "balance": "Balance: ",
+      "Unlinked": "Unlinked",
+      "inactive": "Inactive",
+      "blockedCard": "Tarjeta bloqueada",
+      "blocked": " Bloqueado",
+      "closedCard": "Closed card",
+      "closed": " Closed",
+      "pending": " Pending",
+      "createdCard": "Tarjeta creada",
+      "created": " Created",
+      "dispatchedSubtitle": "Pending: card activation",
+      "dispatched": " Dispatched",
+      "expiredCard": "Expired card",
+      "expired": "Expirado",
+      "cardBlock": {
+        "limit": "Límite",
+        "cards": "tarjetas",
+        "noCards": "sin Tarjetas",
+        "empty": {
+          "noCardsMessage": "You don’t have any cards yet. Click here to request a Web3 or Fiat card and get started.",
+          "noVirtual": "You have no virtual cards!",
+          "noWeb3Cards": "You have no Web3cards!",
+          "noPhysical": "You have no physical cards!",
+          "noCards": "You currently have no cards linked to your account",
+          "orderVirtual": "Order virtual card",
+          "orderPhysical": "Solicitar tarjeta física",
+          "orderWeb3Cards": "Order Web3card"
+        }
+      }
+    }
+  },
+  "changeCurrency": {
+    "title": "Change currency",
+    "description": "Please select your new currency and update to confirm your change",
+    "label": "Display payment currency",
+    "placeholder": "Select currency",
+    "name": "Display payment currency",
+    "updateButton": "Update",
+    "toast": {
+      "success": "You have successfully changed the currency",
+      "error": "Currency change was not updated"
+    }
+  },
+  "assetsReport": {
+    "invokeTour": "Introducing asset reports, you can find interesting insights about your cryptos here!",
+    "title": "Assets Report",
+    "menu": {
+      "day": "Day",
+      "week": "Week",
+      "month": "Month",
+      "year": "Year"
+    },
+    "switcherType": {
+      "topProfits": "Top Profits",
+      "topLosses": "Top Losses"
+    },
+    "portfolioAnalysis": {
+      "title": "Portfolio Analysis",
+      "change": "change",
+      "report": "Report",
+      "infoModal": {
+        "title": "Portfolio Analysis",
+        "description": "This report provides an {items}. It highlights percentage increases and decreases, helping you assess market movements and make informed investment decisions.",
+        "items": "in-depth analysis of your crypto portfolio, tracking its highs, lows, and overall performance trends over time",
+        "closeButton": "Close pop-up"
+      },
+      "renegadeTip": {
+        "decrease": "Renegade Tip: Your assets are decreasing, diversified transactions promote wealth and growth.",
+        "grow": "Renegade Tip: Your assets are growing! Keep optimizing your portfolio to maximize wealth and long-term gains.",
+        "stable": "Renegade Tip: Your assets are stable. Monitoring trends and adjusting your strategy can help maintain steady growth."
+      }
+    },
+    "assetGainsLosses": {
+      "title": "Gains/Losses",
+      "infoModal": {
+        "title": "Asset Gains/Losses",
+        "description": "This report highlights your top profits and losses for each asset within the selected date range, Showcasing the highest gains and largest losses, it helps you identify which assets contributed the most to your portfolio growth and which underperformed during the specified period.",
+        "closeButton": "Close pop-up"
+      }
+    },
+    "assetAllocation": {
+      "title": "Asset Allocation",
+      "renegadeTip": "Renegade Tip: There has been a steady increase in value for most of your assets",
+      "infoModal": {
+        "title": "Asset Allocation",
+        "description": "This report displays your current balance for each crypto asset held on the selected date, including BTC, BNB, ETH, USDT, USDC, Ethereum, and Polygon. It provides a clear snapshot of your holdings, allowing you to track asset distribution and portfolio value at a specific point in time.",
+        "closeButton": "Close pop-up"
+      }
+    },
+    "doughnutChart": {
+      "title": "Activity Highlights",
+      "cryptoTransactions": "crypto transactions",
+      "this": "this",
+      "period": {
+        "day": "day",
+        "week": "week",
+        "month": "month",
+        "year": "year"
+      },
+      "type": {
+        "PURCHASES": "Purchases",
+        "SOLD": "Sold",
+        "SENT": "Sent",
+        "RECEIVED": "Received"
+      },
+      "infoModal": {
+        "title": "Activity Highlight",
+        "description": "This report provides a breakdown of your crypto transactions within your custodial wallet, categorized into purchases, sales, sent, and received assets. Presented in a pie chart, this visualization offers a clear view of your transaction distribution over the selected date range, helping you track your trading and transfer activity at a glance.",
+        "closeButton": "Close pop-up"
+      }
+    },
+    "currency": {
+      "MATIC_POLYGON": "Polygon",
+      "ETH": "Ethereum",
+      "BNB": "BNB",
+      "BTC": "BTC",
+      "USDC": "USDC",
+      "USDT": "USDT",
+      "POL": "Polygon"
+    },
+    "downloadReportModal": {
+      "errorMessage": "No highlights found in that date range",
+      "successMessage": "File downloaded successfully",
+      "title": "Select Characteristics",
+      "placeholderTextForDate": "Select date range",
+      "content": {
+        "dateRange": "Date Range",
+        "transactionType": "Transaction Type",
+        "fileFormat": "File Format",
+        "transactionOptions": {
+          "portfolioAnalysis": "Portfolio analysis",
+          "gainsLosses": "Gains/Losses",
+          "assetAllocation": "Asset Allocation",
+          "activityHighlights": "Activity highlights"
+        }
+      },
+      "button": "Download Report"
+    }
+  },
+  "strigaSeeCardPinModal": {
+    "title": "See Pin or 3D password",
+    "seePin": "See PIN",
+    "descriptionSeePin": "See your current Renegade debit card PIN code.",
+    "descriptionSee3DS": "See your 3DS password for online purchases.",
+    "see3DS": "See 3DS password"
+  },
+  "updateLinkedModal": {
+    "title": "Update linked card",
+    "select": "Select",
+    "linked": "Linked",
+    "confirm": {
+      "title": "Update Card Link ",
+      "subtitle": "Are you sure you want to",
+      "subtitle1": "Link your VISA card to",
+      "subtitle2": "(you can always change this later on)",
+      "button1": "Cancel",
+      "button2": "Yes, link to ",
+      "popUp": "You can easily link your card to your IBAN account or a specific coin",
+      "successToast": "Your card has been linked to",
+      "errorToast": "Your card was not linked successfully "
+    }
+  },
+  "updateStatusModal": {
+    "stolen": {
+      "subtitle": "Are you sure you want to report this card as stolen and  change the status of the card to",
+      "subtitle1": "Blocked permanently?",
+      "button2": "Block card"
+    },
+    "blocked": {
+      "subtitle": "Are you sure you want to change the status of the card to"
+    },
+    "active": {
+      "subtitle": "Are you sure you want to ",
+      "subtitle1": "Activate your card? ",
+      "subtitle2": "(You can use it immediately after activation)",
+      "button2": "Yes, Active"
+    },
+    "confirm": {
+      "subtitle": "Are you sure you want to",
+      "subtitle1": "your card temporarily?",
+      "subtitleUnfreeze": "(you can unfreeze it whenever you want)",
+      "button1": "Cancel",
+      "button2": "Yes, "
+    }
+  },
+  "web3Card": {
+    "googleAppleWalletInstructions": {
+      "backButton": "How it works",
+      "closeButton": "Close instructions",
+      "issue": {
+        "title": "If you encounter issues:",
+        "description": "Ensure iCloud is signed in on all devices and set up Face ID, Touch ID, or a passcode.",
+        "support": "If you need any help, feel free to reach out to our customer support. You can do this by sending an email to"
+      },
+      "apple": {
+        "title": "How do I set up my Renegade web3card on Apple Pay?",
+        "options": {
+          "instructions1": {
+            "title": "To add the Renegade card to your Apple Wallet",
+            "option1": "Go to your apple wallet",
+            "option2": "Click the top right plus button",
+            "option3": "Click on Debit or Credit Card",
+            "option4": "Click on “Enter Card Details Manually”",
+            "option5": "Enter your name and your card number",
+            "option6": "Next screen enter expiration and CVV number",
+            "option7": "Agree the terms and conditions to complete the setup"
+          },
+          "instructions2": {
+            "title": "To add the Renegade card to your Apple Watch",
+            "option1": "Open the Apple Watch app on your paired iPhone",
+            "option2": "Go to the “My Watch” tab and select Wallet & Apple Pay ",
+            "option3": "Tap “Add Card” and follow the steps to add your card"
+          }
+        }
+      },
+      "google": {
+        "title": "How do I set up my Renegade web3card on Google Pay?",
+        "options": {
+          "instructions1": {
+            "title": "To add the Renegade card to your Google wallet",
+            "option1": "Open the Google Wallet app on your phone",
+            "option2": "Tap the “+ Add to Wallet” button",
+            "option3": "Select Payment card",
+            "option4": "Tap “Enter details manually”",
+            "option5": "Enter your name and card number",
+            "option6": "On the next screen, enter the expiration date and CVV",
+            "option7": "Agree the terms and conditions to complete the setup"
+          },
+          "instructions2": {
+            "title": "To add the Renegade card in your OS Watch",
+            "option1": "Open the Google Watch app on your Wear OS watch ",
+            "option2": "Tap “Get started” and follow the steps on your phone ",
+            "option3": "Complete card setup and verification through your phone",
+            "option4": "Once verified, your card will sync to the watch automatically”"
+          }
+        }
+      }
+    },
+    "startPopUp": {
+      "title": "Web3card available now!",
+      "popular": "Popular",
+      "description": "After just top-up and start spending",
+      "options": {
+        "option1": {
+          "title": "Virtual Card",
+          "subtitle": "VISA card accepted worldwide"
+        },
+        "option2": {
+          "title": "Mobile Wallet Compatible",
+          "subtitle": "Apple and Google pay enabled"
+        },
+        "option3": {
+          "title": "150k spending limit ",
+          "subtitle": "You can spend 150k in 1 transaction"
+        },
+        "option4": {
+          "title": "3DS Enabled ",
+          "subtitle": "Flexibility and security in online purchases"
+        }
+      },
+      "startButton": "Start card setup",
+      "laterButton": "Setup later"
+    },
+    "form": {
+      "backButton": "Virtual Web3card",
+      "title": "Get your Web3card here",
+      "subtitle": "Almost there! Get your Web3 VISA and start spending crypto today.",
+      "continueButton": "Continue",
+      "infoMessage": "We’re almost there! Make sure your ID is close by, you’ll need it to complete your KYC",
+      "labelOccupation": "Ocupación",
+      "occupations": {
+        "13-2011": "Contadores y Auditores",
+        "27-2011": "Actores",
+        "15-2011": "Actuarios",
+        "51-9191": "Operadores y Cuidadores de Máquinas de Unión Adhesiva",
+        "23-1021": "Jueces de Derecho Administrativo, Adjudicadores y Funcionarios de Audiencia",
+        "11-3011": "Gerentes de Servicios Administrativos",
+        "25-3011": "Maestros de Educación Básica y Secundaria para Adultos y Alfabetización",
+        "11-2011": "Gerentes de Publicidad y Promociones",
+        "41-3011": "Agentes de Ventas Publicitarias",
+        "17-3021": "Técnicos de Ingeniería y Operaciones Aeroespaciales",
+        "17-2011": "Ingenieros Aeroespaciales",
+        "13-1011": "Agentes y Gerentes Comerciales de Artistas e Intérpretes",
+        "19-4011": "Técnicos en Ciencias Agrícolas y Alimentarias",
+        "17-2021": "Ingenieros Agrícolas",
+        "45-2091": "Operadores de Equipos Agrícolas",
+        "45-2011": "Inspectores Agrícolas",
+        "25-1041": "Profesores de Ciencias Agrícolas, Postsecundarios",
+        "45-2099": "Trabajadores Agrícolas, Todos los Demás",
+        "55-3011": "Miembros de Tripulación Aérea",
+        "55-1011": "Oficiales de Tripulación Aérea",
+        "53-2021": "Controladores de Tráfico Aéreo",
+        "53-1011": "Supervisores de Manejo de Carga de Aeronaves",
+        "55-1012": "Oficiales de Lanzamiento y Recuperación de Aeronaves",
+        "55-3012": "Especialistas en Lanzamiento y Recuperación de Aeronaves",
+        "49-3011": "Mecánicos y Técnicos de Servicio de Aeronaves",
+        "51-2011": "Estructura de Aeronaves, Superficies, Aparejos y Sistemas",
+        "53-2022": "Especialistas en Operaciones Aeroportuarias",
+        "53-2011": "Airline Pilots, Copilots, and Flight Engineers",
+        "53-3011": "Conductores de Ambulancia y Asistentes, Excepto Emergencia",
+        "39-3091": "Asistentes de Diversión y Recreación",
+        "29-1061": "Anestesiólogos",
+        "45-2021": "Criadores de Animales",
+        "33-9011": "Trabajadores de Control Animal",
+        "19-1011": "Científicos de Animales",
+        "39-2011": "Entrenadores de Animales",
+        "19-3091": "Antropólogos y Arqueólogos",
+        "25-1061": "Profesores de Antropología y Arqueología, Postsecundarios",
+        "13-2021": "Tasadores y Evaluadores de Bienes Raíces",
+        "23-1022": "Árbitros, Mediadores y Conciliadores",
+        "17-1011": "Arquitectos, Excepto Paisajistas y Navales",
+        "17-3011": "Dibujantes Arquitectónicos y Civiles",
+        "11-9041": "Gerentes Arquitectónicos y de Ingeniería",
+        "25-1031": "Profesores de Arquitectura, Postsecundarios",
+        "25-4011": "Archivistas",
+        "25-1062": "Profesores de Estudios de Área, Étnicos y Culturales, Postsecundarios",
+        "55-3013": "Miembros de Tripulación de Vehículos de Asalto Blindados",
+        "55-1013": "Oficiales de Vehículos de Asalto Blindados",
+        "27-1011": "Directores de Arte",
+        "25-1121": "Profesores de Arte, Drama y Música, Postsecundarios",
+        "55-3014": "Miembros de Tripulación de Artillería y Misiles",
+        "55-1014": "Oficiales de Artillería y Misiles",
+        "27-1019": "Artistas y Trabajadores Relacionados, Todos los Demás",
+        "51-2099": "Ensambladores y Fabricantes, Todos los Demás",
+        "19-2011": "Astrónomos",
+        "27-2021": "Atletas y Competidores Deportivos",
+        "29-9091": "Entrenadores Atléticos",
+        "19-2021": "Científicos Atmosféricos y del Espacio",
+        "25-1051": "Profesores de Ciencias Atmosféricas, Terrestres, Marinas y del Espacio",
+        "27-4011": "Técnicos de Equipos de Audio y Video",
+        "29-1181": "Audiólogos",
+        "25-9011": "Audio-Visual and Multimedia Collections Specialist",
+        "53-6031": "Asistentes de Servicio Automotriz y de Embarcaciones",
+        "49-3021": "Reparadores de Carrocerías Automotrices y Relacionados",
+        "49-3022": "Instaladores y Reparadores de Vidrios Automotrices",
+        "49-3023": "Técnicos de Servicio Automotriz y Mecánicos",
+        "49-2091": "Técnicos de Aviónica",
+        "39-6011": "Porteros de Equipaje y Botones",
+        "33-3011": "Alguaciles",
+        "51-3011": "Panaderos",
+        "39-5011": "Barberos",
+        "35-3011": "Camareros",
+        "49-3091": "Reparadores de Bicicletas",
+        "43-3011": "Cobradores de Facturas y Cuentas",
+        "43-3021": "Empleados de Facturación y Contabilización",
+        "19-1021": "Bioquímicos y Biofísicos",
+        "25-1042": "Profesores de Ciencias Biológicas, Postsecundarios",
+        "19-1029": "Científicos Biológicos, Todos los Demás",
+        "19-4021": "Técnicos Biológicos",
+        "17-2031": "Ingenieros Biomédicos",
+        "47-2011": "Caldereros",
+        "43-3031": "Empleados de Contabilidad, Contaduría y Auditoría",
+        "47-2021": "Brickmasons and Blockmasons",
+        "53-6011": "Cuidadores de Puentes y Esclusas",
+        "27-3021": "Analistas de Noticias de Transmisión",
+        "27-4012": "Técnicos de Transmisión",
+        "43-4011": "Empleados de Correduría",
+        "13-2031": "Analistas de Presupuesto",
+        "37-2019": "Trabajadores de Limpieza de Edificios, Todos los Demás",
+        "49-3031": "Mecánicos de Autobuses y Camiones y Especialistas en Motores Diésel",
+        "53-3022": "Conductores de Autobús Escolar o Cliente Especial",
+        "53-3021": "Conductores de Autobús de Tránsito e Interurbano",
+        "13-1199": "Especialistas en Operaciones Comerciales, Todos los Demás",
+        "25-1011": "Profesores de Negocios, Postsecundarios",
+        "51-3021": "Carniceros y Cortadores de Carne",
+        "13-1021": "Compradores y Agentes de Compras de Productos Agrícolas",
+        "51-7011": "Ebanistas y Carpinteros de Banco",
+        "49-9061": "Reparadores de Cámaras y Equipos Fotográficos",
+        "27-4031": "Operadores de Cámara, Televisión, Video y Películas",
+        "53-5021": "Capitanes, Oficiales y Pilotos de Embarcaciones",
+        "29-2031": "Tecnólogos y Técnicos Cardiovasculares",
+        "25-2023": "Career/Technical Education Teachers, Middle School",
+        "25-2032": "Career/Technical Education Teachers, Secondary Sch",
+        "43-5011": "Agentes de Carga y Flete",
+        "47-2031": "Carpinteros",
+        "47-2041": "Instaladores de Alfombras",
+        "17-1021": "Cartógrafos y Fotogrametristas",
+        "41-2011": "Cajeros",
+        "47-2051": "Albañiles de Cemento y Acabadores de Concreto",
+        "35-1011": "Chefs y Cocineros Jefe",
+        "17-2041": "Ingenieros Químicos",
+        "51-9011": "Operadores y Cuidadores de Equipos Químicos",
+        "51-8091": "Operadores de Plantas y Sistemas Químicos",
+        "19-4031": "Técnicos Químicos",
+        "25-1052": "Profesores de Química, Postsecundarios",
+        "19-2031": "Químicos",
+        "11-1011": "Directores Ejecutivos",
+        "21-1021": "Trabajadores Sociales de Niños, Familias y Escuelas",
+        "39-9011": "Trabajadores de Cuidado Infantil",
+        "29-1011": "Quiroprácticos",
+        "27-2032": "Coreógrafos",
+        "17-3022": "Técnicos de Ingeniería Civil",
+        "17-2051": "Ingenieros Civiles",
+        "13-1031": "Ajustadores, Examinadores e Investigadores de Reclamaciones",
+        "53-7061": "Limpiadores de Vehículos y Equipos",
+        "51-9192": "Operadores de Equipos de Limpieza, Lavado y Decapado de Metales",
+        "21-2011": "Clero",
+        "19-3031": "Psicólogos Clínicos, de Consejería y Escolares",
+        "27-2022": "Entrenadores y Exploradores",
+        "51-9121": "Preparadores, Operadores y Cuidadores de Máquinas de Recubrimiento, Pintura y Pulverización",
+        "51-2021": "Bobinadores, Ahusadores y Acabadores de Bobinas",
+        "49-9091": "Reparadores y Servicios de Máquinas de Monedas, Expendedoras y de Diversión",
+        "35-3021": "Trabajadores Combinados de Preparación y Servicio de Alimentos, Incluyendo Comida Rápida",
+        "55-1015": "Oficiales de Centro de Comando y Control",
+        "55-3015": "Especialistas de Centro de Comando y Control",
+        "27-1021": "Diseñadores Comerciales e Industriales",
+        "49-9092": "Buzos Comerciales",
+        "53-2012": "Pilotos Comerciales",
+        "43-2099": "Operadores de Equipos de Comunicaciones, Todos los Demás",
+        "25-1122": "Profesores de Comunicaciones, Postsecundarios",
+        "21-1099": "Especialistas en Servicios Comunitarios y Sociales, Todos los Demás",
+        "21-1094": "Trabajadores de Salud Comunitaria",
+        "11-3111": "Gerentes de Compensación y Beneficios",
+        "13-1141": "Especialistas en Compensación, Beneficios y Análisis de Trabajos",
+        "13-1041": "Oficiales de Cumplimiento",
+        "15-1111": "Científicos de Investigación en Informática e Información",
+        "11-3021": "Gerentes de Sistemas de Computación e Información",
+        "17-2061": "Ingenieros de Hardware de Computadoras",
+        "15-1143": "Arquitectos de Redes de Computadoras",
+        "15-1152": "Especialistas en Soporte de Redes de Computadoras",
+        "51-4012": "Programadores de Herramientas de Máquinas Controladas Numéricamente por Computadora",
+        "15-1199": "Ocupaciones de Computación, Todas las Demás",
+        "43-9011": "Operadores de Computadoras",
+        "15-1131": "Programadores de Computadoras",
+        "25-1021": "Profesores de Ciencias de la Computación, Postsecundarios",
+        "15-1121": "Analistas de Sistemas de Computadoras",
+        "15-1151": "Especialistas en Soporte de Usuario de Computadoras",
+        "49-2011": "Reparadores de Computadoras, Cajeros Automáticos y Máquinas de Oficina",
+        "51-4011": "Computer-Controlled Machine Tool Operators, Metal",
+        "39-6012": "Conserjes",
+        "19-1031": "Científicos de Conservación",
+        "47-4011": "Inspectores de Construcción y Edificios",
+        "47-4099": "Trabajadores de Construcción y Relacionados, Todos los Demás",
+        "47-2061": "Trabajadores de Construcción",
+        "11-9021": "Gerentes de Construcción",
+        "47-5041": "Operadores de Máquinas de Minería Continua",
+        "49-9012": "Instaladores y Reparadores de Controles y Válvulas, Excepto Eléctricos",
+        "53-7011": "Operadores y Cuidadores de Transportadores",
+        "35-2019": "Cocineros, Todos los Demás",
+        "35-2011": "Cocineros de Comida Rápida",
+        "35-2012": "Cocineros de Instituciones y Cafeterías",
+        "35-2013": "Cocineros de Hogar Privado",
+        "35-2014": "Cocineros de Restaurante",
+        "35-2015": "Cocineros de Órdenes Rápidas",
+        "51-9193": "Operadores y Cuidadores de Equipos de Refrigeración y Congelación",
+        "33-3012": "Oficiales Correccionales y Carceleros",
+        "43-4021": "Empleados de Correspondencia",
+        "13-1051": "Estimadores de Costos",
+        "39-3092": "Asistentes de Vestuario",
+        "21-1019": "Consejeros, Todos los Demás",
+        "41-2021": "Empleados de Mostrador y Alquiler",
+        "35-3022": "Asistentes de Mostrador, Cafetería, Concesión de Alimentos y Bar de Café",
+        "43-5021": "Mensajeros y Correos",
+        "23-2091": "Reporteros de Corte",
+        "43-4031": "Empleados de Corte, Municipales y de Licencias",
+        "27-1012": "Artistas Artesanales",
+        "53-7021": "Operadores de Grúas y Torres",
+        "13-2041": "Analistas de Crédito",
+        "43-4041": "Autorizadores, Verificadores y Empleados de Crédito",
+        "13-2071": "Consejeros de Crédito",
+        "25-1111": "Profesores de Justicia Criminal y Aplicación de la Ley, Postsecundarios",
+        "33-9091": "Guardias de Cruce",
+        "51-9021": "Preparadores, Operadores y Cuidadores de Máquinas de Trituración, Molienda y Pulido",
+        "25-4012": "Curadores",
+        "43-4051": "Representantes de Servicio al Cliente",
+        "51-9031": "Cortadores y Recortadores a Mano",
+        "51-9032": "Preparadores, Operadores y Cuidadores de Máquinas de Corte y Rebanado",
+        "51-4031": "Preparadores, Operadores y Cuidadores de Máquinas de Corte, Perforación y Prensa",
+        "27-2031": "Bailarines",
+        "43-9021": "Digitadores",
+        "15-1141": "Administradores de Bases de Datos",
+        "41-9011": "Demostradores y Promotores de Productos",
+        "31-9091": "Asistentes Dentales",
+        "29-2021": "Higienistas Dentales",
+        "51-9081": "Técnicos de Laboratorio Dental",
+        "29-1029": "Dentistas, Todos los Demás Especialistas",
+        "29-1021": "Dentistas Generales",
+        "47-5011": "Operadores de Torres de Perforación, Petróleo y Gas",
+        "27-1029": "Diseñadores, Todos los Demás",
+        "43-9031": "Editores de Escritorio",
+        "33-3021": "Detectives e Investigadores Criminales",
+        "29-2032": "Ecografistas Médicos de Diagnóstico",
+        "29-2051": "Técnicos Dietéticos",
+        "29-1031": "Dietistas y Nutricionistas",
+        "35-9011": "Asistentes de Comedor y Cafetería y Camareros",
+        "21-2021": "Directores de Actividades Religiosas y Educación",
+        "35-9021": "Lavaplatos",
+        "43-5032": "Despachadores, Excepto Policía, Bomberos y Ambulancia",
+        "41-9091": "Door-to-Door Sales Workers, News and Street Vendor",
+        "17-3019": "Dibujantes, Todos los Demás",
+        "53-7031": "Operadores de Dragas",
+        "51-4032": "Preparadores, Operadores y Cuidadores de Herramientas de Máquinas de Perforación y Taladrado",
+        "53-3031": "Driver/Sales Workers",
+        "47-2081": "Instaladores de Paneles de Yeso y Baldosas de Techo",
+        "47-5021": "Perforadores de Tierra, Excepto Petróleo y Gas",
+        "25-1063": "Profesores de Economía, Postsecundarios",
+        "19-3011": "Economistas",
+        "27-3041": "Editores",
+        "11-9039": "Administradores de Educación, Todos los Demás",
+        "11-9032": "Administradores de Educación, Primaria y Secundaria",
+        "11-9033": "Administradores de Educación, Postsecundaria",
+        "11-9031": "Administradores de Educación, Preescolar y Cuidado Infantil",
+        "25-1081": "Profesores de Educación, Postsecundarios",
+        "25-9099": "Trabajadores de Educación, Capacitación y Biblioteca, Todos los Demás",
+        "21-1012": "Consejeros Educacionales, de Orientación, Escolares y Vocacionales",
+        "49-2092": "Reparadores de Motores Eléctricos, Herramientas Eléctricas y Relacionados",
+        "51-2022": "Ensambladores de Equipos Eléctricos y Electrónicos",
+        "17-3012": "Dibujantes Eléctricos y Electrónicos",
+        "17-3023": "Técnicos de Ingeniería Eléctrica y Electrónica",
+        "49-2093": "Instaladores y Reparadores Eléctricos y Electrónicos",
+        "49-2094": "Reparadores Eléctricos y Electrónicos, Comerciales e Industriales",
+        "49-2095": "Reparadores Eléctricos y Electrónicos, Centrales Eléctricas, Subestaciones y Relés",
+        "17-2071": "Ingenieros Eléctricos",
+        "49-9051": "Electrical Power-Line Installers and Repairers",
+        "47-2111": "Electricistas",
+        "51-2023": "Ensambladores de Equipos Electromecánicos",
+        "17-3024": "Electro-Mechanical Technicians",
+        "49-2096": "Instaladores y Reparadores de Equipos Electrónicos, Vehículos Motorizados",
+        "49-2097": "Instaladores y Reparadores de Equipos Electrónicos de Entretenimiento para el Hogar",
+        "17-2072": "Ingenieros Electrónicos, Excepto Computadoras",
+        "25-2021": "Maestros de Escuela Primaria, Excepto Educación Especial",
+        "47-4021": "Instaladores y Reparadores de Ascensores",
+        "43-4061": "Entrevistadores de Elegibilidad, Programas Gubernamentales",
+        "39-4011": "Embalsamadores",
+        "11-9161": "Directores de Gestión de Emergencias",
+        "29-2041": "Técnicos Médicos de Emergencia y Paramédicos",
+        "51-2031": "Ensambladores de Motores y Otras Máquinas",
+        "25-1032": "Profesores de Ingeniería, Postsecundarios",
+        "17-3029": "Técnicos de Ingeniería, Excepto Dibujantes, Todos los Demás",
+        "17-2199": "Ingenieros, Todos los Demás",
+        "25-1123": "Profesores de Lengua y Literatura Inglesa, Postsecundarios",
+        "27-2099": "Artistas e Intérpretes, Deportes y Trabajadores Relacionados",
+        "39-3099": "Asistentes de Entretenimiento y Trabajadores Relacionados, Todos los Demás",
+        "17-3025": "Técnicos de Ingeniería Ambiental",
+        "17-2081": "Ingenieros Ambientales",
+        "19-4091": "Técnicos de Ciencias y Protección Ambiental, Incluyendo Salud",
+        "25-1053": "Profesores de Ciencias Ambientales, Postsecundarios",
+        "19-2041": "Científicos y Especialistas Ambientales, Incluyendo Salud",
+        "19-1041": "Epidemiólogos",
+        "51-9194": "Grabadores al Aguafuerte y Grabadores",
+        "53-7032": "Operadores de Máquinas de Excavación y Carga y de Dragas",
+        "43-6011": "Secretarias Ejecutivas y Asistentes Administrativos Ejecutivos",
+        "29-1128": "Fisiólogos del Ejercicio",
+        "47-5031": "Trabajadores de Explosivos, Expertos en Manejo de Artillería y Técnicos de Voladura",
+        "47-5099": "Trabajadores de Extracción, Todos los Demás",
+        "51-4021": "Preparadores, Operadores y Cuidadores de Máquinas de Extrusión y Estirado",
+        "51-6091": "Preparadores, Operadores y Cuidadores de Máquinas de Extrusión y Formado",
+        "51-9041": "Preparadores, Operadores y Cuidadores de Máquinas de Extrusión, Formado, Prensado y Compactación",
+        "51-6092": "Patronistas de Telas y Prendas de Vestir",
+        "49-9093": "Reparadores de Telas, Excepto Prendas de Vestir",
+        "45-4021": "Taladores",
+        "29-1062": "Médicos de Familia y Generales",
+        "25-9021": "Asesores de Gestión Agrícola y del Hogar",
+        "49-3041": "Mecánicos y Técnicos de Servicio de Equipos Agrícolas",
+        "13-1074": "Contratistas de Trabajo Agrícola",
+        "11-9013": "Agricultores, Ganaderos y Otros Gerentes Agrícolas",
+        "45-2092": "Trabajadores y Obreros Agrícolas, Cultivos, Viveros e Invernaderos",
+        "45-2093": "Trabajadores Agrícolas, Granjas, Ranchos y Animales Acuícolas",
+        "27-1022": "Diseñadores de Moda",
+        "47-4031": "Instaladores de Cercas",
+        "51-2091": "Laminadores y Fabricantes de Fibra de Vidrio",
+        "43-4071": "Archivadores",
+        "27-4032": "Editores de Películas y Videos",
+        "13-2051": "Analistas Financieros",
+        "43-3099": "Empleados Financieros, Todos los Demás",
+        "13-2061": "Examinadores Financieros",
+        "11-3031": "Gerentes Financieros",
+        "13-2099": "Especialistas Financieros, Todos los Demás",
+        "27-1013": "Fine Artists, Including Painters, Sculptors, and I",
+        "33-2021": "Inspectores e Investigadores de Incendios",
+        "33-2011": "Bomberos",
+        "55-2011": "First-Line Supervisors of Air Crew Members",
+        "55-2013": "First-Line Supervisors of All Other Tactical Opera",
+        "47-1011": "First-Line Supervisors of Construction Trades and",
+        "33-1011": "First-Line Supervisors of Correctional Officers",
+        "45-1011": "First-Line Supervisors of Farming, Fishing, and Fo",
+        "33-1021": "First-Line Supervisors of Fire Fighting and Preven",
+        "35-1012": "First-Line Supervisors of Food Preparation and Ser",
+        "53-1021": "First-Line Supervisors of Helpers, Laborers, and M",
+        "37-1011": "First-Line Supervisors of Housekeeping and Janitor",
+        "37-1012": "First-Line Supervisors of Landscaping, Lawn Servic",
+        "49-1011": "First-Line Supervisors of Mechanics, Installers, a",
+        "41-1012": "First-Line Supervisors of Non-Retail Sales Workers",
+        "43-1011": "First-Line Supervisors of Office and Administrativ",
+        "39-1021": "First-Line Supervisors of Personal Service Workers",
+        "33-1012": "First-Line Supervisors of Police and Detectives",
+        "51-1011": "First-Line Supervisors of Production and Operating",
+        "33-1099": "First-Line Supervisors of Protective Service Worke",
+        "41-1011": "First-Line Supervisors of Retail Sales Workers",
+        "53-1031": "First-Line Supervisors of Transportation and Mater",
+        "55-2012": "First-Line Supervisors of Weapons Specialists/Crew",
+        "33-3031": "Guardas de Pesca y Caza",
+        "45-3011": "Pescadores y Trabajadores de Pesca Relacionados",
+        "39-9031": "Entrenadores de Fitness e Instructores de Aeróbicos",
+        "53-2031": "Auxiliares de Vuelo",
+        "47-2042": "Instaladores de Pisos, Excepto Alfombras, Madera y Baldosas Duras",
+        "47-2043": "Lijadores y Acabadores de Pisos",
+        "27-1023": "Diseñadores Florales",
+        "51-3091": "Operadores y Cuidadores de Máquinas de Tostado, Horneado y Secado de Alimentos y Tabaco",
+        "51-3092": "Fabricantes de Lotes de Alimentos",
+        "51-3093": "Operadores y Cuidadores de Máquinas de Cocción de Alimentos",
+        "35-9099": "Trabajadores de Preparación y Servicio de Alimentos Relacionados, Todos los Demás",
+        "35-2021": "Trabajadores de Preparación de Alimentos",
+        "51-3099": "Trabajadores de Procesamiento de Alimentos, Todos los Demás",
+        "19-1012": "Científicos y Tecnólogos de Alimentos",
+        "35-3041": "Servidores de Alimentos, No Restaurante",
+        "11-9051": "Gerentes de Servicios de Alimentos",
+        "25-1124": "Profesores de Lengua y Literatura Extranjera, Postsecundarios",
+        "19-4092": "Técnicos de Ciencias Forenses",
+        "19-4093": "Técnicos Forestales y de Conservación",
+        "45-4011": "Trabajadores Forestales y de Conservación",
+        "33-2022": "Inspectores de Incendios Forestales y Especialistas en Prevención",
+        "19-1032": "Silvicultores",
+        "25-1043": "Profesores de Ciencias Forestales y de Conservación, Postsecundarios",
+        "51-4022": "Preparadores, Operadores y Cuidadores de Máquinas de Forja, Metales y Plásticos",
+        "51-4071": "Fabricantes de Moldes y Núcleos de Fundición",
+        "13-1131": "Recaudadores de Fondos",
+        "39-4021": "Asistentes de Funeraria",
+        "11-9061": "Gerentes de Servicios Funerarios",
+        "51-9051": "Operadores y Cuidadores de Hornos, Hornos de Cerámica, Hornos, Secadores y Calderas",
+        "51-7021": "Acabadores de Muebles",
+        "39-3012": "Escritores y Corredores de Apuestas de Juegos y Deportes",
+        "43-3041": "Trabajadores de Caja de Juegos",
+        "41-2012": "Personas de Cambio de Juegos y Cajeros de Cabina",
+        "39-3011": "Distribuidores de Juegos",
+        "11-9071": "Gerentes de Juegos",
+        "39-3019": "Trabajadores de Servicios de Juegos, Todos los Demás",
+        "39-1011": "Supervisores de Juegos",
+        "33-9031": "Oficiales de Vigilancia de Juegos e Investigadores de Juegos",
+        "53-7071": "Operadores de Compresores de Gas y Estaciones de Bombeo de Gas",
+        "51-8092": "Operadores de Plantas de Gas",
+        "11-1021": "Gerentes Generales y de Operaciones",
+        "29-9092": "Consejeros Genéticos",
+        "19-3092": "Geógrafos",
+        "25-1064": "Profesores de Geografía, Postsecundarios",
+        "19-4041": "Técnicos Geológicos y de Petróleo",
+        "19-2042": "Geocientíficos, Excepto Hidrólogos y Geógrafos",
+        "47-2121": "Vidrieros",
+        "45-2041": "Clasificadores y Seleccionadores de Productos Agrícolas",
+        "25-1191": "Asistentes de Enseñanza de Postgrado",
+        "27-1024": "Diseñadores Gráficos",
+        "51-9022": "Trabajadores de Pulido y Pulimento a Mano",
+        "51-4033": "Preparadores, Operadores y Cuidadores de Máquinas de Pulido, Lapeado, Pulimento y Abrillantado",
+        "37-3019": "Trabajadores de Mantenimiento de Terrenos, Todos los Demás",
+        "39-5012": "Peluqueros, Estilistas y Cosmetólogos",
+        "47-4041": "Trabajadores de Remoción de Materiales Peligrosos",
+        "17-2111": "Ingenieros de Salud y Seguridad, Excepto Seguridad Minera",
+        "29-1199": "Profesionales de Diagnóstico y Tratamiento de Salud, Todos los Demás",
+        "21-1091": "Educadores de Salud",
+        "25-1071": "Profesores de Especialidades de Salud, Postsecundarios",
+        "29-2099": "Tecnólogos y Técnicos de Salud, Todos los Demás",
+        "29-9099": "Profesionales de la Salud y Trabajadores Técnicos, Todos los Demás",
+        "21-1022": "Trabajadores Sociales de la Salud",
+        "31-9099": "Trabajadores de Apoyo de la Salud, Todos los Demás",
+        "29-2092": "Especialistas en Audífonos",
+        "51-4191": "Preparadores, Operadores y Cuidadores de Equipos de Tratamiento Térmico",
+        "49-9021": "Mecánicos e Instaladores de Calefacción, Aire Acondicionado y Refrigeración",
+        "53-3032": "Heavy and Tractor-Trailer Truck Drivers",
+        "47-3019": "Ayudantes de Oficios de Construcción, Todos los Demás",
+        "47-3011": "Helpers--Brickmasons, Blockmasons, Stonemasons, an",
+        "47-3012": "Helpers--Carpenters",
+        "47-3013": "Helpers--Electricians",
+        "47-5081": "Helpers--Extraction Workers",
+        "49-9098": "Helpers--Installation, Maintenance, and Repair Wor",
+        "47-3014": "Helpers--Painters, Paperhangers, Plasterers, and S",
+        "47-3015": "Helpers--Pipelayers, Plumbers, Pipefitters, and St",
+        "51-9198": "Helpers--Production Workers",
+        "47-3016": "Helpers--Roofers",
+        "47-4051": "Trabajadores de Mantenimiento de Carreteras",
+        "19-3093": "Historiadores",
+        "25-1125": "Profesores de Historia, Postsecundarios",
+        "53-7041": "Operadores de Montacargas y Cabrestantes",
+        "49-9031": "Reparadores de Electrodomésticos",
+        "25-1192": "Profesores de Economía Doméstica, Postsecundarios",
+        "31-1011": "Asistentes de Salud en el Hogar",
+        "35-9031": "Anfitriones y Anfitrionas de Restaurante, Salón y Casa de Café",
+        "43-4081": "Empleados de Recepción de Hotel, Motel y Resort",
+        "43-4161": "Asistentes de Recursos Humanos, Excepto Nómina y Tiempo",
+        "11-3121": "Gerentes de Recursos Humanos",
+        "13-1071": "Especialistas en Recursos Humanos",
+        "45-3021": "Cazadores y Tramperos",
+        "19-2043": "Hidrólogos",
+        "17-3026": "Técnicos de Ingeniería Industrial",
+        "17-2112": "Ingenieros Industriales",
+        "49-9041": "Mecánicos de Maquinaria Industrial",
+        "11-3051": "Gerentes de Producción Industrial",
+        "53-7051": "Operadores de Camiones Industriales y Tractores",
+        "19-3032": "Industrial-Organizational Psychologists",
+        "55-3016": "Infantería",
+        "55-1016": "Oficiales de Infantería",
+        "43-4199": "Empleados de Información y Registros, Todos los Demás",
+        "15-1122": "Analistas de Seguridad de la Información",
+        "51-9061": "Inspectores, Evaluadores, Clasificadores, Muestreadores y Pesadores",
+        "49-9099": "Trabajadores de Instalación, Mantenimiento y Reparación, Todos los Demás",
+        "25-9031": "Coordinadores Instruccionales",
+        "47-2131": "Trabajadores de Aislamiento, Piso, Techo y Pared",
+        "47-2132": "Trabajadores de Aislamiento Mecánico",
+        "13-1032": "Tasadores de Seguros, Daños Automotrices",
+        "43-9041": "Empleados de Procesamiento de Reclamos y Pólizas de Seguros",
+        "41-3021": "Agentes de Ventas de Seguros",
+        "13-2053": "Suscriptores de Seguros",
+        "27-1025": "Diseñadores de Interiores",
+        "29-1063": "Internistas Generales",
+        "27-3091": "Intérpretes y Traductores",
+        "43-4111": "Entrevistadores, Excepto Elegibilidad y Préstamos",
+        "37-2011": "Conserjes y Limpiadores, Excepto Criadas y Personal de Limpieza",
+        "51-9071": "Joyeros y Trabajadores de Piedras Preciosas y Metales",
+        "23-1023": "Jueces, Magistrados y Magistrados",
+        "23-1012": "Secretarios Judiciales",
+        "25-2012": "Maestros de Kindergarten, Excepto Educación Especial",
+        "13-1075": "Especialistas en Relaciones Laborales",
+        "53-7062": "Obreros y Trabajadores de Carga, Inventario y Movimiento de Materiales, Manuales",
+        "17-1012": "Arquitectos Paisajistas",
+        "37-3011": "Trabajadores de Jardinería y Mantenimiento de Terrenos",
+        "51-4034": "Preparadores, Operadores y Cuidadores de Herramientas de Máquinas de Torno y Torneado",
+        "51-6011": "Laundry and Dry-Cleaning Workers",
+        "25-1112": "Profesores de Derecho, Postsecundarios",
+        "23-1011": "Abogados",
+        "51-4192": "Trabajadores de Diseño, Metal y Plástico",
+        "43-6012": "Secretarias Legales",
+        "23-2099": "Trabajadores de Apoyo Legal, Todos los Demás",
+        "11-1031": "Legisladores",
+        "25-4021": "Bibliotecarios",
+        "43-4121": "Asistentes de Biblioteca, Administrativos",
+        "25-1082": "Profesores de Ciencias de Biblioteca, Postsecundarios",
+        "25-4031": "Técnicos de Biblioteca",
+        "29-2061": "Enfermeras Prácticas con Licencia y Enfermeras Vocacionales con Licencia",
+        "19-1099": "Científicos de la Vida, Todos los Demás",
+        "19-4099": "Técnicos de Ciencias de la Vida, Físicas y Sociales, Todos los Demás",
+        "33-9092": "Salvavidas, Patrulla de Esquí y Otros Trabajadores de Protección Recreacional",
+        "53-3033": "Conductores de Camiones Ligeros o Servicios de Entrega",
+        "53-7033": "Operadores de Máquinas de Carga, Minería Subterránea",
+        "43-4131": "Entrevistadores y Empleados de Préstamos",
+        "13-2072": "Oficiales de Préstamos",
+        "39-3093": "Asistentes de Vestuario, Guardarropa y Vestidores",
+        "49-9094": "Cerrajeros y Reparadores de Cajas Fuertes",
+        "53-4011": "Ingenieros de Locomotoras",
+        "53-4012": "Fogoneros de Locomotoras",
+        "11-9081": "Gerentes de Hospedaje",
+        "45-4023": "Clasificadores y Medidores de Troncos",
+        "45-4022": "Operadores de Equipos de Tala",
+        "45-4029": "Trabajadores de Tala, Todos los Demás",
+        "13-1081": "Especialistas en Logística",
+        "53-7063": "Alimentadores de Máquinas y Descargadores",
+        "51-4041": "Maquinistas",
+        "29-2035": "Tecnólogos de Resonancia Magnética",
+        "37-2012": "Criadas y Personal de Limpieza",
+        "43-9051": "Empleados de Correo y Operadores de Máquinas de Correo, Excepto Servicio Postal",
+        "49-9071": "Trabajadores de Mantenimiento y Reparación General",
+        "49-9043": "Trabajadores de Mantenimiento de Maquinaria",
+        "39-5091": "Artistas de Maquillaje, Teatral y de Actuación",
+        "13-1111": "Analistas de Gestión",
+        "11-9199": "Gerentes, Todos los Demás",
+        "39-5092": "Manicuristas y Pedicuristas",
+        "49-9095": "Instaladores de Edificios Prefabricados y Casas Móviles",
+        "17-2121": "Ingenieros Marinos y Arquitectos Navales",
+        "13-1161": "Analistas de Investigación de Mercado y Especialistas en Marketing",
+        "11-2021": "Gerentes de Marketing",
+        "21-1013": "Terapeutas Matrimoniales y Familiares",
+        "31-9011": "Masajistas",
+        "53-7199": "Trabajadores de Movimiento de Materiales, Todos los Demás",
+        "17-2131": "Ingenieros de Materiales",
+        "19-2032": "Científicos de Materiales",
+        "15-2099": "Ocupaciones de Ciencias Matemáticas, Todas las Demás",
+        "25-1022": "Profesores de Ciencias Matemáticas, Postsecundarios",
+        "15-2091": "Técnicos Matemáticos",
+        "15-2021": "Matemáticos",
+        "51-3022": "Cortadores y Recortadores de Carne, Aves y Pescado",
+        "49-9011": "Reparadores de Puertas Mecánicas",
+        "17-3013": "Dibujantes Mecánicos",
+        "17-3027": "Técnicos de Ingeniería Mecánica",
+        "17-2141": "Ingenieros Mecánicos",
+        "27-4099": "Trabajadores de Equipos de Medios y Comunicación, Todos los Demás",
+        "27-3099": "Trabajadores de Medios y Comunicación, Todos los Demás",
+        "29-2012": "Técnicos de Laboratorio Médico y Clínico",
+        "29-2011": "Tecnólogos de Laboratorio Médico y Clínico",
+        "11-9111": "Gerentes de Servicios Médicos y de Salud",
+        "51-9082": "Técnicos de Aparatos Médicos",
+        "31-9092": "Asistentes Médicos",
+        "31-9093": "Preparadores de Equipos Médicos",
+        "49-9062": "Reparadores de Equipos Médicos",
+        "29-2071": "Técnicos de Registros Médicos e Información de Salud",
+        "19-1042": "Científicos Médicos, Excepto Epidemiólogos",
+        "43-6013": "Secretarias Médicas",
+        "31-9094": "Transcriptores Médicos",
+        "13-1121": "Planificadores de Reuniones, Convenciones y Eventos",
+        "21-1023": "Trabajadores Sociales de Salud Mental y Abuso de Sustancias",
+        "21-1014": "Consejeros de Salud Mental",
+        "27-1026": "Expositores de Mercancías y Decoradores de Escaparates",
+        "51-4199": "Trabajadores de Metal y Plástico, Todos los Demás",
+        "51-4051": "Metal-Refining Furnace Operators and Tenders",
+        "43-5041": "Lectores de Medidores, Servicios Públicos",
+        "19-1022": "Microbiólogos",
+        "25-2022": "Maestros de Escuela Intermedia, Excepto Educación Especial y Técnica Profesional",
+        "55-3019": "Military Enlisted Tactical Operations and Air/Weap",
+        "55-1019": "Oficiales Militares de Operaciones Especiales y Tácticas",
+        "51-4035": "Preparadores, Operadores y Cuidadores de Máquinas de Fresado y Cepillado",
+        "49-9044": "Montadores de Maquinaria",
+        "47-5042": "Operadores de Máquinas de Corte y Canalización Minera",
+        "53-7111": "Operadores de Vagones de Transporte Minero",
+        "17-2151": "Ingenieros de Minería y Geológicos, Incluyendo Ingenieros de Seguridad Minera",
+        "47-5049": "Operadores de Máquinas Mineras, Todos los Demás",
+        "51-9023": "Preparadores, Operadores y Cuidadores de Máquinas de Mezcla y Mezclado",
+        "49-3042": "Mecánicos de Equipos Pesados Móviles, Excepto Motores",
+        "51-4061": "Fabricantes de Modelos, Metal y Plástico",
+        "51-7031": "Fabricantes de Modelos de Madera",
+        "41-9012": "Modelos",
+        "51-9195": "Moldeadores, Formadores y Fundidores, Excepto Metal y Plástico",
+        "51-4072": "Preparadores, Operadores y Cuidadores de Máquinas de Moldeado, Fabricación de Núcleos y Fundición",
+        "39-4031": "Mortuorios, Directores de Funeraria y Directores de Funeral",
+        "39-3021": "Proyeccionistas de Películas",
+        "53-3099": "Operadores de Vehículos Motorizados, Todos los Demás",
+        "49-3051": "Mecánicos y Técnicos de Servicio de Embarcaciones Motorizadas",
+        "53-5022": "Operadores de Embarcaciones Motorizadas",
+        "49-3052": "Mecánicos de Motocicletas",
+        "27-1014": "Artistas Multimedia y Animadores",
+        "51-4081": "Preparadores, Operadores y Cuidadores de Herramientas de Máquinas Múltiples",
+        "25-4013": "Técnicos de Museos y Conservadores",
+        "27-2041": "Directores Musicales y Compositores",
+        "49-9063": "Reparadores y Afinadores de Instrumentos Musicales",
+        "27-2042": "Músicos y Cantantes",
+        "11-9121": "Gerentes de Ciencias Naturales",
+        "15-1142": "Administradores de Redes y Sistemas de Computadoras",
+        "43-4141": "Empleados de Cuentas Nuevas",
+        "39-2021": "Cuidadores de Animales No Agrícolas",
+        "17-2161": "Ingenieros Nucleares",
+        "29-2033": "Tecnólogos de Medicina Nuclear",
+        "51-8011": "Operadores de Reactores de Energía Nuclear",
+        "19-4051": "Técnicos Nucleares",
+        "29-1151": "Enfermeras Anestesistas",
+        "29-1161": "Enfermeras Parteras",
+        "29-1171": "Enfermeras Practicantes",
+        "31-1014": "Asistentes de Enfermería",
+        "25-1072": "Instructores y Profesores de Enfermería, Postsecundarios",
+        "29-1064": "Obstetras y Ginecólogos",
+        "29-9011": "Especialistas en Salud y Seguridad Ocupacional",
+        "29-9012": "Técnicos de Salud y Seguridad Ocupacional",
+        "29-1122": "Terapeutas Ocupacionales",
+        "31-2012": "Asistentes de Terapia Ocupacional",
+        "31-2011": "Auxiliares de Terapia Ocupacional",
+        "43-9199": "Trabajadores de Oficina y Apoyo Administrativo, Todos los Demás",
+        "43-9061": "Empleados de Oficina General",
+        "43-9071": "Operadores de Máquinas de Oficina, Excepto Computadoras",
+        "47-2073": "Ingenieros Operadores y Otros Operadores de Equipos de Construcción",
+        "15-2031": "Analistas de Investigación de Operaciones",
+        "51-9083": "Técnicos de Laboratorio Oftálmico",
+        "29-2057": "Técnicos Médicos Oftálmicos",
+        "29-2081": "Ópticos Dispensadores",
+        "29-1041": "Optometristas",
+        "29-1022": "Cirujanos Orales y Maxilofaciales",
+        "43-4151": "Empleados de Pedidos",
+        "31-1015": "Camilleros",
+        "29-1023": "Ortodoncistas",
+        "29-2091": "Ortesistas y Protesistas",
+        "OTHERXX": "Otro",
+        "49-3053": "Mecánicos de Equipos de Energía al Aire Libre y Otros Motores Pequeños",
+        "51-9111": "Operadores y Cuidadores de Máquinas de Empaque y Llenado",
+        "53-7064": "Empacadores y Embaladores a Mano",
+        "47-2141": "Pintores, Construcción y Mantenimiento",
+        "51-9122": "Pintores, Equipos de Transporte",
+        "51-9123": "Trabajadores de Pintura, Recubrimiento y Decoración",
+        "51-9196": "Preparadores, Operadores y Cuidadores de Máquinas de Productos de Papel",
+        "47-2142": "Empapeladores",
+        "23-2011": "Asistentes Jurídicos y Asistentes Legales",
+        "33-3041": "Trabajadores de Control de Estacionamiento",
+        "53-6021": "Asistentes de Estacionamiento",
+        "41-2022": "Vendedores de Repuestos",
+        "51-4062": "Patronistas, Metal y Plástico",
+        "51-7032": "Patronistas de Madera",
+        "47-2071": "Operadores de Equipos de Pavimentación, Superficie y Compactación",
+        "43-3051": "Empleados de Nómina y Control de Tiempo",
+        "29-1065": "Pediatras Generales",
+        "39-9021": "Asistentes de Cuidado Personal",
+        "39-9099": "Trabajadores de Cuidado Personal y Servicios, Todos los Demás",
+        "13-2052": "Asesores Financieros Personales",
+        "37-2021": "Trabajadores de Control de Plagas",
+        "37-3012": "Manipuladores, Rociadores y Aplicadores de Pesticidas, Vegetación",
+        "17-2171": "Ingenieros de Petróleo",
+        "51-8093": "Operadores de Sistemas de Bombeo de Petróleo, Operadores de Refinería y Trabajadores de Control de Tanques",
+        "29-1051": "Farmacéuticos",
+        "31-9095": "Asistentes de Farmacia",
+        "29-2052": "Técnicos de Farmacia",
+        "25-1126": "Profesores de Filosofía y Religión, Postsecundarios",
+        "31-9097": "Flebotomistas",
+        "27-4021": "Fotógrafos",
+        "51-9151": "Trabajadores de Procesos Fotográficos y Operadores de Máquinas de Procesamiento",
+        "19-2099": "Científicos Físicos, Todos los Demás",
+        "31-2022": "Asistentes de Fisioterapeuta",
+        "31-2021": "Auxiliares de Fisioterapeuta",
+        "29-1123": "Fisioterapeutas",
+        "29-1071": "Asistentes de Médicos",
+        "29-1069": "Médicos y Cirujanos, Todos los Demás",
+        "19-2012": "Físicos",
+        "25-1054": "Profesores de Física, Postsecundarios",
+        "47-2072": "Pile-Driver Operators",
+        "47-2151": "Instaladores de Tuberías",
+        "51-8099": "Operadores de Plantas y Sistemas, Todos los Demás",
+        "47-2161": "Yeseros y Albañiles de Estuco",
+        "51-4193": "Preparadores, Operadores y Cuidadores de Máquinas de Chapado y Recubrimiento",
+        "47-2152": "Plomeros, Instaladores de Tuberías e Instaladores de Vapor",
+        "29-1081": "Podólogos",
+        "33-3051": "Oficiales de Patrulla de Policía y Sheriff",
+        "43-5031": "Despachadores de Policía, Bomberos y Ambulancia",
+        "25-1065": "Profesores de Ciencias Políticas, Postsecundarios",
+        "19-3094": "Científicos Políticos",
+        "43-5051": "Empleados del Servicio Postal",
+        "43-5052": "Carteros del Servicio Postal",
+        "43-5053": "Clasificadores, Procesadores y Trabajadores de Máquinas de Procesamiento de Correo del Servicio Postal",
+        "11-9131": "Jefes de Correos y Superintendentes de Correo",
+        "25-1199": "Profesores Postsecundarios, Todos los Demás",
+        "51-4052": "Vertedores y Fundidores de Metal",
+        "51-8012": "Distribuidores y Despachadores de Energía",
+        "51-8013": "Operadores de Plantas de Energía",
+        "49-9069": "Reparadores de Instrumentos y Equipos de Precisión, Todos los Demás",
+        "51-5111": "Técnicos y Trabajadores de Preimpresión",
+        "25-2011": "Maestros de Preescolar, Excepto Educación Especial",
+        "51-6021": "Planchadores de Textiles, Prendas de Vestir y Materiales Relacionados",
+        "51-5113": "Trabajadores de Encuadernación e Impresión y Acabado",
+        "51-5112": "Operadores de Prensas de Impresión",
+        "33-9021": "Detectives Privados e Investigadores",
+        "21-1092": "Oficiales de Libertad Condicional y Especialistas en Tratamiento Correccional",
+        "43-3061": "Empleados de Adquisiciones",
+        "27-2012": "Productores y Directores",
+        "51-9199": "Trabajadores de Producción, Todos los Demás",
+        "43-5061": "Empleados de Planificación y Expedición de Producción",
+        "43-9081": "Correctores de Pruebas y Marcadores de Copias",
+        "11-9141": "Gerentes de Propiedades, Bienes Raíces y Asociaciones Comunitarias",
+        "29-1024": "Prostodoncistas",
+        "33-9099": "Trabajadores de Servicios Protectores, Todos los Demás",
+        "31-1013": "Asistentes Psiquiátricos",
+        "29-2053": "Técnicos Psiquiátricos",
+        "29-1066": "Psiquiatras",
+        "19-3039": "Psicólogos, Todos los Demás",
+        "25-1066": "Profesores de Psicología, Postsecundarios",
+        "27-3012": "Locutores de Sistemas de Megafonía y Otros Locutores",
+        "11-2031": "Gerentes de Relaciones Públicas y Recaudación de Fondos",
+        "27-3031": "Especialistas en Relaciones Públicas",
+        "53-7072": "Operadores de Bombas, Excepto Bombas de Cabeza de Pozo",
+        "13-1023": "Agentes de Compras, Excepto Mayorista, Minorista y Productos Agrícolas",
+        "11-3061": "Gerentes de Compras",
+        "55-3017": "Técnicos de Radar y Sonar",
+        "29-1124": "Radioterapeutas",
+        "27-3011": "Locutores de Radio y Televisión",
+        "27-4013": "Operadores de Radio",
+        "49-2021": "Instaladores y Reparadores de Equipos de Radio, Celular y Torres",
+        "29-2034": "Tecnólogos Radiológicos",
+        "49-3043": "Reparadores de Vagones de Ferrocarril",
+        "53-4099": "Trabajadores de Transporte Ferroviario, Todos los Demás",
+        "53-4013": "Ingenieros de Patio Ferroviario, Operadores Dinkey y Maquinistas de Maniobras",
+        "53-4021": "Operadores de Frenos, Señales e Interruptores de Ferrocarril",
+        "53-4031": "Conductores de Ferrocarril y Jefes de Patio",
+        "47-4061": "Rail-Track Laying and Maintenance Equipment Operat",
+        "41-9021": "Corredores de Bienes Raíces",
+        "41-9022": "Agentes de Ventas de Bienes Raíces",
+        "43-4171": "Recepcionistas y Empleados de Información",
+        "25-1193": "Profesores de Estudios de Recreación y Fitness, Postsecundarios",
+        "39-9032": "Trabajadores de Recreación",
+        "29-1125": "Terapeutas Recreacionales",
+        "49-3092": "Técnicos de Servicio de Vehículos Recreativos",
+        "49-9045": "Reparadores de Materiales Refractarios, Excepto Albañiles",
+        "53-7081": "Recolectores de Desechos y Materiales Reciclables",
+        "29-1141": "Enfermeras Registradas",
+        "21-1015": "Consejeros de Rehabilitación",
+        "47-2171": "Trabajadores de Hierro de Refuerzo y Barras de Refuerzo",
+        "21-2099": "Trabajadores Religiosos, Todos los Demás",
+        "27-3022": "Reporteros y Corresponsales",
+        "43-4181": "Agentes y Empleados de Boletos de Reservaciones y Transporte",
+        "39-9041": "Asesores Residenciales",
+        "29-1126": "Terapeutas Respiratorios",
+        "29-2054": "Técnicos de Terapia Respiratoria",
+        "41-2031": "Vendedores Minoristas",
+        "RETIRED": "Jubilado",
+        "49-9096": "Aparejadores",
+        "47-5051": "Partitioners de Roca, Cantera",
+        "51-4023": "Preparadores, Operadores y Cuidadores de Máquinas Laminadoras, Metales y Plásticos",
+        "47-5061": "Instaladores de Pernos de Techo, Minería",
+        "47-2181": "Techadores",
+        "47-5012": "Operadores de Taladros Rotatorios, Petróleo y Gas",
+        "47-5071": "Peones, Petróleo y Gas",
+        "53-5011": "Marineros y Engrasadores Marinos",
+        "41-9099": "Trabajadores de Ventas y Relacionados, Todos los Demás",
+        "41-9031": "Ingenieros de Ventas",
+        "11-2022": "Gerentes de Ventas",
+        "41-3099": "Representantes de Ventas, Servicios, Todos los Demás",
+        "41-4011": "Representantes de Ventas, Mayorista y Manufactura",
+        "41-4012": "Representantes de Ventas, Mayorista y Manufactura",
+        "51-7041": "Preparadores, Operadores y Cuidadores de Máquinas de Aserrado, Madera",
+        "25-2031": "Maestros de Escuela Secundaria, Excepto Educación Especial y Técnica Profesional",
+        "43-6014": "Secretarias y Asistentes Administrativos, Excepto Legales, Médicos y Ejecutivos",
+        "41-3031": "Agentes de Ventas de Valores, Commodities y Servicios Financieros",
+        "49-2098": "Instaladores de Sistemas de Alarma de Seguridad e Incendios",
+        "33-9032": "Guardias de Seguridad",
+        "47-4091": "Pavimentadores Segmentarios",
+        "SELFEMP": "Self-Employee",
+        "25-3021": "Self-Enrichment Education Teachers",
+        "51-9141": "Procesadores de Semiconductores",
+        "51-9012": "Operadores y Cuidadores de Máquinas de Separación, Filtrado, Clarificación, Precipitación y Destilación",
+        "47-4071": "Servicios de Tanques Sépticos y Limpiadores de Tuberías de Alcantarillado",
+        "47-5013": "Operadores de Unidades de Servicio, Petróleo, Gas y Minería",
+        "27-1027": "Diseñadores de Decorados y Exhibiciones",
+        "51-6051": "Costureros a Mano",
+        "51-6031": "Operadores de Máquinas de Coser",
+        "39-5093": "Champuistas",
+        "47-2211": "Trabajadores de Chapa Metálica",
+        "53-5031": "Ingenieros de Barcos",
+        "43-5071": "Empleados de Envío, Recepción y Tráfico",
+        "51-6041": "Trabajadores y Reparadores de Calzado y Cuero",
+        "51-6042": "Operadores y Cuidadores de Máquinas de Calzado",
+        "49-9097": "Reparadores de Señales e Interruptores de Vía",
+        "39-5094": "Skincare Specialists",
+        "51-3023": "Mataderos y Empacadores de Carne",
+        "39-1012": "Supervisores de Tragamonedas",
+        "11-9151": "Gerentes de Servicios Sociales y Comunitarios",
+        "21-1093": "Asistentes de Servicios Sociales y Humanos",
+        "19-4061": "Asistentes de Investigación en Ciencias Sociales",
+        "25-1069": "Profesores de Ciencias Sociales, Postsecundarios, Todos los Demás",
+        "19-3099": "Científicos Sociales y Trabajadores Relacionados, Todos los Demás",
+        "25-1113": "Profesores de Trabajo Social, Postsecundarios",
+        "21-1029": "Trabajadores Sociales, Todos los Demás",
+        "19-3041": "Sociólogos",
+        "25-1067": "Profesores de Sociología, Postsecundarios",
+        "15-1132": "Desarrolladores de Software, Aplicaciones",
+        "15-1133": "Desarrolladores de Software, Software de Sistemas",
+        "19-1013": "Científicos de Suelos y Plantas",
+        "47-2231": "Instaladores Solares Fotovoltaicos",
+        "27-4014": "Técnicos de Ingeniería de Sonido",
+        "25-2059": "Maestros de Educación Especial, Todos los Demás",
+        "25-2052": "Maestros de Educación Especial, Kindergarten y Primaria",
+        "25-2053": "Maestros de Educación Especial, Escuela Intermedia",
+        "25-2051": "Maestros de Educación Especial, Preescolar",
+        "25-2054": "Maestros de Educación Especial, Escuela Secundaria",
+        "55-3018": "Fuerzas Especiales",
+        "55-1017": "Oficiales de Fuerzas Especiales",
+        "29-1127": "Speech-Language Pathologists",
+        "51-8021": "Ingenieros Estacionarios y Operadores de Calderas",
+        "43-9111": "Asistentes Estadísticos",
+        "15-2041": "Estadísticos",
+        "43-5081": "Empleados de Inventario y Llenadores de Pedidos",
+        "47-2022": "Canteros",
+        "47-2221": "Trabajadores de Hierro y Acero Estructural",
+        "51-2041": "Fabricantes y Instaladores de Metal Estructural",
+        "STUDENT": "Estudiante",
+        "21-1011": "Consejeros de Abuso de Sustancias y Trastornos del Comportamiento",
+        "53-4041": "Operadores de Metro y Tranvía",
+        "29-1067": "Cirujanos",
+        "29-2055": "Tecnólogos Quirúrgicos",
+        "19-3022": "Investigadores de Encuestas",
+        "17-3031": "Técnicos de Topografía y Cartografía",
+        "17-1022": "Topógrafos",
+        "43-2011": "Operadores de Conmutador, Incluyendo Servicio de Respuesta",
+        "51-6052": "Sastres, Costureras y Costureros Personalizados",
+        "53-7121": "Cargadores de Vagones Tanque, Camiones y Barcos",
+        "47-2082": "Instaladores de Cinta de Papel para Paneles de Yeso",
+        "13-2081": "Examinadores e Cobradores de Impuestos y Agentes de Ingresos",
+        "13-2082": "Preparadores de Impuestos",
+        "53-3041": "Conductores de Taxi y Choferes",
+        "25-9041": "Asistentes de Maestros",
+        "25-3099": "Maestros e Instructores, Todos los Demás",
+        "51-2092": "Ensambladores de Equipo",
+        "27-3042": "Escritores Técnicos",
+        "49-2022": "Instaladores y Reparadores de Equipos de Telecomunicaciones",
+        "49-9052": "Instaladores y Reparadores de Líneas de Telecomunicaciones",
+        "41-9041": "Televendedores",
+        "43-2021": "Operadores Telefónicos",
+        "43-3071": "Cajeros",
+        "47-2053": "Trabajadores y Acabadores de Terrazo",
+        "51-6061": "Operadores y Cuidadores de Máquinas de Blanqueado y Teñido Textil",
+        "51-6062": "Preparadores, Operadores y Cuidadores de Máquinas de Corte Textil",
+        "51-6063": "Preparadores, Operadores y Cuidadores de Máquinas de Tejido de Punto y Tejido Textil",
+        "51-6064": "Preparadores, Operadores y Cuidadores de Máquinas de Bobinado, Torcido y Estirado Textil",
+        "51-6099": "Trabajadores de Textiles, Prendas de Vestir y Mobiliario, Todos los Demás",
+        "29-1129": "Terapeutas, Todos los Demás",
+        "47-2044": "Instaladores de Baldosas y Mármol",
+        "51-2093": "Ensambladores y Ajustadores de Dispositivos de Cronometraje",
+        "51-9197": "Constructores de Neumáticos",
+        "49-3093": "Reparadores y Cambiadores de Neumáticos",
+        "23-2093": "Examinadores de Títulos, Resumidores y Buscadores",
+        "51-4111": "Fabricantes de Herramientas y Troqueles",
+        "51-4194": "Afiladores, Limadores y Afiladores de Herramientas",
+        "39-7011": "Guías Turísticos y Acompañantes",
+        "53-6041": "Técnicos de Tráfico",
+        "11-3131": "Gerentes de Capacitación y Desarrollo",
+        "13-1151": "Especialistas en Capacitación y Desarrollo",
+        "33-3052": "Policía de Tránsito y Ferrocarril",
+        "53-6061": "Asistentes de Transporte, Excepto Auxiliares de Vuelo",
+        "53-6051": "Inspectores de Transporte",
+        "33-9093": "Revisores de Seguridad de Transporte",
+        "53-6099": "Trabajadores de Transporte, Todos los Demás",
+        "11-3071": "Gerentes de Transporte, Almacenamiento y Distribución",
+        "41-3041": "Agentes de Viajes",
+        "39-7012": "Guías de Viaje",
+        "37-3013": "Podadores y Recortadores de Árboles",
+        "27-2023": "Árbitros, Jueces y Otros Oficiales Deportivos",
+        "UNEMPLO": "Desempleado",
+        "51-6093": "Tapiceros",
+        "19-3051": "Planificadores Urbanos y Regionales",
+        "39-3031": "Acomodadores, Asistentes de Vestíbulo y Recogedores de Boletos",
+        "29-1131": "Veterinarios",
+        "31-9096": "Asistentes Veterinarios y Cuidadores de Animales de Laboratorio",
+        "29-2056": "Tecnólogos y Técnicos Veterinarios",
+        "25-1194": "Profesores de Educación Vocacional, Postsecundarios",
+        "35-3031": "Meseros y Meseras",
+        "49-9064": "Reparadores de Relojes",
+        "51-8031": "Operadores de Plantas y Sistemas de Tratamiento de Agua y Aguas Residuales",
+        "15-1134": "Desarrolladores Web",
+        "43-5111": "Pesadores, Medidores, Verificadores y Muestreadores, Conservadores de Registros",
+        "51-4121": "Soldadores, Cortadores, Soldadores de Estaño y Soldadores de Latón",
+        "51-4122": "Preparadores, Operadores y Cuidadores de Máquinas de Soldadura, Soldadura de Estaño y Soldadura de Latón",
+        "53-7073": "Bomberos de Cabezal de Pozo",
+        "13-1022": "Compradores Mayoristas y Minoristas, Excepto Productos Agrícolas",
+        "49-9081": "Técnicos de Servicio de Turbinas Eólicas",
+        "51-7099": "Trabajadores de la Madera, Todos los Demás",
+        "51-7042": "Preparadores, Operadores y Cuidadores de Máquinas para Trabajar la Madera",
+        "43-9022": "Procesadores de Texto y Mecanógrafos",
+        "27-3043": "Escritores y Autores",
+        "19-1023": "Zoólogos y Biólogos de Vida Silvestre"
+      }
+    },
+    "selectWallet": {
+      "backButton": "Select wallet"
+    }
+  },
+  "termsVirtualWeb3Card": {
+    "sideButton": "Virtual Web3card",
+    "title": "Accept the terms of usage",
+    "confirmTitle": "Tap to confirm that",
+    "options": {
+      "option1": "I accept the E-Sign Consent",
+      "option2": "I accept the Renegade card terms and the Renegade privacy policy",
+      "option3": "I confirm the information is accurate and agree to follow all terms for using my Renegade Spend Card.",
+      "option4": "I acknowledge that applying for the Renegade Virtual Card does not constitute an unauthorized solicitation."
+    },
+    "continueButton": "Continue"
+  },
+  "zyptoPremiumVirtualKYC": {
+    "status": "KYC Status",
+    "startButton": "Understood",
+    "startTitle1": "KYC STARTS",
+    "startTitle2": "WITH eFRAME",
+    "pendingTitle": "KYC Under Review",
+    "pendingDescription1": "We've received your KYC submission and it's now under review. This usually takes just a few minutes, and you'll be able to continue shortly.",
+    "pendingDescription2": "We will send you a confirmation email and in-app notification when your card is issued.",
+    "pendingDescription3": "Thanks for trusting Renegade!",
+    "rejected": "Rejected",
+    "rejectedDescription": "Your profile has been rejected due to {reasons} reason",
+    "rejectedButton": "Start new KYC process",
+    "verified": "Verified",
+    "verifiedButton": "Finish card setup",
+    "verifiedDescription": "Congratulations! Your profile has been KYC approved and you can now top-up your VISA card and start spending your cryptos."
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes",
+    "frequentlyAskedQuestions": "Preguntas frecuentes",
+    "whatAreBenefits": "¿Qué son los beneficios en la aplicación?",
+    "whatAreBenefitsAnswer": "Los beneficios son recompensas que puedes canjear por €10 en recompensa en nuestra criptomoneda, RNG, que se puede aplicar a transacciones con nuestros proveedores asociados.",
+    "howDoIEarnBenefits": "¿Cómo gano beneficios?",
+    "howDoIEarnBenefitsAnswer": "Los beneficios están incluidos en tu plan de suscripción. Dependiendo de tu suscripción, puedes recibir un cierto número de beneficios por mes.",
+    "howCanIRedeemBenefits": "¿Cómo puedo canjear mis beneficios?",
+    "howCanIRedeemBenefitsAnswer": "Puedes canjear tus beneficios a través del Centro de Beneficios. Simplemente selecciona un socio, elige el beneficio a aplicar, y se usará en tu próxima transacción.",
+    "canIChangeBenefits": "¿Puedo cambiar mis beneficios una vez que están asignados?",
+    "canIChangeBenefitsAnswer": "¡Sí! Puedes actualizar o cambiar tus beneficios cada mes, y removerlos de un socio, siempre que no hayan sido asignados a una transacción aún.",
+    "whenDoBenefitsGetApplied": "¿Cuándo se aplican mis beneficios?",
+    "whenDoBenefitsGetAppliedAnswer": "Tus beneficios se aplicarán a tu próxima transacción con el proveedor socio que hayas seleccionado. Asegúrate de que la transacción no haya sido completada aún para garantizar que el beneficio se aplique.",
+    "howManyBenefitsCanIUse": "¿Cuántos beneficios puedo usar cada mes?",
+    "howManyBenefitsCanIUseAnswer": "El número de beneficios disponibles depende de tu nivel de suscripción. Por ejemplo, el plan Voyager ofrece 3 beneficios por mes, que puedes asignar a tus socios preferidos.",
+    "canIAllocateBenefitsInAdvance": "¿Puedo asignar mis beneficios para el próximo mes por adelantado?",
+    "canIAllocateBenefitsInAdvanceAnswer": "¡Sí! Puedes asignar tus beneficios para el próximo mes con anticipación, lo que te ahorrará tiempo cuando comience el nuevo mes.",
+    "whatHappensIfIDontUseAllBenefits": "¿Qué pasa si no uso todos mis beneficios este mes?",
+    "whatHappensIfIDontUseAllBenefitsAnswer": "Si no usas todos tus beneficios en el mes actual, no se trasladarán. Sin embargo, puedes asignar beneficios para el próximo mes si quieres planificar con anticipación.",
+    "canIUseBenefitsOnAnyPartner": "¿Puedo usar mis beneficios en cualquier socio?",
+    "canIUseBenefitsOnAnyPartnerAnswer": "Solo puedes usar tus beneficios en los socios disponibles en la aplicación. Estos socios están categorizados (por ejemplo, tecnología, comida, entretenimiento), y puedes filtrar según tus preferencias.",
+    "whatIfIMakeMistakeAllocating": "¿Qué pasa si cometo un error y asigno un beneficio al socio equivocado?",
+    "whatIfIMakeMistakeAllocatingAnswer": "Si asignas un beneficio al socio equivocado, puedes removerlo y reasignarlo a un socio diferente antes de que se procese la próxima transacción."
+  },
+  "priorityPass": {
+    "introPage": {
+      "backButton": "Priority pass",
+      "title": "Your priority pass is ready!",
+      "description": "You can now access your Priority Pass QR code directly in the app to enjoy entry to thousands of airport lounges worldwide.",
+      "description2": "To activate this feature, make sure you’ve added your Renegade debit card to your account.",
+      "description3": "This feature is subject to our",
+      "linkTermsAndConditions": "Priority Pass terms and conditions.",
+      "linkCard": "Link card",
+      "close": "Go back to the home page",
+      "canceledSubscription": "Priority Pass subscription was canceled"
+    },
+    "mainPage": {
+      "backButton": "Priority pass",
+      "foundersEdition": "Founders Edition",
+      "loungePass": "Lounge Pass",
+      "yourPassDetails": "Your pass details",
+      "guestEntries": "Guest pass",
+      "manageGuestPasses": "Manage access",
+      "myRecentTrips": "My Recent Trips",
+      "seeAll": "see all",
+      "nearbyAirport": "Nearby Airports",
+      "helpCentre": "Help Centre",
+      "seeMore": "See more",
+      "getHelp": "Get help",
+      "fAndChatHere": "FAQ and chat here",
+      "qrModal": {
+        "membershipNumber": "Membership Number",
+        "cardValidFrom": "Card Valid From",
+        "expires": "Expires"
+      },
+      "claimRNG": {
+        "title": "Claim your RNG",
+        "subtitle": "RNG available payout",
+        "subtitleErr": "Error claiming RNG",
+        "button": "Claim here",
+        "modalGasFee": {
+          "title": "Gas Fee to claim RNG",
+          "warning": "To claim your RNG, please note that a gas fee will apply.",
+          "warningEnd": " Make sure you're aware of this before proceeding.",
+          "gasCost": "Gas Cost",
+          "receiving": "Receiving",
+          "warning2": "You have sufficient ETH to proceed with the claiming",
+          "deducted": "You will be deducted",
+          "needEth": "You need to add at least",
+          "insufficient": "Insufficient gas fee",
+          "buttonCancel": "Cancel",
+          "buttonContinue": "Continue"
+        },
+        "claimDialog": {
+          "title": "Retrieving your RNG",
+          "step1": "Obtaining information on your transaction",
+          "step2": "Matching your RNG and transaction",
+          "step3": "Transaction Matched",
+          "step4": "Retrieving RNG"
+        },
+        "modalSuccess": {
+          "title": "RNG has been claimed successfully",
+          "transactionHash": "Transaction Hash",
+          "buttonClose": "Understood"
+        }
+      }
+    },
+    "searchLounge": {
+      "title": "Search lounge",
+      "allLoungeSearch": "Available lounges",
+      "allLounge": "Available lounges in {country}",
+      "searchPlaceholder": "Search lounge",
+      "recentSearches": "Recent searches",
+      "modalFilter": {
+        "title": "Filter Location",
+        "form": {
+          "country": "Country",
+          "countryPlaceholder": "Choose a country",
+          "type": "Type",
+          "typePlaceholder": "Choose a type",
+          "typeOptions": {
+            "airport": "Airport",
+            "railway": "Railway",
+            "ferry": "Ferry"
+          },
+          "successMessage": "Filter applied successfully",
+          "noResultsTitle": "No results found",
+          "noResultsDescription": "No results found for “{search} {country} {type}”. Please try a different search",
+          "applyFilter": "Apply filter",
+          "clearFilter": "Clear filter"
+        }
+      }
+    },
+    "recentTrips": {
+      "backButton": "Recent trips",
+      "charged": "Charged"
+    },
+    "recentTrip": {
+      "backButton": "Recent trip",
+      "locationTitle": "Location information",
+      "direction": "Direction",
+      "city": "City",
+      "country": "Country",
+      "airportCode": "Airport Code",
+      "locationType": "Location Type",
+      "note": "Note",
+      "summaryTitle": "Visit Summary",
+      "date": "Date of Visit",
+      "guests": "Guests",
+      "totalVisitors": "Total Visitors (including user)",
+      "visitReference": "Visit Reference",
+      "processedOn": "Processed On",
+      "chargesTitle": "Charges",
+      "memberCharge": "Member Charge",
+      "chargeAppliedSuccessfully": "Successfully",
+      "chargeAppliedDeclined": "Declined",
+      "chargeApplied": "Charge Applied",
+      "nonMemberGuestsCharged": "Non-Member Guests Charged",
+      "name": "Name",
+      "locationName": "Location Name",
+      "rewardStatus": {
+        "confirmed": {
+          "title": "Claim Completed Reward Status",
+          "option1": "Your reimbursement has been successfully processed.",
+          "option2": "Already Claimed: {amount} RNG"
+        },
+        "signatureCreated": {
+          "title": "Claim Incomplete Reward Status",
+          "option1": "You started the reimbursement process but didn’t finish.",
+          "option2": "Please return to the Priority Pass screen to",
+          "option2Link": "complete your claim",
+          "option2End": "and avoid missing out."
+        },
+        "inProcess": {
+          "title": "Claimed Reward Status",
+          "option1": "Your transaction has been recognized.",
+          "option2": "You can now claim your reimbursement on the Priority Pass screen or",
+          "option2Link": "Quick claim here",
+          "option2End": "for your"
+        },
+        "noConfirmed": {
+          "title": "Pending Reward Status",
+          "option1": "Your transaction has been identified and will be eligible to claim in 24 hours.",
+          "option2": "Estimated RNG to claim:",
+          "option2End": "Calculating... RNG"
+        }
+      },
+      "rewardButton": "Eligible to claim {amount} in RNG click here",
+      "rewardUnavailable": "Eligible to claim RNG \nin the next 24 hours"
+    },
+    "nearbyAirports": {
+      "backButton": "Nearby Airports"
+    },
+    "addCard": {
+      "backButton": "Add card",
+      "errorToast": "error",
+      "successToast": "success",
+      "form": {
+        "cardNumber": "Card Number",
+        "cardHolderName": "Card Holder Name",
+        "expDate": "Exp Date",
+        "cvv": "CVV",
+        "infoCvv": "CVV can be found on the back of your card ",
+        "info": "To activate and use your Priority Pass, you must link a Renegade debit card to your account.",
+        "button": "Save card and continue"
+      }
+    },
+    "terminals": {
+      "backButton": "terminals",
+      "specificTerminal": {
+        "lounge": "LOUNGE",
+        "specificLounge": {
+          "backButton": "lounge",
+          "schedule": "Schedule",
+          "location": "Location",
+          "amenities": "Amenities",
+          "moreInfo": "More info",
+          "seeAll": "See all",
+          "amenitiesItems": {
+            "airConditioning": "Air Conditioning",
+            "alcoholicDrinks": "Alcoholic Drinks",
+            "digitalCard": "Digital Card",
+            "wheelchairAccess": "Wheelchair Access",
+            "flightInformation": "Flight Information",
+            "massageChairs": "Massage chairs",
+            "printingServices": "Printing Services",
+            "childcareService": "Childcare service",
+            "ecoFriendlyArea": "Eco-friendly area",
+            "luggageStorage": "Luggage Storage",
+            "newspaper": "Newspaper",
+            "hotFood": "Hot Food",
+            "snacks": "Snacks",
+            "wifi": "Wifi",
+            "wellnessOptions": "Wellness Options",
+            "currencyExchange": "Currency Exchange",
+            "coatCheck": "Coat Check",
+            "privateCallBooths": "Private call booths",
+            "privateRestrooms": "Private Restrooms",
+            "showers": "Showers",
+            "quietZone": "Quiet Zone",
+            "workstations": "Workstations",
+            "chargingPoints": "Charging Points",
+            "businessMeetingRooms": "Business meeting rooms",
+            "lockersForItems": "Lockers for items",
+            "preBoardingNews": "Pre-boarding news",
+            "tvEntertainment": "TV Entertainment",
+            "runwayView": "Runway View",
+            "smokingArea": "Smoking Area",
+            "familyZone": "Family Zone",
+            "languageAssistance": "Language Assistance",
+            "flightDelayAlerts": "Flight delay alerts",
+            "petReliefArea": "Pet Relief Area"
+          },
+          "allAmenities": "Amenities"
+        }
+      }
+    },
+    "guestQR": {
+      "backButton": "Guest QR",
+      "title": "Scan QR for lounge entry",
+      "limitDate": "Guest pass to be used on the",
+      "yourEntries": "Your entries",
+      "guestPassPrice": "Guest pass entries",
+      "unlimited": "Unlimited",
+      "info": "Please note that most lounges have time restrictions. Access is typically limited to 4 hours before departure."
+    },
+    "FAQ": {
+      "backButton": "FAQ",
+      "title": "Frequently asked questions",
+      "questions": {
+        "question1": "Where can I find my Priority Pass QR?",
+        "answer1": "Your personal lounge access QR is available in the “Priority Pass” section of the app. Simply tap “My Pass” to view or download it.",
+        "question2": "How do I purchase a guest pass?",
+        "answer2": "Tap “Guest Access” in the Priority Pass section, choose the number of guests, and complete the payment. Each guest will receive their own unique QR code.",
+        "question3": "How much does a guest pass cost?",
+        "answer3": "Guest pass pricing may vary depending on the lounge. The current fee will be displayed before you confirm your purchase.",
+        "question4": "Can my guests enter without me?",
+        "answer4": "No, guest passes are valid only when used together with your personal Priority Pass. All guests must enter the lounge at the same time as the member.",
+        "question5": "How long is a guest pass valid?",
+        "answer5": "Guest QR codes are typically valid for the day of purchase or for a limited time before expiration. You can check the exact expiry date next to each QR.",
+        "question6": "Can I cancel or refund a guest pass?",
+        "answer6": "Guest passes are non-refundable once purchased. Please double-check your details before confirming.",
+        "question7": "Can I resend or share a guest QR?",
+        "answer7": "Guest passes are non-refundable once purchased. Please double-check your details before confirming.",
+        "question8": "Can I purchase more than one guest pass at once?",
+        "answer8": "Absolutely. You can select the number of guests (up to a set limit) during the checkout process.",
+        "question9": "What if my QR code isn’t scanning at the lounge?",
+        "answer9": "Make sure your screen brightness is up and the code is not expired. If you continue having issues, tap “Need Help?” or contact support."
+      }
+    },
+    "helpCentre": {
+      "backButton": "Help centre",
+      "title": "Contact us!",
+      "subTitle": "Any question or remarks? Just write us a message!",
+      "form": {
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "emailAddress": "Email Address",
+        "selectSubject": "Select Subject",
+        "selectSubjectOptions": {
+          "option1": "I can't see my Priority Pass QR code",
+          "option2": "I was charged but didn't the guest pass",
+          "option3": "I'm having trouble purchasing a guest pass",
+          "option4": "My guest QR code isn't working or won’t scan"
+        },
+        "bodyMessage": "Hello, I need help with...",
+        "selectSubjectPlaceholder": "Choose what fits more your case",
+        "button": "Send Message"
+      }
+    },
+    "settings": {
+      "backButton": "Priority pass settings",
+      "option": "Replace Renegade debit card",
+      "option2": "Cancel",
+      "replaceCard": {
+        "successMessage": "Card replaced successfully.",
+        "errorMessage": "Invalid card. Please try again with a valid card.",
+        "errorDuplicateMessage": "This payment card is already in use.",
+        "backButton": "Replace card",
+        "form": {
+          "cardHolderName": "Card Holder Name",
+          "newCardNumber": "New Card Number",
+          "expDate": "Exp Date",
+          "cvv": "CVV",
+          "infoCvv": "CVV can be found on the back of your card ",
+          "info": "To activate and use your Priority Pass, you must link a Renegade debit card to your account.",
+          "button": "Save card and continue"
+        }
+      }
+    }
+  }
+}

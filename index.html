@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<title>Renegade</title>
+
+		<base href="/" />
+
+		<meta name="color-scheme" content="light dark" />
+		<meta
+			name="viewport"
+			content="viewport-fit=cover, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+		<meta name="format-detection" content="telephone=no" />
+		<meta name="msapplication-tap-highlight" content="no" />
+
+		<link rel="shortcut icon" type="image/png" href="/favicon.png" />
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" />
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'" />
+
+		<meta name="apple-mobile-web-app-capable" content="yes" />
+		<meta name="apple-mobile-web-app-title" content="Ionic App" />
+		<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+	</head>
+
+	<body>
+		<div id="app"></div>
+		<div id="pdf_container" style="position: absolute; z-index: -9999; top: 999999999px"></div>
+		<script type="module" src="/src/main.ts"></script>
+	</body>
+</html>
+<script>
+	window.global = window
+</script>
+<script type="module">
+	import { Buffer } from 'buffer/' // <-- no typo here ("/")
+	import process from 'process'
+
+	window.Buffer = Buffer
+	window.process = process
+</script>

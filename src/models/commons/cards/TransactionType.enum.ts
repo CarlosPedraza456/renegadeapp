@@ -1,0 +1,10 @@
+export enum TransactionType {
+	SENT = 'SENT',
+	RECEIVED = 'RECEIVED',
+	PURCHASED = 'PURCHASED',
+	SOLD = 'SOLD',
+	DECLINE = 'DECLINE',
+	PAID = 'PAID',
+	PENDING = 'PENDING',
+	REFUND = 'REFUND',
+}

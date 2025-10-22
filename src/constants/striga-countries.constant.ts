@@ -1,0 +1,1 @@
+export const STRIGA_FOR_COUNTRIES_ISO_3166: string[] = ['GB', 'CH']

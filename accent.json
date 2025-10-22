@@ -1,0 +1,11 @@
+{
+  "apiUrl": "https://accent.myrenegade.net",
+  "apiKey": "__ACCENT_API_KEY__",
+  "files": [
+    {
+      "format": "json",
+      "source": "src/locales/en.json",
+      "target": "src/locales/%slug%.json"
+    }
+  ]
+}

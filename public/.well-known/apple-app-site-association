@@ -1,0 +1,24 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "H5J8466QP5.net.myrenegade.main",
+        "paths": ["*"]
+      },
+      {
+        "appID": "H5J8466QP5.net.myrenegade.dev",
+        "paths": ["*"]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "H5J8466QP5.net.myrenegade.main",
+      "H5J8466QP5.net.myrenegade.dev",
+      "89ULU6PMFG.net.myrenegade.dev",
+      "89ULU6PMFG.net.myrenegade.main"
+    ]
+  },
+  "appclips": {}
+}

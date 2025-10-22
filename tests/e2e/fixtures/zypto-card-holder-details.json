@@ -1,0 +1,38 @@
+{
+  "success": true,
+  "data": {
+    "cardHolderId": "1789",
+    "name": "efdsf rrtrgfdg",
+    "isActive": true,
+    "isKycAccepted": true,
+    "kycStatus": 1,
+    "accountName": "Renegade Account",
+    "resellerName": "Renegade",
+    "issuerKycReviewNotes": "",
+    "cards": [],
+    "firstName": "efdsf",
+    "middlename": null,
+    "lastName": "rrtrgfdg",
+    "secondLastName": null,
+    "dateOfBirth": "1975-06-20T00:00:00.000Z",
+    "gender": 0,
+    "address": {
+      "addressLine1": "Molino del viento 6",
+      "addressLine2": "4A",
+      "city": "Madrid",
+      "state": "Madrid",
+      "zipCode": "28004",
+      "country": "ES"
+    },
+    "contactInfo": {
+      "phoneNumber": "+34684362091",
+      "cellPhoneNumber": "+34684362091",
+      "callingCode": "+34",
+      "countryCallingCode": "+34",
+      "emailAdr": "deteorlabs@gmail.com"
+    },
+    "kyc": [],
+    "manualUsername": null,
+    "lastKYCCheck": null
+  }
+}

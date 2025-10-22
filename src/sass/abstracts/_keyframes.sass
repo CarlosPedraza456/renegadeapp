@@ -1,0 +1,187 @@
+@keyframes spin
+  from
+    transform: rotate(0deg)
+    -o-transform: rotate(0deg)
+    -ms-transform: rotate(0deg)
+    -moz-transform: rotate(0deg)
+    -webkit-transform: rotate(0deg)
+
+  to
+    transform: rotate(360deg)
+    -o-transform: rotate(360deg)
+    -ms-transform: rotate(360deg)
+    -moz-transform: rotate(360deg)
+    -webkit-transform: rotate(360deg)
+
+@keyframes pulse
+  0%
+    background-color: rgba(165, 165, 165, 0.1)
+  50%
+    background-color: rgba(165, 165, 165, 0.3)
+  100%
+    background-color: rgba(165, 165, 165, 0.1)
+
+@keyframes purple-pulse
+  0%
+    background-color: rgba(97, 5, 130, 0.2)
+  50%
+    background-color: rgba(97, 5, 130, 0.4)
+  100%
+    background-color: rgba(97, 5, 130, 0.2)
+
+@keyframes blue-pulse
+  0%
+    background-color: rgba(0, 133, 255, 0.1)
+  50%
+    background-color: rgba(0, 133, 255, 0.2)
+  100%
+    background-color: rgba(0, 133, 255, 0.1)
+
+@keyframes borderPulse
+  0%
+    border-color: rgba(165, 165, 165, 0.1)
+  50%
+    border-color: rgba(165, 165, 165, 0.3)
+  100%
+    border-color: rgba(165, 165, 165, 0.1)
+
+@keyframes accentPulse
+  0%
+    background: rgba(238, 68, 102, .1)
+  50%
+    background: rgba(238, 68, 102, .3)
+  100%
+    background: rgba(238, 68, 102, .1)
+
+@keyframes heartPulse
+  0%
+    color: rgba(238, 68, 102, .1)
+  50%
+    color: rgba(238, 68, 102, .3)
+  100%
+    color: rgba(238, 68, 102, .1)
+
+@keyframes typingScale
+  0%
+    scale: 1
+  50%
+    scale: 0.6
+  100%
+    scale: 1
+
+@keyframes shake
+  $shake-threshold: 8px
+  0%
+    transform: translateX(0)
+  25%
+    transform: translateX(-$shake-threshold)
+  50%
+    transform: translateX($shake-threshold)
+  75%
+    transform: translateX(-$shake-threshold)
+  100%
+    transform: translateX($shake-threshold)
+
+@keyframes fade-in
+  0%
+    opacity: 0
+  100%
+    opacity: 1
+
+
+@keyframes hide-tab-bar
+  0%
+    pointer-events: none
+    opacity: 1
+  100%
+    opacity: 0
+    translate: 0 calc(var(--tabs-height) + var(--ion-safe-area-bottom))
+    height: 0
+    scale: 0.6
+    display: none
+
+@keyframes show-tab-bar
+  0%
+    pointer-events: none
+    scale: 0.6
+    translate: 0 200px
+  100%
+    pointer-events: auto
+    translate: 0 0
+
+@keyframes hide-desktop-tab-bar
+  0%
+    pointer-events: none
+    opacity: 1
+  100%
+    opacity: 0
+    width: 0
+    translate: -300px
+
+@keyframes show-desktop-tab-bar
+  0%
+    opacity: 0
+    width: 0
+    pointer-events: none
+    translate: -300px
+  100%
+    opacity: 1
+    width: auto
+    pointer-events: auto
+    translate: 0 0
+
+
+//////////////////////
+// OTHER ANIMATIONS //
+//////////////////////
+
+// FADE BETWEEN TWO COMPONENTS
+.fade-enter-active, .fade-leave-active
+  transition: opacity 0.2s ease-in-out
+
+.fade-enter-from
+
+  opacity: 0
+
+.fade-enter-to
+  opacity: 1
+
+.fade-enter, .fade-leave-to
+  opacity: 0
+
+
+// Scale and leave
+.scale-and-leave-enter-active, .scale-and-leave-leave-active
+  transition: opacity 2s ease-in-out, transform 2s ease-in-out
+
+.scale-and-leave-enter-from, .scale-and-leave-leave-to
+  scale: 0
+  opacity: 0
+
+//.scale-and-leave-enter-to, .scale-and-leave-leave-from
+//  scale: 1
+//  opacity: 1
+
+
+
+/* transaction card animation */
+.transactions-enter-active, .transactions-leave-active
+  transition: all 0.4s
+
+.transactions-enter-from
+  opacity: 0
+  scale: 0.97
+  transform: translateY(0.7rem) /* Equivalent to -translate-y-2 */
+
+.transactions-enter-to
+  opacity: 1
+  transform: translateY(0)
+
+.transactions-leave-from
+  opacity: 1
+  transform: translateY(0)
+
+.transactions-leave-to
+  opacity: 0
+  scale: 0.97
+  transform: translateY(0.7rem) /* Equivalent to -translate-y-2 */

@@ -1,0 +1,178 @@
+@use "../abstracts/variables" as variables
+@use "../abstracts/mixins" as mixins
+
+@font-face
+  font-family: 'Satoshi'
+  src: url('/src/assets/fonts/Satoshi-Light.woff2') format('woff2')
+  font-weight: 300
+  font-display: swap
+  font-style: normal
+
+@font-face
+  font-family: 'Satoshi'
+  src: url('/src/assets/fonts/Satoshi-Regular.woff2') format('woff2')
+  font-weight: 400
+  font-display: swap
+  font-style: normal
+
+@font-face
+  font-family: 'Satoshi'
+  src: url('/src/assets/fonts/Satoshi-Medium.woff2') format('woff2')
+  font-weight: 500
+  font-display: swap
+  font-style: normal
+
+@font-face
+  font-family: 'Satoshi'
+  src: url('/src/assets/fonts/Satoshi-Bold.woff2') format('woff2')
+  font-weight: 700
+  font-display: swap
+  font-style: normal
+
+@font-face
+  font-family: 'Satoshi'
+  src: url('/src/assets/fonts/Satoshi-Black.woff2') format('woff2')
+  font-weight: 900
+  font-display: swap
+  font-style: normal
+
+@font-face
+  font-family: InterVariable
+  font-style: normal
+  font-weight: 100 900
+  font-display: swap
+  src: url("/src/assets/fonts/InterVariable.woff2") format("woff2")
+
+@font-face
+  font-family: InterVariable
+  font-style: italic
+  font-weight: 100 900
+  font-display: swap
+  src: url("/src/assets/fonts/InterVariable-Italic.woff2") format("woff2")
+
+// Static fonts
+$weights: 100 "Thin", 200 "ExtraLight", 300 "Light", 400 "Regular", 500 "Medium", 600 "SemiBold", 700 "Bold", 800 "ExtraBold", 900 "Black"
+
+@each $weight, $file in $weights
+  @font-face
+    font-family: "Inter"
+    font-style: normal
+    font-weight: $weight
+    font-display: swap
+    src: url("/src/assets/fonts/Inter-#{$file}.woff2") format("woff2")
+
+  @font-face
+    font-family: "Inter"
+    font-style: italic
+    font-weight: $weight
+    font-display: swap
+    @if $file == "Regular"
+      src: url("/src/assets/fonts/Inter-Italic.woff2") format("woff2")
+    @else
+      src: url("/src/assets/fonts/Inter-#{$file}Italic.woff2") format("woff2")
+
+@each $weight, $file in $weights
+  @font-face
+    font-family: "InterDisplay"
+    font-style: normal
+    font-weight: $weight
+    font-display: swap
+    src: url("/src/assets/fonts/InterDisplay-#{$file}.woff2") format("woff2")
+
+  @font-face
+    font-family: "InterDisplay"
+    font-style: italic
+    font-weight: $weight
+    font-display: swap
+    @if $file == "Regular"
+      src: url("/src/assets/fonts/InterDisplay-Italic.woff2") format("woff2")
+    @else
+      src: url("/src/assets/fonts/InterDisplay-#{$file}Italic.woff2") format("woff2")
+
+*
+  font-family: "Satoshi", sans-serif
+  font-size: 16px
+  color: variables.$white
+
+h1, .h1
+  @include mixins.h1
+
+h2, .h2
+  @include mixins.h2
+
+h3, .h3
+  @include mixins.h3
+
+h4, .h4
+  @include mixins.h4
+
+  &.placeholder
+    height: 33.5px
+    width: 120px
+
+h5, .h5
+  @include mixins.h5
+
+  &.placeholder
+    height: 28px
+    width: 80px
+
+h6, .h6
+  @include mixins.h6
+
+  &.placeholder
+    height: 24px
+    width: 80px
+
+p, .p
+  @include mixins.p
+
+  &.placeholder
+    height: 16px
+    width: 140px
+
+    @include mixins.medium-huge
+      height: 18px
+
+
+.h7
+  @include mixins.h7
+
+  &.placeholder
+    height: 14px
+    width: 80px
+
+    @include mixins.medium-huge
+      height: 16px
+
+.h8
+  @include mixins.h8
+
+  &.placeholder
+    height: 12px
+    width: 50px
+
+    @include mixins.medium-huge
+      height: 14px
+
+
+.h9
+  @include mixins.h9
+
+.extra-bold
+  @include mixins.extra-bold
+
+.bold
+  @include mixins.bold
+
+.semi-bold
+  @include mixins.semi-bold
+
+.regular
+  @include mixins.regular
+
+.error, .danger
+  color: variables.$error
+
+.success
+  color: variables.$success

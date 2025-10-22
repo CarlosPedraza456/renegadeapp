@@ -1,0 +1,206 @@
+@use "../abstracts/variables" as variables
+@use "../abstracts/mixins" as mixins
+@use "/src/assets/fonts/icons/icomoon" as icomoon
+
+#__nuxt
+  display: flex
+  gap: 200px
+  align-items: center
+  scroll-snap-type: y mandatory
+  flex-direction: column
+  padding: 0 100px
+  overflow-y: auto
+  overflow-x: hidden
+  height: 100dvh
+
+ion-refresher
+  z-index: 9999999 !important
+
+ion-spinner
+  color: variables.$purple-2 !important
+
+body
+  background-color: variables.$background
+
+img
+  -webkit-transform: translate3d(0,0,0)
+
+:root
+  overscroll-behavior-x: none
+
+ion-app
+  overflow-x: hidden !important
+  touch-action: pan-y !important
+  overscroll-behavior-x: none !important
+a
+  cursor: pointer
+  //text-decoration: underline 2px wavy
+  text-decoration-color: rgb(variables.$blue-link, 0)
+  transition: text-decoration-color 0.2s ease-in-out
+
+  &:hover
+    text-decoration-color: rgba(variables.$blue-link, 1)
+
+
+.gradient-text
+  background-clip: text
+  color: transparent
+  background-image: linear-gradient(0deg, rgba(237, 237, 237, 0.49), rgba(237, 237, 237, 0.49)), linear-gradient(133.85deg, #F3E3FF 18.58%, #B37FF6 57.49%, #6511E7 65.86%, #AF75EB 73.12%)
+
+
+input[type="radio"]
+  -webkit-appearance: radio /* This ensures the radio buttons are rendered correctly in WebKit-based browsers */
+  appearance: radio
+  border: 1px solid #333 /* Add a border */
+  width: 16px /* Set a width */
+  height: 16px /* Set a height */
+  cursor: pointer /* Pointer cursor on hover */
+
+.driver-popover
+  display: flex !important
+  gap: 8px !important
+  justify-content: space-between !important
+
+  & .icon-info
+    font-size: 16px !important
+    color: #000000 !important
+
+ion-toast
+  margin-top: -20px
+  --background: #20315C
+  --border-radius: 50px
+  --start: 32px
+  --end: 32px
+  --box-shadow: none
+  transform: translateY(calc((var(--tabs-height) + 0px)* -1)) !important
+
+  &::part(message)
+    @include mixins.h8
+    @include mixins.semi-bold
+
+  &::part(cancel)
+<<<<<<< HEAD
+    font-family: 'icomoon' !important
+=======
+    font-family: 'icomoon', serif !important
+>>>>>>> develop
+    color: variables.$purple-1
+    font-size: 8px
+
+    &:before
+      content: icomoon.$icon-close
+
+//ion-toast::part(cancel)
+//  padding-inline: 0 !important
+//  padding-inline-start: 0 !important
+//  padding-inline-end: 8px !important
+//
+//ion-toast.error-toast::part(icon)
+//  margin-inline-end: -8px !important
+//ion-toast.success-toast::part(icon)
+//  margin-inline-end: -8px !important
+//ion-toast.warning-toast::part(icon)
+//  margin-inline-end: -8px !important
+
+
+ion-toast.success-toast
+  &::part(icon)
+    font-family: 'icomoon', serif !important
+    color: var(--ion-color-success)
+    font-size: 16px
+
+    &:before
+      content: icomoon.$icon-modern-success
+
+ion-toast.error-toast
+  &::part(icon)
+    font-family: 'icomoon', serif !important
+    color: var(--ion-color-danger)
+    font-size: 16px
+
+    &:before
+      content: icomoon.$icon-modern-error
+
+ion-toast.warning-toast
+  &::part(icon)
+    font-family: 'icomoon', serif !important
+    color: var(--ion-color-warning)
+    font-size: 16px
+
+    &:before
+      content: icomoon.$icon-modern-warning
+
+ion-toast.info-toast
+  &::part(icon)
+<<<<<<< HEAD
+    font-family: 'icomoon' !important
+=======
+    font-family: 'icomoon', serif !important
+>>>>>>> develop
+    color: variables.$white
+    font-size: 16px
+
+    &:before
+      content: icomoon.$icon-modern-info
+
+
+.driver-popover-description
+<<<<<<< HEAD
+  @include mixins.h8(!important)
+  @include mixins.semi-bold
+=======
+>>>>>>> develop
+  color: #000000 !important
+  @include mixins.h8(!important)
+  @include mixins.semi-bold
+
+
+.asset-icons
+  position: relative
+  padding-right: 2px
+
+
+  &__token
+    width: 20px
+    height: 20px
+    border-radius: 20px
+    background: variables.$background-card
+
+    & img
+      border-radius: 100%
+
+
+  &__network
+    position: absolute
+    top: 11px
+    left: 8px
+    width: 14px
+    height: 14px
+    border-radius: 14px
+    background: variables.$background-card
+
+    & img
+      border-radius: 100%
+
+
+@include mixins.small
+  .driver-popover
+    max-width: 100% !important
+    left: 0 !important
+    margin: 0 20px !important
+
+  .driver-popover-arrow
+    display: none
+
+
+@include mixins.small-medium
+  #__nuxt
+    padding: 0 30px
+
+@include mixins.large
+  body
+    overflow: auto !important
+
+@include mixins.huge
+  body
+    overflow: auto !important

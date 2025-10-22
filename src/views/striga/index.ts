@@ -1,0 +1,12 @@
+export { SellCryptoStriga, BuyCryptoStriga} from './crypto'
+
+export { EditUserStriga } from './edit-user'
+export { GetStartedStriga } from './get-started'
+export { HomePageStriga } from './home'
+export { KycPageStriga } from './kyc'
+export { OnboardStriga } from './onboard'
+export { OutsideSEPAStriga } from './outside-sepa'
+export { SettingsStriga } from './settings'
+export { TransactionStriga } from './transaction'
+export { TransactionsStriga } from './transactions'
+export { WithinTransferStriga } from './within-transfer'

@@ -1,0 +1,7 @@
+export enum PurposeOfAccountStriga {
+    'CARD_INSIDE_EEA' = 'CARD_INSIDE_EEA',
+    'CARD_OUTSIDE_EEA' = 'CARD_OUTSIDE_EEA',
+    'CRYPTO_PAYMENTS' = 'CRYPTO_PAYMENTS',
+    'FIAT_PAYMENTS' = 'FIAT_PAYMENTS',
+    'OTHER' = 'OTHER'
+}

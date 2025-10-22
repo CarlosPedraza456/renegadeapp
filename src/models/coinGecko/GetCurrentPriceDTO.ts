@@ -1,0 +1,50 @@
+export interface GetCurrentPriceDTO {
+	image: {
+		large: string
+		small: string
+		thumb: string
+	}
+	currentPrice: {
+		aed: number
+		ars: number
+		aud: number
+		idr: number
+		bch: number
+		gel: number
+		huf: number
+		ils: number
+		inr: number
+		jpy: number
+		krw: number
+		kwd: number
+		lkr: number
+		ltc: number
+		mmk: number
+		hkd: number
+		bdt: number
+		bhd: number
+		bmd: number
+		bnb: number
+		brl: number
+		btc: number
+		cad: number
+		chf: number
+		clp: number
+		cny: number
+		czk: number
+		dkk: number
+		dot: number
+		gbp: number
+		eos: number
+		eth: number
+		eur: number
+		usd: number
+	}
+	priceChangePercentage14d: number
+	priceChangePercentage1y: number
+	priceChangePercentage200d: number
+	priceChangePercentage24h: number
+	priceChangePercentage30d: number
+	priceChangePercentage60d: number
+	priceChangePercentage7d: number
+}

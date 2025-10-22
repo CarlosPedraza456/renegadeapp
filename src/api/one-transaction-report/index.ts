@@ -1,0 +1,1 @@
+export {OneTransactionReportGateway} from './one-transaction-report.gateway'

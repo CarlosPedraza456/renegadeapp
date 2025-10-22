@@ -1,0 +1,211 @@
+@use "breakpoints" as breakpoints
+<<<<<<< HEAD
+=======
+@use "sass:string"
+>>>>>>> develop
+
+///////////////////
+// MEDIA QUERIES //
+///////////////////
+
+@mixin small
+  @media only screen and (max-width: breakpoints.$breakpoints-medium)
+    @content
+
+@mixin medium
+  @media only screen and (min-width: breakpoints.$breakpoints-medium) and (max-width: breakpoints.$breakpoints-large)
+    @content
+
+@mixin small-medium
+  @media only screen and (max-width: breakpoints.$breakpoints-large)
+    @content
+
+@mixin large
+  @media only screen and (min-width: breakpoints.$breakpoints-large) and (max-width: breakpoints.$breakpoints-huge)
+    @content
+
+@mixin small-large
+  @media only screen and (max-width: breakpoints.$breakpoints-huge)
+    @content
+
+@mixin medium-large
+  @media only screen and (min-width: breakpoints.$breakpoints-medium) and (max-width: breakpoints.$breakpoints-huge)
+    @content
+
+@mixin huge
+  @media only screen and (min-width: breakpoints.$breakpoints-huge)
+    @content
+
+@mixin medium-huge
+  @media only screen and (min-width: breakpoints.$breakpoints-medium)
+    @content
+
+@mixin large-huge
+  @media only screen and (min-width: breakpoints.$breakpoints-large)
+    @content
+
+//////////////////////
+// CONTAINER QUERIES //
+//////////////////////
+
+// Container query for small sizes
+@mixin small-container
+  @container (max-width: breakpoints.$breakpoints-medium)
+    @content
+
+// Container query for medium sizes
+@mixin medium-container
+  @container (min-width: breakpoints.$breakpoints-medium) and (max-width: breakpoints.$breakpoints-large)
+    @content
+
+// Container query for small to medium sizes
+@mixin small-medium-container
+  @container (max-width: breakpoints.$breakpoints-large)
+    @content
+
+// Container query for large sizes
+@mixin large-container
+  @container (min-width: breakpoints.$breakpoints-large) and (max-width: breakpoints.$breakpoints-huge)
+    @content
+
+// Container query for small to large sizes
+@mixin small-large-container
+  @container (max-width: breakpoints.$breakpoints-huge)
+    @content
+
+// Container query for medium to large sizes
+@mixin medium-large-container
+  @container (min-width: breakpoints.$breakpoints-medium) and (max-width: breakpoints.$breakpoints-huge)
+    @content
+
+// Container query for huge sizes
+@mixin huge-container
+  @container (min-width: breakpoints.$breakpoints-huge)
+    @content
+
+// Container query for medium to huge sizes
+@mixin medium-huge-container
+  @container (min-width: breakpoints.$breakpoints-medium)
+    @content
+
+// Container query for large to huge sizes
+@mixin large-huge-container
+  @container (min-width: breakpoints.$breakpoints-large)
+    @content
+
+///////////////////////
+// TYPOGRAPHY MIXINS //
+///////////////////////
+
+@mixin h1($important:"")
+  &
+    font-family: "Poppins", sans-serif string.unquote($important)
+    font-size: 56px !important
+
+@mixin h2($important:"")
+  &
+    font-family: "Satoshi", sans-serif string.unquote($important)
+    font-size: 40px !important
+
+@mixin h3($important:"")
+  &
+    font-family: "Satoshi", sans-serif string.unquote($important)
+    font-size: 32px !important
+
+@mixin h4($important:"")
+  &
+    font-family: "Satoshi", sans-serif string.unquote($important)
+    font-size: 28px !important
+
+@mixin h5($important:"")
+  &
+    font-family: "Satoshi", sans-serif string.unquote($important)
+    font-size: 24px !important
+
+@mixin h6($important:"")
+  &
+    font-family: "Satoshi", sans-serif string.unquote($important)
+    font-size: 20px !important
+
+@mixin p($important:"")
+  &
+    font-family: "Satoshi", sans-serif
+    font-size: 16px !important
+
+    @include medium-huge
+      font-size: 18px !important
+
+@mixin h7($important:"")
+  &
+    font-family: "Satoshi", sans-serif string.unquote($important)
+    font-size: 14px !important
+
+    @include medium-huge
+      font-size: 16px !important
+
+@mixin h8($important:"")
+  &
+    font-family: "Satoshi", sans-serif string.unquote($important)
+    font-size: 12px !important
+
+    @include medium-huge
+      font-size: 14px !important
+
+@mixin h9($important:"")
+  &
+    font-family: "Satoshi", sans-serif string.unquote($important)
+    font-size: 10px !important
+
+    @include medium-huge
+      font-size: 12px !important
+
+@mixin extra-bold
+  &
+    font-weight: 700 !important
+
+@mixin bold
+  &
+    font-weight: 600 !important
+
+@mixin semi-bold
+  &
+    font-weight: 500 !important
+
+@mixin regular
+  &
+    font-weight: 400 !important
+
+//////////////////////
+// FLEXBOX TOOLKIT //
+//////////////////////
+
+@mixin flex-column
+  &
+    display: flex
+    flex-direction: column
+
+@mixin flex-center
+  &
+    display: flex
+    align-items: center
+    justify-content: center
+
+@mixin flex-center-column
+  &
+    @include flex-center
+    flex-direction: column
+
+@mixin flex-center-vert
+  &
+    display: flex
+    align-items: center
+
+@mixin flex-center-horiz
+<<<<<<< HEAD
+  display: flex
+  justify-content: center
+=======
+  &
+    display: flex
+    justify-content: center
+>>>>>>> develop

@@ -1,0 +1,50 @@
+{
+  "accountId": "287dcc299ef3fb014965e559db228fec",
+  "parentWalletId": "be6b2d89-7f30-409e-8e6e-a079b45b60fb",
+  "currency": "EUR",
+  "ownerId": "7b21de8c-1437-462d-aefb-1c64d0701420",
+  "ownerType": "CONSUMER",
+  "createdAt": "2024-12-17T15:40:10.406Z",
+  "availableBalance": {
+    "amount": "211121356890",
+    "currency": "cents",
+    "hAmount": "2111213568.9",
+    "fiatEquivalentBalance": "211121356890",
+    "fiatCurrency": "EUR",
+    "hFiatEquivalentBalance": "2111213568.9",
+    "rate": "1"
+  },
+  "linkedCardId": "d98d50e0-7451-4965-ab45-229e20e08462",
+  "linkedBankAccountId": "EUR13481427204233",
+  "status": "ACTIVE",
+  "permissions": [
+    "CUSTODY",
+    "TRADE",
+    "INTER",
+    "INTRA"
+  ],
+  "enriched": true,
+  "parentApplicationId": "46e2c052-ca0c-45ea-af61-f78a34e7bc50",
+  "syncedOwnerId": "7b21de8c-1437-462d-aefb-1c64d0701420",
+  "accountPath": "be6b2d89-7f30-409e-8e6e-a079b45b60fb:EUR",
+  "bankingDetails": {
+    "currency": "EUR",
+    "status": "ACTIVE",
+    "internalAccountId": "EUR13481427204233",
+    "bankCountry": "GB",
+    "bankAddress": "The Bower, 207-211 Old Street, London, England, EC1V 9NR",
+    "iban": "GB04SEOU19870010300159",
+    "bic": "SEOUGB21",
+    "accountNumber": "010300159",
+    "bankName": "Simulator Bank",
+    "bankAccountHolderName": "ROYO ANDRES",
+    "provider": "SIMULATOR",
+    "paymentType": null,
+    "domestic": false,
+    "routingCodeEntries": [],
+    "payInReference": null
+  },
+  "linkedCardIds": [
+    "d98d50e0-7451-4965-ab45-229e20e08462"
+  ]
+}

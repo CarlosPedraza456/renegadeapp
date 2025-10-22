@@ -1,0 +1,1 @@
+export type { ISwapReqStriga } from './swap-req.striga.interface'

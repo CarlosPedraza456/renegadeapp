@@ -1,0 +1,229 @@
+@use "/src/sass/abstracts/mixins" as mixins
+@use "/src/sass/abstracts/variables" as variables
+<<<<<<< HEAD
+@use "src/sass/base/reset"
+
+input
+  &.primary
+    @include mixins.h7
+=======
+@use "/src/sass/base/reset"
+
+input
+  &.primary
+>>>>>>> develop
+    padding: 13px 16px
+    background: rgba(8, 5, 12, 0.17)
+    border-radius: 8px
+    border: 1px solid variables.$grey-2
+    color: var(--ion-text-color)
+    transition: border-color 0.2s ease-in-out
+    caret-color: variables.$purple-2
+<<<<<<< HEAD
+=======
+    @include mixins.h7
+>>>>>>> develop
+
+
+    &:focus, &:focus-visible, &:active
+      border: 1px solid variables.$grey-focus
+      outline: none
+
+    &::placeholder
+      color: variables.$grey-placeholder
+
+    &.dirty
+      &:not(:focus):invalid, &.invalid
+        border-color: variables.$error
+
+  &.invisible
+<<<<<<< HEAD
+    @include mixins.h2
+=======
+>>>>>>> develop
+    background: none
+    width: min-content
+    min-width: 29.75px
+    padding: 0
+    border: none
+    caret-color: variables.$purple-2
+    text-align: right
+    @include mixins.h2
+
+    &:focus, &:focus-visible, &:active
+
+      outline: none
+
+  &::-webkit-outer-spin-button,
+  &::-webkit-inner-spin-button
+    /* display: none; <- Crashes Chrome on hover */
+    -webkit-appearance: none
+    margin: 0 /* <-- Apparently some margin are still there even though it's hidden */
+
+  &.invisible-input
+<<<<<<< HEAD
+    @include mixins.h7
+=======
+>>>>>>> develop
+    background: none
+    width: min-content
+    min-width: 50px
+    padding: 0
+    border: none
+    @include mixins.h7
+
+    &:focus, &:focus-visible, &:active
+
+      outline: none
+
+  &::-webkit-outer-spin-button,
+  &::-webkit-inner-spin-button
+    /* display: none; <- Crashes Chrome on hover */
+    -webkit-appearance: none
+    margin: 0 /* <-- Apparently some margin are still there even though it's hidden */
+
+
+  &[type='password']
+    font-family: sans-serif !important
+
+  &[type=number]
+    -moz-appearance: textfield /* Firefox */
+
+
+.vf-input-field
+  @include mixins.p
+  @include mixins.semi-bold
+
+input[type="date"]::-webkit-inner-spin-button,
+input[type="date"]::-webkit-calendar-picker-indicator
+  display: none
+  -webkit-appearance: none
+
+[data-type="checkbox"] .formkit-input ~ .formkit-decorator, [data-type="radio"] .formkit-input ~ .formkit-decorator
+  border: 1px solid transparent !important
+  border-radius: 4px !important
+
+
+[data-type="checkbox"] .formkit-options, [data-type="radio"] .formkit-options
+  display: grid
+  grid-template-columns: 1fr 1fr
+
+[data-type="checkbox"] fieldset.formkit-fieldset, [data-type="radio"] fieldset.formkit-fieldset
+  border: none !important
+  padding-left: 0 !important
+  padding-right: 0 !important
+
+  .formkit-legend
+    padding-left: 0 !important
+
+[data-type="checkbox"] .formkit-input ~ .formkit-decorator, [data-type="radio"] .formkit-input ~ .formkit-decorator
+  background: transparent !important
+  border: 1px solid rgba(183, 159, 250, 0.28) !important
+
+[data-type="checkbox"] .formkit-input:checked ~ .formkit-decorator, [data-type="radio"] .formkit-input:checked ~ .formkit-decorator
+  background: var(--fk-bg-decorator) !important
+
+@supports(-webkit-appearance: none) or (-moz-appearance: none)
+  input[type='radio']
+    --active: #275EFE
+    --active-inner: #fff
+    --focus: 2px rgba(39, 94, 254, .3)
+    --border: #fff
+    --border-hover: #275EFE
+    --background: #fff00
+    --disabled: #F6F8FF
+    --disabled-inner: #E1E6F9
+    -webkit-appearance: none
+    -moz-appearance: none
+    height: 27px
+    outline: none
+    display: inline-block
+    vertical-align: top
+    position: relative
+    margin: 0
+    cursor: pointer
+    box-sizing: border-box
+    border: 3px solid var(--bc, var(--border))
+    background: var(--b, var(--background))
+    transition: background .3s, border-color .3s, box-shadow .2s
+
+    &:after
+      content: ''
+      display: block
+      left: -3px
+      top: -3px
+      position: absolute
+      transition: transform var(--d-t, .3s) var(--d-t-e, ease), opacity var(--d-o, .2s)
+
+    &:checked
+      --b: var(--active)
+      --bc: var(--active)
+      --d-o: .3s
+      --d-t: .6s
+      --d-t-e: cubic-bezier(.2, .85, .32, 1.2)
+
+    &:disabled
+      --b: var(--disabled)
+      cursor: not-allowed
+      opacity: .9
+
+      &:checked
+        --b: var(--disabled-inner)
+        --bc: var(--border)
+
+      & + label
+        cursor: not-allowed
+
+
+    &:hover
+      &:not(:checked)
+        &:not(:disabled)
+          --bc: var(--border-hover)
+
+
+
+    &:focus
+      box-shadow: 0 0 0 var(--focus)
+
+    &:not(.switch)
+      width: 27px
+      min-width: 27px
+
+      &:after
+        opacity: var(--o, 0)
+
+      &:checked
+        --o: 1
+
+
+    & + label
+      font-size: 14px
+      line-height: 21px
+      display: inline-block
+      vertical-align: top
+      cursor: pointer
+      margin-left: 4px
+
+
+  input[type='radio']
+    border-radius: 50%
+
+    &:after
+      width: 27px
+      height: 27px
+      border-radius: 50%
+      background: var(--active-inner)
+      opacity: 0
+      transform: scale(var(--s, .7))
+
+    &:checked
+      --s: .5
+
+.datepicker-input
+  height: 48px !important
+
+.formkit-file-name
+  text-overflow: ellipsis
+  overflow: hidden
+  white-space: nowrap
+  max-width: 150px

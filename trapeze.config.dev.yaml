@@ -1,0 +1,106 @@
+vars:
+  BUNDLE_ID:
+    default: net.myrenegade.dev
+  PACKAGE_NAME:
+    default: net.myrenegade.dev
+  APP_NAME:
+    default: Renegade dev
+  APP_VERSION_NAME:
+    default: 0.2.5-pre.fd8ad36
+  APP_VERSION_BUILD_ID:
+    default: 40
+
+platforms:
+  ios:
+    targets:
+      App:
+        bundleId: $BUNDLE_ID
+        version: $APP_VERSION_NAME
+        buildNumber: $APP_VERSION_BUILD_ID
+        productName: $APP_NAME
+        displayName: $APP_NAME
+
+        buildSettings:
+          IPHONEOS_DEPLOYMENT_TARGET: 16.6
+
+        copy:
+          - src: ../../GoogleService-Info.plist
+            dest: App/GoogleService-Info.plist
+
+        plist:
+          replace: false
+          entries:
+            - ITSAppUsesNonExemptEncryption: false
+            - NSCameraUsageDescription: We need access to the camera for KYC verification and QR code scanning
+            - NSFaceIDUsageDescription: We need access to the Face ID for the user to unlock the application, the user can also access with pin code
+            - NSLocationWhenInUseUsageDescription: We need your location for location-based features.
+            - NSLocationAlwaysAndWhenInUseUsageDescription: We need your location for location-based features.
+            - CFBundleURLTypes:
+              - CFBundleURLSchemes:
+                  - renegade-web3wallet
+
+        entitlements:
+          replace: true
+          entries:
+            - com.apple.developer.associated-domains: [ 'applinks:develop.rng-webapp.pages.dev', 'webcredentials:develop.rng-webapp.pages.dev' ]
+
+
+  android:
+    packageName: $PACKAGE_NAME
+    appName: $APP_NAME
+    versionName: $APP_VERSION_NAME
+    versionCode: $APP_VERSION_BUILD_ID
+
+    copy:
+      - src: ../google-services.json
+        dest: app/google-services.json
+
+    gradle:
+      - file: variables.gradle
+        target:
+          ext:
+            compileSdkVersion:
+        replace:
+          - compileSdkVersion: '= 35'
+
+      - file: variables.gradle
+        target:
+          ext:
+            targetSdkVersion:
+        replace:
+          - targetSdkVersion: '= 35'
+
+    manifest:
+
+      - file: AndroidManifest.xml
+        delete: /manifest/application/activity/intent-filter[data/@android:host="webapp.myrenegade.net"]
+
+      - file: AndroidManifest.xml
+        target: manifest/application/activity
+        merge: |
+          <activity>
+            <intent-filter android:autoVerify="true">
+              <action android:name="android.intent.action.VIEW" />
+              <category android:name="android.intent.category.DEFAULT" />
+              <category android:name="android.intent.category.BROWSABLE" />
+              <data android:scheme="https" android:host="develop.rng-webapp.pages.dev" />
+            </intent-filter>
+          
+            <intent-filter android:label="wc-deeplink">
+              <action android:name="android.intent.action.VIEW" />
+              <category android:name="android.intent.category.DEFAULT" />
+              <category android:name="android.intent.category.BROWSABLE" />
+              <data android:scheme="renegade-web3wallet" />
+            </intent-filter>
+          </activity>
+
+      - file: AndroidManifest.xml
+        target: manifest
+        merge: |
+          <manifest>
+            <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+            <uses-permission android:name="android.permission.CAMERA" />
+            <uses-feature android:name="android.hardware.camera" />
+            <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+            <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+          </manifest>

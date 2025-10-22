@@ -1,0 +1,29 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "net.myrenegade.dev",
+      "sha256_cert_fingerprints": [
+        "A2:FE:A6:E7:37:DB:EC:C3:25:0A:F9:83:D2:DF:BC:89:81:7C:28:73:30:98:AE:91:5E:75:A7:27:79:54:F6:EF"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "net.myrenegade.main",
+      "sha256_cert_fingerprints": [
+        "65:B7:CC:9C:57:8A:55:27:97:21:21:2E:FD:15:11:5F:10:B4:E4:24:4A:79:C7:FC:70:EF:1C:12:85:5A:9B:EC",
+        "A2:FE:A6:E7:37:DB:EC:C3:25:0A:F9:83:D2:DF:BC:89:81:7C:28:73:30:98:AE:91:5E:75:A7:27:79:54:F6:EF"
+      ]
+    }
+  }
+]
